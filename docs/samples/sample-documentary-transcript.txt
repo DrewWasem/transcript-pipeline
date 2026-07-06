@@ -1,0 +1,29 @@
+Major funding for this program is provided by the Meridian Science Foundation, and by viewers like you. Thank you.
+
+NARRATOR: Three hundred meters beneath the surface of the Southern Ocean, a current larger than every river on Earth combined moves in silence. Scientists call it the great conveyor. For forty years, they believed it was stable. In 2019, an autonomous glider named Halcyon-7 sent back data that suggested otherwise.
+
+DR. INES CALVO: "The first time I saw the salinity numbers, I assumed the sensor was broken. We had never recorded a freshwater intrusion that deep. Not once in four decades of measurements."
+
+NARRATOR: Ines Calvo leads the deep circulation group at the fictional Thalassa Institute. Her team operates a fleet of twelve gliders, each one carrying a conductivity sensor, a Doppler velocity profiler, and enough battery to stay submerged for ninety days.
+
+DR. INES CALVO: The conveyor carries roughly twenty million cubic meters of water per second past this line. If even five percent of that slows down, you change rainfall patterns on three continents.
+
+NARRATOR: In March of 2021, the team deployed a new instrument — the Benthic Array, a lattice of forty acoustic sensors anchored to the seafloor along the Kerguelen Plateau. The array cost eleven million dollars and took six years to design.
+
+DR. MARCUS OYELARAN: "Everyone told us the array was over-engineered. Then the first storm season hit, and we lost exactly zero sensors. That winter we recorded the sharpest density front anyone has ever measured in the abyssal layer."
+
+NARRATOR: Marcus Oyelaran, an ocean engineer, designed the array's mooring system. His inspiration came from an unlikely source — the root structure of mangrove trees, which flex under load instead of resisting it.
+
+DR. MARCUS OYELARAN: A rigid mooring fights the current and loses. A compliant mooring bends, sheds the load, and survives. The ocean teaches you humility or it teaches you nothing.
+
+NARRATOR: By the summer of 2023, the picture was becoming clear. Meltwater from the ice shelves was sliding down the continental slope and pooling in the deepest basins — diluting the dense, salty water that drives the conveyor's engine.
+
+DR. INES CALVO: We measured a twelve percent drop in bottom-water formation between 2019 and 2023. The conveyor is not stopping. But it is shifting, and the shift is faster than any model predicted.
+
+NARRATOR: The team's findings, published in 2024, forced a rewrite of the circulation models used by climate agencies worldwide. The next decade of measurements, Calvo says, will determine whether the great conveyor is bending — or breaking.
+
+DR. INES CALVO: "People ask me if I am hopeful. Hope is not the instrument I use. I use the data, and the data says we still have time to choose."
+
+CREDITS
+
+Production credits: The Deep Current was produced for public broadcast. Additional support provided by the Meridian Science Foundation.

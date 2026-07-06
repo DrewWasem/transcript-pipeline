@@ -1,0 +1,19 @@
+# Core
+requests>=2.31
+numpy>=1.24
+spacy>=3.7            # + run: python -m spacy download en_core_web_sm
+
+# Embedding-based segmentation & topic search
+sentence-transformers>=2.7
+einops>=0.7           # required by nomic embedding model
+
+# Audio ingest (speech-to-text)
+faster-whisper>=1.0
+
+# Optional extras (pipeline degrades gracefully without them):
+# pyannote.audio>=3.1   # speaker diarization — needs TRANSCRIPT_HF_TOKEN
+# gliner>=0.2           # GLiNER NER prescan
+
+# Tests
+pytest>=8.0
+pytest-timeout>=2.3
