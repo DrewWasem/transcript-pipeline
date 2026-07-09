@@ -1,0 +1,37 @@
+{
+  "episode_name": "house-hearing-astrobiology-2016",
+  "title": "House Hearing Astrobiology 2016",
+  "series": "Unknown",
+  "season": null,
+  "episode_number": null,
+  "ai_description": "(deterministic run — LLM stages skipped)",
+  "enrichment": {
+    "extractions": {},
+    "structured_entities": {},
+    "chunk_summaries": [],
+    "description_tiers": {},
+    "synthesis": {},
+    "segment_provenance": [],
+    "summary": "",
+    "quality": {},
+    "stats": {
+      "input_chars": 119566,
+      "output_chars": 0,
+      "duration_seconds": 0.0,
+      "mode": "no-llm"
+    }
+  },
+  "enrichment_model": "qwen2.5:7b",
+  "hierarchy": {},
+  "low_confidence": false,
+  "l7_tags": [],
+  "fine_tags": [],
+  "multi_label_clusters": [],
+  "related_episodes": [],
+  "show_grouping": null,
+  "pipeline_run_id": "20260709-105922",
+  "entity_count": 0,
+  "quality_grade": null,
+  "duration_secs": null,
+  "match_data": null
+}

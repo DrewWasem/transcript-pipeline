@@ -1,0 +1,22 @@
+[
+  {
+    "text": "e6819689a6859395928e838a96c885898b",
+    "speaker": "DF                     WASHINGTON",
+    "char_start": 1733,
+    "char_end": 1769,
+    "quotability": 0.3,
+    "tags": [
+      "general"
+    ]
+  },
+  {
+    "text": "/cdn-cgi/l/email-protection",
+    "speaker": null,
+    "char_start": 1669,
+    "char_end": 1698,
+    "quotability": 0.15,
+    "tags": [
+      "general"
+    ]
+  }
+]
