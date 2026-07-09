@@ -8,6 +8,9 @@ Everything runs locally: speech-to-text via faster-whisper, enrichment via a
 local Ollama model, deterministic regex/NER safety nets, and a measurable
 gold-standard evaluation harness.
 
+> **Full step-by-step guide:** open [`docs/guide.html`](docs/guide.html) in any browser —
+> setup, folder workflow, all seven pipeline stages, outputs, config, evaluation, troubleshooting.
+
 ## Quick start
 
 ```bash

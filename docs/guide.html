@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Transcript Pipeline — Field Guide</title>
+<style>
+  :root {
+    --paper: #f7f3ea;
+    --paper-raised: #fffdf7;
+    --ink: #1f1b16;
+    --ink-soft: #57503f;
+    --ink-faint: #8a8272;
+    --rule: #d8d0bd;
+    --accent: #a35b0e;
+    --accent-deep: #7c4508;
+    --code-bg: #26221b;
+    --code-ink: #ece5d3;
+    --code-accent: #e8b268;
+    --ok: #3e6b41;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", "URW Palladio L", Georgia, serif;
+    --sans: "Avenir Next", Avenir, "Gill Sans", "Helvetica Neue", Helvetica, sans-serif;
+    --mono: "SF Mono", ui-monospace, Menlo, Consolas, "Liberation Mono", monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #16130e;
+      --paper-raised: #201c14;
+      --ink: #e9e2d0;
+      --ink-soft: #b3a98f;
+      --ink-faint: #7d745e;
+      --rule: #3a3427;
+      --accent: #d99a45;
+      --accent-deep: #e8b268;
+      --code-bg: #0e0c08;
+      --code-ink: #ded5bf;
+      --code-accent: #d99a45;
+      --ok: #8fbf92;
+    }
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--paper);
+    background-image: radial-gradient(rgba(128,110,70,0.055) 1px, transparent 1px);
+    background-size: 22px 22px;
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: 17px;
+    line-height: 1.65;
+  }
+  .sheet { max-width: 860px; margin: 0 auto; padding: 56px 28px 96px; }
+
+  /* ------ masthead ------ */
+  header { border-bottom: 4px double var(--rule); padding-bottom: 34px; margin-bottom: 14px; }
+  .kicker {
+    font-family: var(--sans); font-size: 12px; letter-spacing: 0.32em;
+    text-transform: uppercase; color: var(--accent); font-weight: 600;
+  }
+  h1 {
+    font-size: clamp(42px, 7vw, 68px); line-height: 1.02; font-weight: 600;
+    letter-spacing: -0.015em; margin: 14px 0 18px;
+  }
+  h1 em { font-style: italic; color: var(--accent-deep); }
+  .lede { font-size: 20px; color: var(--ink-soft); max-width: 620px; font-style: italic; }
+  .masthead-meta {
+    display: flex; gap: 26px; flex-wrap: wrap; margin-top: 26px;
+    font-family: var(--sans); font-size: 12.5px; letter-spacing: 0.08em;
+    text-transform: uppercase; color: var(--ink-faint);
+  }
+  .masthead-meta b { color: var(--ink-soft); font-weight: 600; }
+
+  /* ------ toc ------ */
+  nav {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 2px 30px; padding: 22px 0 26px; border-bottom: 1px solid var(--rule);
+    margin-bottom: 58px; counter-reset: toc;
+  }
+  nav a {
+    font-family: var(--sans); font-size: 14.5px; color: var(--ink-soft);
+    text-decoration: none; padding: 5px 0; counter-increment: toc;
+    border-bottom: 1px dotted transparent;
+  }
+  nav a::before {
+    content: counter(toc, decimal-leading-zero) "  ";
+    font-family: var(--mono); font-size: 12px; color: var(--accent);
+  }
+  nav a:hover { color: var(--accent-deep); border-bottom-color: var(--accent); }
+
+  /* ------ sections ------ */
+  section { margin-bottom: 72px; }
+  .sec-label {
+    display: flex; align-items: baseline; gap: 14px; margin-bottom: 22px;
+    border-bottom: 1px solid var(--rule); padding-bottom: 10px;
+  }
+  .sec-label .no {
+    font-family: var(--mono); font-size: 15px; color: var(--accent); font-weight: 700;
+  }
+  h2 { font-size: 29px; font-weight: 600; letter-spacing: -0.01em; }
+  h3 { font-size: 19px; margin: 26px 0 10px; }
+  p { margin-bottom: 14px; max-width: 700px; }
+  p.note { color: var(--ink-soft); font-size: 15.5px; }
+  strong { font-weight: 650; }
+  a { color: var(--accent-deep); }
+
+  /* ------ code ------ */
+  pre {
+    background: var(--code-bg); color: var(--code-ink);
+    font-family: var(--mono); font-size: 14px; line-height: 1.7;
+    padding: 18px 22px; border-radius: 6px; overflow-x: auto;
+    margin: 16px 0 20px; border-left: 3px solid var(--accent);
+  }
+  pre .c { color: #96real; }
+  pre .cm { color: #8d8571; font-style: italic; }
+  pre .hl { color: var(--code-accent); }
+  code {
+    font-family: var(--mono); font-size: 0.86em;
+    background: rgba(163,91,14,0.09); color: var(--accent-deep);
+    padding: 1px 6px; border-radius: 4px;
+  }
+  pre code { background: none; color: inherit; padding: 0; }
+
+  /* ------ setup steps ------ */
+  .steps { counter-reset: step; margin: 24px 0; }
+  .step {
+    display: grid; grid-template-columns: 52px 1fr; gap: 18px;
+    padding: 20px 0; border-top: 1px solid var(--rule); counter-increment: step;
+  }
+  .step:last-child { border-bottom: 1px solid var(--rule); }
+  .step::before {
+    content: counter(step);
+    font-family: var(--serif); font-size: 34px; font-style: italic;
+    color: var(--accent); line-height: 1; padding-top: 2px;
+  }
+  .step h3 { margin: 0 0 6px; font-size: 17.5px; font-family: var(--sans); font-weight: 600; }
+  .step p { font-size: 15.5px; color: var(--ink-soft); margin-bottom: 8px; }
+  .step pre { margin: 8px 0 2px; }
+
+  /* ------ folder flow diagram ------ */
+  .flow {
+    display: flex; align-items: stretch; gap: 0; flex-wrap: wrap;
+    margin: 26px 0; font-family: var(--sans);
+  }
+  .flow .node {
+    background: var(--paper-raised); border: 1.5px solid var(--rule);
+    border-radius: 8px; padding: 14px 18px; min-width: 150px; flex: 1;
+  }
+  .flow .node .dir { font-family: var(--mono); font-size: 15px; font-weight: 700; color: var(--accent-deep); }
+  .flow .node .what { font-size: 13px; color: var(--ink-soft); margin-top: 5px; line-height: 1.45; }
+  .flow .arrow {
+    display: flex; align-items: center; padding: 0 10px;
+    color: var(--accent); font-size: 22px; font-family: var(--mono);
+  }
+  .flow-note {
+    font-family: var(--sans); font-size: 13.5px; color: var(--ink-faint);
+    border-left: 3px solid var(--rule); padding: 6px 0 6px 14px; margin: 18px 0;
+  }
+  .flow-note b { color: var(--ok); }
+
+  /* ------ stage signal chain ------ */
+  .chain { border-left: 2px solid var(--accent); margin: 30px 0 10px 8px; }
+  .stage { position: relative; padding: 4px 0 30px 34px; }
+  .stage:last-child { padding-bottom: 6px; }
+  .stage::before {
+    content: attr(data-n);
+    position: absolute; left: -21px; top: 2px;
+    width: 40px; height: 40px; border-radius: 50%;
+    background: var(--paper); border: 2px solid var(--accent);
+    color: var(--accent-deep); font-family: var(--mono); font-size: 13px; font-weight: 700;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .stage h3 { margin: 6px 0 6px; font-size: 20px; }
+  .stage h3 small {
+    font-family: var(--mono); font-size: 12px; color: var(--ink-faint);
+    font-weight: 400; margin-left: 10px; letter-spacing: 0;
+  }
+  .stage p { font-size: 15.5px; color: var(--ink-soft); margin-bottom: 6px; max-width: 640px; }
+  .stage .degrade {
+    font-family: var(--sans); font-size: 13px; color: var(--ok);
+  }
+  .stage .degrade::before { content: "⌁ graceful degradation — "; font-weight: 600; }
+
+  /* ------ tables ------ */
+  table {
+    width: 100%; border-collapse: collapse; margin: 18px 0 8px;
+    font-size: 15px; background: var(--paper-raised);
+  }
+  th {
+    font-family: var(--sans); font-size: 12px; letter-spacing: 0.12em;
+    text-transform: uppercase; text-align: left; color: var(--ink-faint);
+    padding: 10px 14px; border-bottom: 2px solid var(--rule);
+  }
+  td { padding: 10px 14px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  td:first-child { font-family: var(--mono); font-size: 13.5px; color: var(--accent-deep); white-space: nowrap; }
+  td.wrap { white-space: normal; }
+
+  /* ------ callouts ------ */
+  .callout {
+    background: var(--paper-raised); border: 1.5px solid var(--rule);
+    border-left: 4px solid var(--accent); border-radius: 6px;
+    padding: 16px 20px; margin: 20px 0; font-size: 15.5px; max-width: 700px;
+  }
+  .callout .tag {
+    font-family: var(--sans); font-size: 11.5px; font-weight: 700;
+    letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent);
+    display: block; margin-bottom: 6px;
+  }
+
+  /* ------ troubleshooting ------ */
+  .fix { border-top: 1px solid var(--rule); padding: 16px 0; max-width: 700px; }
+  .fix:last-child { border-bottom: 1px solid var(--rule); }
+  .fix .q { font-weight: 650; margin-bottom: 4px; }
+  .fix .a { font-size: 15.5px; color: var(--ink-soft); }
+
+  footer {
+    border-top: 4px double var(--rule); margin-top: 30px; padding-top: 22px;
+    font-family: var(--sans); font-size: 13px; color: var(--ink-faint);
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+  }
+  @media print {
+    body { background: #fff; font-size: 12.5px; }
+    pre { border: 1px solid #ccc; background: #f6f6f6; color: #222; }
+    nav, .arrow { break-inside: avoid; }
+    section { break-inside: avoid-page; margin-bottom: 40px; }
+  }
+  @media (max-width: 640px) {
+    .flow { flex-direction: column; }
+    .flow .arrow { transform: rotate(90deg); justify-content: center; padding: 4px 0; }
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+<header>
+  <div class="kicker">Field Guide · Local-First Metadata Toolkit</div>
+  <h1>Transcript <em>Pipeline</em></h1>
+  <p class="lede">Every step, from a raw transcript or media file to archive-ready metadata — entities, themes, quotes, timestamps, and PBCore&nbsp;2.1 XML.</p>
+  <div class="masthead-meta">
+    <span>Runs <b>entirely on your machine</b></span>
+    <span>Speech-to-text · <b>faster-whisper</b></span>
+    <span>Enrichment · <b>local Ollama</b></span>
+    <span>Test suite · <b>351 passing</b></span>
+  </div>
+</header>
+
+<nav>
+  <a href="#overview">What it does</a>
+  <a href="#setup">Setup</a>
+  <a href="#firstrun">First run in 30 seconds</a>
+  <a href="#folders">The folder workflow</a>
+  <a href="#stages">Inside the pipeline — 7 stages</a>
+  <a href="#outputs">The output files</a>
+  <a href="#modes">Two modes: full &amp; deterministic</a>
+  <a href="#config">Configuration</a>
+  <a href="#eval">Testing &amp; evaluation</a>
+  <a href="#trouble">Troubleshooting</a>
+</nav>
+
+<section id="overview">
+  <div class="sec-label"><span class="no">01</span><h2>What it does</h2></div>
+  <p>The Transcript Pipeline turns long-form spoken content — documentaries, interviews, oral histories, broadcast programs — into structured, searchable, standards-compliant metadata. You drop a transcript (or a raw audio/video file) into a folder and run one command. The pipeline transcribes if needed, cleans production credits and sponsor boilerplate, segments the text by topic, extracts entities across nine categories, pulls attributed quotes, aligns everything back to word-level timestamps, and exports a <strong>PBCore&nbsp;2.1 XML</strong> document that a media asset management system can ingest directly.</p>
+  <p>Nothing leaves your machine: transcription runs on <strong>faster-whisper</strong>, enrichment runs on a local <strong>Ollama</strong> model, and the only optional network calls are authority lookups (Wikidata&nbsp;/ Library of Congress) that you can skip entirely.</p>
+</section>
+
+<section id="setup">
+  <div class="sec-label"><span class="no">02</span><h2>Setup</h2></div>
+  <div class="steps">
+    <div class="step">
+      <div>
+        <h3>Create an environment &amp; install dependencies</h3>
+        <pre><code>python3 -m venv venv && source venv/bin/activate
+pip install -r requirements.txt</code></pre>
+      </div>
+    </div>
+    <div class="step">
+      <div>
+        <h3>Install the sentence model for topic segmentation</h3>
+        <pre><code>python -m spacy download en_core_web_sm</code></pre>
+      </div>
+    </div>
+    <div class="step">
+      <div>
+        <h3>Install Ollama and pull a model <em>(for enrichment)</em></h3>
+        <p>Skip this step if you only want the deterministic stages (<code>--no-llm</code>).</p>
+        <pre><code>ollama pull qwen2.5:14b     <span class="cm"># best quality — slower on laptops</span>
+ollama pull qwen2.5:7b      <span class="cm"># good balance for quick runs</span>
+ollama serve</code></pre>
+      </div>
+    </div>
+    <div class="step">
+      <div>
+        <h3>Verify everything is wired</h3>
+        <pre><code>python run.py status</code></pre>
+        <p>Reports the four workflow folders and whether Ollama is reachable.</p>
+      </div>
+    </div>
+  </div>
+  <div class="callout">
+    <span class="tag">Optional extras</span>
+    Speaker diarization needs <code>pyannote.audio</code> plus a Hugging&nbsp;Face token in <code>TRANSCRIPT_HF_TOKEN</code>. GLiNER adds a third NER pre-scan. Both are optional — the pipeline detects their absence and continues gracefully.
+  </div>
+</section>
+
+<section id="firstrun">
+  <div class="sec-label"><span class="no">03</span><h2>First run in 30 seconds</h2></div>
+  <p>A bundled sample transcript lets you prove the whole workflow before installing any LLM:</p>
+  <pre><code>cp docs/samples/sample-documentary-transcript.txt input/
+python run.py process --no-llm
+open output/sample-documentary-transcript/</code></pre>
+  <p class="note">Expected result: the run summary prints <code>ok</code> in about ten seconds, five output files appear (including a valid <code>pbcore.xml</code>), the input file moves to <code>archive/</code>, and the scratch folder cleans itself up. Once Ollama is running, drop <code>--no-llm</code> for full entity, theme, and quote enrichment.</p>
+</section>
+
+<section id="folders">
+  <div class="sec-label"><span class="no">04</span><h2>The folder workflow</h2></div>
+  <p>Four folders, one direction of travel. There is no database and no queue to manage — the filesystem is the state.</p>
+  <div class="flow">
+    <div class="node">
+      <div class="dir">input/</div>
+      <div class="what">Drop <b>.txt / .md</b> transcripts or <b>.mp3 .mp4 .wav .m4a .mov .flac</b> media here.</div>
+    </div>
+    <div class="arrow">→</div>
+    <div class="node">
+      <div class="dir">processing/</div>
+      <div class="what">Per-episode scratch space while a run is in flight.</div>
+    </div>
+    <div class="arrow">→</div>
+    <div class="node">
+      <div class="dir">output/&lt;slug&gt;/</div>
+      <div class="what">Six result files per episode — see §&nbsp;06.</div>
+    </div>
+  </div>
+  <div class="flow-note"><b>On success:</b> the consumed input is moved to <code>archive/</code> with a timestamp prefix and the scratch folder is deleted. <b style="color:var(--accent-deep)">On failure:</b> the scratch folder is kept for debugging, the input stays put, and the batch continues with the next file — one bad episode never kills a run.</div>
+  <pre><code>python run.py process                     <span class="cm"># everything in input/, full pipeline</span>
+python run.py process --no-llm            <span class="cm"># deterministic stages only</span>
+python run.py process --model qwen2.5:7b  <span class="cm"># pick the Ollama model per run</span>
+python run.py process --diarize           <span class="cm"># speaker labels for media inputs</span>
+python run.py status                      <span class="cm"># folder counts + Ollama reachability</span></code></pre>
+</section>
+
+<section id="stages">
+  <div class="sec-label"><span class="no">05</span><h2>Inside the pipeline — the seven stages</h2></div>
+  <p>Each episode moves through a fixed signal chain. Every stage that depends on an optional component knows how to degrade instead of crash.</p>
+  <div class="chain">
+    <div class="stage" data-n="01">
+      <h3>Ingest <small>pipeline/audio_ingest.py</small></h3>
+      <p>Media files are probed with ffprobe, converted with ffmpeg, and transcribed by faster-whisper with word-level timestamps and voice-activity filtering. Optional pyannote diarization assigns speaker labels. Models are cached in memory, so batch runs load the ~3&nbsp;GB Whisper weights once. Text inputs skip this stage entirely.</p>
+      <p class="degrade">no pyannote, no HF token, or a diarization error → NARRATOR-labeled transcript, run continues.</p>
+    </div>
+    <div class="stage" data-n="02">
+      <h3>Preprocess <small>pipeline/text_preprocessor.py</small></h3>
+      <p>Production credits and funder/sponsor boilerplate are stripped (top and tail), speaker turns are parsed, and the transcript is segmented into 10–25 topical chunks using sentence embeddings — cosine-similarity drops mark topic boundaries.</p>
+      <p class="degrade">embedding model unavailable → keyword-and-length fallback chunker.</p>
+    </div>
+    <div class="stage" data-n="03">
+      <h3>Extract &amp; enrich <small>pipeline/transcript_enricher.py · entity_extractor.py</small></h3>
+      <p>The core. Each segment goes through a unified LLM extraction pass (nine entity categories, titles, summaries), guided by spaCy/regex NER pre-scans. Weak categories get a gap-fill pass; low-recall categories get a self-review pass; themes are extracted by three-step decomposition. Every entity is then verified against the source text by a word-level hallucination filter, deduplicated across segments (with acronym matching), and normalized against controlled vocabularies. Malformed LLM responses are retried once with a strict-JSON instruction.</p>
+      <p class="degrade">a segment that still fails to parse is dropped with a warning — never silently, never fatally.</p>
+    </div>
+    <div class="stage" data-n="04">
+      <h3>Quotes <small>pipeline/quote_extractor.py</small></h3>
+      <p>Regex passes catch quoted dialogue (straight and curly quotes); an LLM pass samples head, middle, and tail windows of the full episode for notable statements. Each quote is speaker-attributed and scored for quotability.</p>
+      <p class="degrade">quote pass fails → episode enrichment survives; quotes are simply empty.</p>
+    </div>
+    <div class="stage" data-n="05">
+      <h3>Timestamp alignment <small>pipeline/timestamp_aligner.py</small></h3>
+      <p>Enriched chunks are aligned back to Whisper's word-level timings by anchor-word fuzzy matching — the first and last content words of each chunk are located in the spoken-word stream monotonically, immune to the label and credit edits made during preprocessing.</p>
+      <p class="degrade">no word timings → proportional distribution; unmatched chunks → interpolated between neighbors.</p>
+    </div>
+    <div class="stage" data-n="06">
+      <h3>Profile &amp; export <small>pipeline/episode_profiler.py · pbcore_exporter.py</small></h3>
+      <p>Everything assembles into a single episode profile — description, entities, themes, quality grade — and exports as a namespaced PBCore&nbsp;2.1 XML document with per-category subject elements, contributor/coverage placement rules, and fuzzy theme deduplication.</p>
+    </div>
+    <div class="stage" data-n="07">
+      <h3>Authority linking &amp; topic search <small>optional · authority_mapper.py · topic_matcher.py</small></h3>
+      <p>Entities can be linked to Wikidata QIDs (confidence-scored disambiguation, results cached on disk, rate-limited) and Library of Congress subject headings. A separate topic matcher scores trending topics against your enriched episode library for editorial reuse.</p>
+      <p class="degrade">network failures return empty results — enrichment output is never blocked by a lookup.</p>
+    </div>
+  </div>
+</section>
+
+<section id="outputs">
+  <div class="sec-label"><span class="no">06</span><h2>The output files</h2></div>
+  <table>
+    <tr><th>File</th><th>Contents</th></tr>
+    <tr><td>enriched.json</td><td class="wrap">The full enrichment record: nine entity categories with provenance, themes, per-segment titles and summaries, episode synthesis, run statistics.</td></tr>
+    <tr><td>profile.json</td><td class="wrap">The assembled episode profile — the single object downstream systems consume.</td></tr>
+    <tr><td>pbcore.xml</td><td class="wrap">PBCore 2.1 metadata document, correctly namespaced and escape-safe, ready for MAM ingestion.</td></tr>
+    <tr><td>quotes.json</td><td class="wrap">Attributed quotes and notable statements with quotability scores and tags.</td></tr>
+    <tr><td>timestamps.json</td><td class="wrap">Chunk → start/end second alignment (present for media inputs with word timings).</td></tr>
+    <tr><td>report.md</td><td class="wrap">Human-readable summary for quick review.</td></tr>
+  </table>
+</section>
+
+<section id="modes">
+  <div class="sec-label"><span class="no">07</span><h2>Two modes: full and deterministic</h2></div>
+  <h3>Full mode <span style="font-family:var(--sans);font-size:13px;color:var(--ink-faint)">(default — requires Ollama)</span></h3>
+  <p>Runs every stage including LLM extraction, gap-fill, self-review, theme decomposition, and the LLM quote pass. Model quality matters: <code>qwen2.5:14b</code> gives the best extraction but a full hour-long episode takes a while on laptop hardware; <code>qwen2.5:7b</code> is the practical default for iteration. The runner checks Ollama reachability up front and tells you if it isn't there.</p>
+  <h3>Deterministic mode <span style="font-family:var(--sans);font-size:13px;color:var(--ink-faint)">(--no-llm — runs anywhere)</span></h3>
+  <p>Credits/sponsor stripping, topic segmentation, regex quote extraction, profile assembly, and PBCore export — no LLM, no network, ~10 seconds per episode. Useful for smoke-testing the workflow, batch-preparing transcripts, or environments where no model is available.</p>
+</section>
+
+<section id="config">
+  <div class="sec-label"><span class="no">08</span><h2>Configuration</h2></div>
+  <p>Every tunable is an environment variable read by <code>pipeline/config.py</code> — export before running.</p>
+  <table>
+    <tr><th>Variable</th><th>Default</th><th>Purpose</th></tr>
+    <tr><td>TRANSCRIPT_OLLAMA_URL</td><td>http://localhost:11434/api/generate</td><td class="wrap">Ollama endpoint</td></tr>
+    <tr><td>TRANSCRIPT_MODEL</td><td>qwen2.5:14b</td><td class="wrap">Primary extraction model</td></tr>
+    <tr><td>TRANSCRIPT_GAPFILL_MODEL</td><td>qwen2.5:7b</td><td class="wrap">Model for the gap-fill pass</td></tr>
+    <tr><td>TRANSCRIPT_LLM_MAX_TOKENS</td><td>2048</td><td class="wrap">Hard output cap per LLM call</td></tr>
+    <tr><td>TRANSCRIPT_LLM_TIMEOUT</td><td>180</td><td class="wrap">Seconds per LLM call before retry</td></tr>
+    <tr><td>TRANSCRIPT_LLM_RETRIES</td><td>2</td><td class="wrap">Retries with exponential backoff on connection failure/timeout</td></tr>
+    <tr><td>TRANSCRIPT_WHISPER_MODEL</td><td>large-v3</td><td class="wrap">faster-whisper model for media inputs</td></tr>
+    <tr><td>TRANSCRIPT_HF_TOKEN</td><td><i>(unset)</i></td><td class="wrap">Hugging Face token — only needed for diarization</td></tr>
+    <tr><td>TRANSCRIPT_INPUT_DIR …</td><td>input, processing, output, archive</td><td class="wrap">Relocate any of the four workflow folders</td></tr>
+  </table>
+</section>
+
+<section id="eval">
+  <div class="sec-label"><span class="no">09</span><h2>Testing &amp; evaluation</h2></div>
+  <pre><code>pytest tests/ -q          <span class="cm"># 351 tests: behavior suites + regression pins</span></code></pre>
+  <p>Extraction quality is <em>measured</em>, not eyeballed. The evaluation harness scores pipeline output against a hand-labeled gold standard with fuzzy matching and reports per-category recall, precision, and F1. To evaluate on your own content:</p>
+  <div class="steps">
+    <div class="step"><div><h3>Run an episode through the pipeline</h3><p>Its <code>enriched.json</code> is the thing being scored.</p></div></div>
+    <div class="step"><div><h3>Label the gold file</h3><p>Follow the format in <code>eval/README.md</code> — label only what the transcript states, add aliases for every surface form, exclude sponsor names.</p></div></div>
+    <div class="step"><div><h3>Score it</h3><pre><code>python eval/gold_compare_full.py \
+    --gold eval/gold_standard/my-episode-gold.json \
+    --enriched output/my-episode-slug/enriched.json</code></pre></div></div>
+    <div class="step"><div><h3>Repeat across subject areas</h3><p>A single-episode gold set overfits quickly — trust aggregate numbers only after labeling two or more episodes from different domains.</p></div></div>
+  </div>
+</section>
+
+<section id="trouble">
+  <div class="sec-label"><span class="no">10</span><h2>Troubleshooting</h2></div>
+  <div class="fix">
+    <div class="q">“Ollama is not reachable”</div>
+    <div class="a">Start it with <code>ollama serve</code>, or rerun with <code>--no-llm</code> for the deterministic stages. The endpoint can be remote — point <code>TRANSCRIPT_OLLAMA_URL</code> at any machine running Ollama.</div>
+  </div>
+  <div class="fix">
+    <div class="q">ffmpeg not found (media inputs)</div>
+    <div class="a">Install it (<code>brew install ffmpeg</code> on macOS, <code>apt install ffmpeg</code> on Debian/Ubuntu). The pipeline detects a missing binary and tells you exactly this.</div>
+  </div>
+  <div class="fix">
+    <div class="q">Runs are slow in full mode</div>
+    <div class="a">Use a smaller model per run: <code>--model qwen2.5:7b</code> (or 3b for wiring checks). The 14b default optimizes quality, not speed. Whisper and diarization models are cached after the first file of a batch.</div>
+  </div>
+  <div class="fix">
+    <div class="q">Diarization silently off</div>
+    <div class="a">It requires <code>pyannote.audio</code> installed, <code>TRANSCRIPT_HF_TOKEN</code> set, and the <code>--diarize</code> flag. Missing any of the three → NARRATOR-only labels (by design, with a logged warning).</div>
+  </div>
+  <div class="fix">
+    <div class="q">An episode failed mid-batch</div>
+    <div class="a">Its scratch folder is preserved under <code>processing/&lt;slug&gt;/</code> with all intermediate files; the input stays in <code>input/</code> for a rerun. The rest of the batch completed independently.</div>
+  </div>
+</section>
+
+<footer>
+  <span>Transcript Pipeline · Field Guide</span>
+  <span>Local-first — no content leaves your machine</span>
+  <span>2026</span>
+</footer>
+
+</div>
+</body>
+</html>
