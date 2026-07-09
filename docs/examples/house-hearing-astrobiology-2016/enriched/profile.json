@@ -1,0 +1,3765 @@
+{
+  "episode_name": "house-hearing-astrobiology-2016",
+  "title": "House Hearing Astrobiology 2016",
+  "series": "Unknown",
+  "season": null,
+  "episode_number": null,
+  "ai_description": "The July 12, 2016, hearing before the U.S. House Committee on Science, Space, and Technology focused on advancements in space-based astrophysics and astronomical science, with key figures including Drs. Paul Hertz, Jim Ulvestad, Angela Olinto, Shelly Wright, and Christine Jones. The discussion covered historical observatories like the Hubble Space Telescope and future projects such as the James Webb Space Telescope (JWST), emphasizing the importance of public-private partnerships in advancing optical laser transmission surveys. Drs. Wright and Olinto highlighted challenges faced by competed grants and midscale programs due to flat or declining budgets, while Dr. Jones discussed the importance of making astronomical observations publicly available within a year for research and public engagement.",
+  "enrichment": {
+    "extractions": {
+      "people": "ALAN GRAYSON — Member\nAlexa — Intern\nAmbassador Beyer — Testimony\nBILL POSEY — Member\nBarbara Comstock — Chairwoman, Subcommittee on Research and Technology, Committee on Science, Space, and Technology\nBruce Westerman — Representative from Arkansas\nBryan, Texas — hometown of Mrs. Comstock's family\nCongressman Moolenaar — Legislation\nDarin LaHood — Representative from Illinois\nDonna F. Edwards — Ranking Minority Member, Subcommittee on Space, Committee on Science, Space, and Technology\nDr. Angela Olinto — Chair, Astronomy and Astrophysics Advisory Committee (AAAC), Homer J. Livingston Professor, Department of Astronomy and Astrophysics, Enrico Fermi Institute, University of Chicago\nDr. Shelly Wright — Assistant Professor, University of California, San Diego, Center for Astrophysics and Space Sciences, Breakthrough Listen Advisory Committee\nEddie Bernice Johnson — Ranking Member, Committee on Science, Space, and Technology\nEric Swalwell — Representative from California\nFred Drake — Scientist (1961)\nGary Palmer — Representative from Alabama\nHon. Brian Babin — Chairman, Subcommittee on Space, Committee on Science, Space, and Technology, U.S. House of Representatives\nKepler Mission Team — Researchers\nLamar S. Smith — Chairman, Committee on Science, Space, and Technology\nMICHAEL T. McCAUL — Member\nMO BROOKS — Member\nMax — Intern\nMr. Lucas — Congressional Representative from Oklahoma\nMr. Perlmutter — Speaker at seminar and symposium\nMr. Rohrabacher — Speaker/Politician\nPresident of the AAS — Astronomical Association President\nRANDY NEUGEBAUER — Member\nRalph Lee Abraham — Representative from Louisiana\nRanking Member Edwards — Subcommittee Member\nRanking Member Lipinski — Subcommittee Member\nRiccardo Giacconi — Nobel Prize-winning astronomer\nSTEPHEN KNIGHT — Member\nSara Barber — Fellow with Congress\nSarah — Miss Sarah Reese's name mentioned in passing\nShelley Wright — member of the Breakthrough Listen Advisory Committee and assistant professor at the University of California in San Diego\nSuzanne Bonamici — Representative from Oregon\nTHOMAS MASSIE — Member\nYuri Milner — Philanthropist\nZOE LOFGREN — Member",
+      "organizations": "American Astronomical Society — Professional society of astronomers in the United States\nArecibo Science Advocacy Partnership — Non-government organization\nAssociation of Universities for Research and Astronomy — Non-profit organization\nAstronomy and Astrophysics Advisory Committee (AAAC) — Advisory committee for astronomy and astrophysics\nBerkeley — University\nBreakthrough Listen Project — Project focused on searching for intelligent life in the universe\nCongress — Legislative body\nDOE (Department of Energy) — Government department\nEnrico Fermi Institute — Research institute at the University of Chicago\nFEMA (Federal Emergency Management Agency) — Response Agency\nGlobal Oscillations Network Group — Interagency Project\nINCLUDES — Initiative by NSF\nInspector General — Office within an organization\nLIGO (Laser Interferometer Gravitational-Wave Observatory) — Scientific collaboration\nLSST (Large Synoptic Survey Telescope) — Future astronomical survey telescope\nLeuschner Observatories — Astronomical observatory\nNASA (National Aeronautics and Space Administration) — Government agency\nNOAO — National Optical Astronomy Observatory\nNRAO — National Radio Astronomy Observatory\nGovernment Publishing Office\nRayburn House Office\nEuropean Space Agency\nCanadian Space\nAgency\nNASA\n- U.S. Air Force\nDaniel K. Inouye Solar Telescope - Upcoming astronomical observatory\nINSPIRE Act - Legislation mentioned by Representative Comstock\nGemini Observatory - International astronomy project\nAtacama Large Millimeter Array (ALMA) - International astronomy project",
+      "locations": "40 telescopes — Referring to NOAO's telescopes since 2004\nAppendix II — Document section\nArecibo — Radio telescope in Puerto Rico (mentioned as a comparison)\nArizona — Location of telescope\nAtlanta — City where the speaker grew up\nAustin — capital of Texas, USA\nAustralia — Location of Parkes radio telescope\nBoulder, Colorado — Location of the Global Oscillations Network Group\nCape — Location for Apollo launches, near NASA Kennedy Space Center\nChicago, Illinois — Home to the Enrico Fermi Institute\nChina — Country collaborating on FAST telescope\nConnecticut — Member location\nDallas — Location of memorial service\nDark Energy Survey — Survey telescope\nDayton, Ohio — Grew up near Wright-Patterson Air Force Base and Neil Armstrong Space Museum\nGoldstone — NASA radar for asteroid tracking\nGrapevine — city in Texas, USA\nHL Tau — Star, 450 light-years away\n- Washington, D.C.\n- Houston\n- Johnson Space Center\n- Oklahoma\n- California\n- Wisconsin\n- Florida\n- Maryland\n- Oregon\n- Massachusetts\n- Virginia\n- Georgia\n- Louisiana\n- Alabama\n- New York\n- Kentucky\n- South Carolina\n- Hawaii\n- The District of Columbia\n- The United States\n- The Milky Way\n- Optical laser transmission surveys — A promising field of inquiry discussed by Representative Brian Babin",
+      "dates_and_time_periods": "400 million years after the Big Bang — time frame for detecting galaxies with Hubble Space Telescope\nAugust — Meeting date to discuss next phases of optical SETI and infrared study experiment\nFebruary — discussion on the historic breakthrough of gravitational wave observations\nJanuary — month when conference will be held in Grapevine\nJune 2020 — Revised project schedule with an 80% probability of being met\nlast decade — Period during which success rates declined in grants and programs\nlate 2019 — Initial project schedule for completion (6% probability of being met)\nmid-2020s — launch period for Wide Field Infrared Survey Telescope (WFIRST)\ntwo weeks — Duration the record will remain open for additional comments and questions\n1960 — SETI is predominantly conducted\n1961 — came up with the famous\n1977 — there has been roughly a flat rate of refereed\n1995 — over 3,000 exoplanets have been identified,\n2000 — seven of the eight people to receive Nobel\n2004 — year referenced in transcript\n2010 — by the National Academies\n2012 — to 2021, as outlined in the New Worlds,\n2013 — because there was a two-year delay in access to the\n2016 — __________\n2017 — ______________________________________________________________________________\n2018 — year referenced in transcript\n2021 — as outlined in the New Worlds,",
+      "technology": "ALMA (Atacama Large Millimeter/submillimeter Array) — Observatory for studying exoplanets and cosmic phenomena\nApollo testing — historical testing conducted in Chamber A\nBreakthrough Listen — SETI initiative\nChamber A — Thermal vacuum testing chamber used for simulating space environment\nChandra — X-ray observatory\nCompton Gamma Ray Observatory — Part of NASA's Great Observatories, aimed at observing the universe over the entire electromagnetic spectrum\nGemini Planet Imager — Instrument for imaging planets and obtaining low-resolution spectroscopy\nGoldstone radar — Part of NASA's deep space network, smaller dish than Arecibo\nHigh-resolution spectrograph — Device for measuring masses of planets\nHubble — Space telescope\nI love Lucy — Television show used as a metaphor\nInternational Space Station (ISS) — Space station for international collaboration\nJWST — James Webb Space Telescope\nKepler mission — NASA mission that found an exoplanet orbiting two suns\nLISA Pathfinder — Laser Interferometer Space Antenna (LISA) pathfinder mission\nLarge Synoptic Survey Telescope (LSST) — highest priority ground-based recommendation, will revolutionize modern astrophysics\nOrion — Deep space exploration vehicle\nSLS (Space Launch System) — A powerful launch vehicle for future NASA missions\nSpitzer Space Telescope — Part of NASA's Great Observatories, aimed at observing the universe over the entire electromagnetic spectrum\nWFIRST (Wide Field Infrared Surveyor) — future space observatory mentioned in the segment\nWebb telescope — next-generation space observatory designed for exoplanet studies through transit spectroscopy and direct imaging\ncutting-edge detectors — Advanced equipment used in multi-messenger astronomy\nelectromagnetic pulses — Potential manmade or natural phenomena that can disrupt communications and electrical grids\nground-based missions — Astronomical observations from Earth-based telescopes\nground-based observatories — used through universities for testing new instrumentation\nlarge mirrors — Essential components for future observatories\nnear-infrared SETI experiment — First-ever program designed to search for extraterrestrial intelligence in the near-infrared spectrum\noptical SETI — Search for extraterrestrial intelligence using optical signals\noscillating universe model — Model suggesting the universe expands and contracts\nplanetarium — Venue for educational programs and shows about celestial objects\nreceiver — Component for FAST telescope\nsmall-based facilities — used for innovative new instrumentation testing\nspace-based telescopes — advanced technology platforms for astrophysics research\nspacecraft — Vehicle to carry the telescope\nx-ray scanners — Security screening technology\n- Wide Field Infrared Survey Telescope (WFIRST)\n- Thirty Meter Telescope\n- IRIS (First Light Instrument for the future Thirty Meter Telescope)\n- Jim Ulvestad — Director of Division of Astronomical Sciences at NSF\n- Christine Jones — Senior Astrophysicist at Smithsonian Astrophysical Observatory, President of American Astronomical Society\n- Memorial service in Dallas — Attended by Ranking Member Eddie Bernice Johnson",
+      "scientific_concepts": "Big Bang — theory describing the origin and evolution of the universe\nDecadal survey — A process that sets priorities for large space missions based on scientific recommendations\nEarth-like planet — Planet similar to Earth in size, composition, or potential habitability\nFront pages of major newspapers — public interest and media coverage of astronomical discoveries\nJupiter-like orbits — Orbits similar to Jupiter's around stars\nL2 Lagrange point — Location in space where gravitational forces balance out, allowing a spacecraft to remain relatively stationary relative to two larger bodies\nNeutron stars — Compact, dense stellar remnants\nPulsars — Highly magnetized rotating neutron stars that emit beams of electromagnetic radiation\nRubble pile — Type of asteroid composition\nSETI (Search for Extraterrestrial Intelligence) — Scientific pursuit to detect technological transmissions from other intelligent life in the universe\nSolid iron mass — Type of asteroid composition\nSpace-time — Concept related to relativity and gravitational waves\narchive — Collection of astronomical data\nBreakthrough Listen — Large-scale astronomical survey for detecting potential signs of intelligent extraterrestrial life\nExoplanet — Planet outside the solar system\nHubble Space Telescope — Orbiting observatory that has produced some of the most detailed images of the universe\nJames Webb Space Telescope (JWST) — Next-generation space telescope set to launch in 2018 for studying distant objects and exoplanets\nLarge Synoptic Survey Telescope (LSST) — Ground-based observatory designed to survey the entire visible sky every few nights\nMultimessenger astronomy — Approach that uses multiple types of signals (e.g., light, particles, gravitational waves) to study astronomical phenomena\nOptical laser — Type of laser used in various applications including space communications and experiments\nSpectroscopy — Technique for analyzing the interaction between matter and electromagnetic radiation to determine chemical composition\n- Physical phenomena (e.g., environmental effects, stress fractures, instability under load)\n- Engineering principles (e.g., efficiency ratio, load-to-weight ratio)\n- None explicitly mentioned\n- Economic models (e.g., death spiral of rising unit costs)\n- None explicitly mentioned\n- Physical forces and effects (e.g., friction loss, operational physics)\n- Thermal vacuum testing\n- Cryo-temperature conditions\n- Material science concepts (e.g., composite materials, material fatigue)\n- Composite materials in telescope construction\n- Material fatigue of space-based observatory components\n- Paul Hertz — Director of Astrophysics Division at NASA\n- Angela Olinto — Chair of Astronomy and Astrophysics Advisory Committee, University of Chicago\n- Shelly Wright — Assistant Professor at the University of California, San Diego, Center for Astrophysics and Space Sciences",
+      "events_and_milestones": "2016 budget request — Funding for enhancing space weather prediction\n2016 funding appropriation — NASA's fiscal year 2016 budget for astrophysics and astronomy\n2018 launch of James Webb Space Telescope — detection of light from first stars and galaxies after Big Bang\nAlmost 3,000 exoplanets discovered — Significant milestone in exoplanet discovery\nApollo launches — Major events that influenced early interest in astronomy\nBreakthrough Listen operations began — Launch of major SETI initiative\nCosmos series by Carl Sagan — Educational program that sparked interest in astronomy\nFirst-ever near-infrared SETI experiment — Development of a new program in SETI research\nHubble Space Telescope development and operation challenges — Mentioned as facing threats and being the subject of late-night jokes\nINSPIRE Act — Passed earlier on this Committee, aimed at increasing women's participation in STEM fields\nJWST project on track — Executing re-plan laid out in 2010 with consistent funding from Congress\nJames Webb Space Telescope testing at Johnson Space Center's Chamber A — upcoming event\nKepler spacecraft discoveries — Led to the estimation of Earth-sized exoplanets in habitable zones around sun-like stars\nWebb telescope launch — planned to examine the makeup of known exoplanets through both transit spectroscopy and direct imaging\ndecline in success rates from 30 percent to 20 percent — Significant decrease in research funding approval\npresent day — New discoveries about extrasolar planets have changed the Drake Equation's predictions\nJWST Development Initiated\nGravitational Waves Detected\nLSST Construction Scheduled\nKepler Mission Success\nNSF Grants Support International Collaboration\nArecibo Observatory Near End of Lifecycle\n- JWST end-to-end testing begins\n- NASA FY2016 budget approved ($1.35B for astrophysics)\n- Hubble Space Telescope's impact on public engagement\n- Exoplanet discoveries (3,000+ confirmed in 10 years)\n- James Webb Space Telescope launch imminent (2018)\n- Transiting Exoplanet Survey Satellite scheduled (2017)\n- LSST and other ground-based telescopes planned\n- New Worlds, New Horizons decadal survey completed",
+      "statistics_and_measurements": "$1.35 billion — Amount appropriated to NASA for astrophysics and astronomy in fiscal year 2016\n$100 million — Additional budget for observatory construction projects in fiscal year 2016\n$100 million — Funding for Breakthrough Listen\n$17 million — Flat rate of refereed publications about SETI since 1977\n$17 million — cost for the Large Synoptic Survey Telescope construction\n$246 million — Annual budget of the Division of Astronomical Sciences at NSF\n$250,000 students — Number of students enrolled in Undergraduate Astro 101 courses annually\n$300,000 — Cost of REU program at Smithsonian\n$5.9 billion — estimated cost of Webb telescope\n$80 million — Additional budget allocated after re-baselining in 2013 (inferred from context)\n10 million transient sources per night — Number of new astronomical sources detected by Large Synoptic Survey Telescope each night\n10% of all college students — Percentage of college students taking Undergraduate Astro 101 courses\n10,000 years — Duration of human civilization\n11 billion rocky, Earth-sized exoplanets — Estimate in the Milky Way alone\n17,000 engineers — workforce involved in developing Webb telescope\n20 percent — current funding rate after the decrease\n20 years — Duration of REU program at Smithsonian\n22 percent — Probability of finding an Earth-like planet around a sun-like star (one in five)\n3 billion years — Age of life on Earth\n3,000 exoplanets identified since 1995 — Number of known exoplanets\n$246\nmillion — plus major observatory construction projects with an\n30 percent — to 20 percent, and this is affecting the morale of the\n73 percent — have been women,\n80 percent — of all of\n50 percent\n100 percent\n24 hours — a day, seven days a week, 365 days a year and\n4,500 miles — per hour\n500 meters — in diameter\n1.3 billion — light years away from fields in Washington and Louisiana\n246\nmillion — plus major observatory construction projects with an\n13 billion — years ago, only 400 million\n400 million — years after the Big Bang\n10\nmillion — transient sources per night\n- 400 students — number receiving bachelor's degrees in astronomy annually\n- 3,000 exoplanets — confirmed existence of nearly this many throughout the universe in the past decade\n- 8 exoplanets — number being roughly the size of Earth and residing in a habitable range of their stars",
+      "themes": "Comparison with other telescopes — Goldstone, Pan-STARRS, Dark Energy Survey, LSST\nCybersecurity Threats — Discussion on potential electromagnetic pulses affecting critical infrastructure\nData Mining — Use of software to analyze existing data sets for unusual signals\nExoplanet Diversity — highlighting the variety and uniqueness of exoplanets discovered by various telescopes\nExoplanets — studying planets outside our solar system\nExtraterrestrial Life — Discussion about the likelihood and search for intelligent life in the universe\nGalaxies, Stars, Planets — understanding celestial bodies and their formation\nGovernment and private sector collaboration — Vital for creating a sustainable community of SETI researchers\nImportance of Decadal Surveys in Mission Planning — Emphasizing the need to prioritize based on available resources and technology\nMerit-based review process — Process used to set program priorities\nNSF Funding — Discussion of NSF's role in funding major astronomy projects\nOperational vs. Research Roles — Balancing between transitioning research capabilities to operations and maintaining long-term research focus\nProject Management — Challenges and adjustments in the telescope's development\nPublic Participation — Emphasis on the public's ability to participate in and benefit from these projects\nPublic and private support for astronomy — Importance of funding in advancing astronomical discoveries\nPublic-Private Partnerships — Strengthening collaborations between private sector groups like the Breakthrough Listen project and government agencies for exoplanet surveys and astrobiology exploration.\nOptical Laser Technology — Potential advancements in using optical lasers in astronomical research, though not explicitly mentioned, it is implied as a future area of focus.\nInnovation vs Cost/affordability trade-offs\nCompetition and corporate/organizational rivalry\nHuman stakes: risk, pressure, personal sacrifice by test pilots and engineers\nHeritage, legacy, and historical continuity in engineering/aerospace\nEngineering under extreme time/budget/political pressure\nInternational dimensions and cooperation\n- Scientific Discoveries and Advancements\n- Congressional Oversight and Funding\n- Public Engagement and Education\n- Technological Innovation and Development\n- Interdisciplinary Collaboration\n- Exoplanet Exploration and Habitable Worlds\n- Legacy and Future Directions in Astronomy"
+    },
+    "structured_entities": {
+      "people": [
+        {
+          "name": "ALAN GRAYSON",
+          "description": "Member",
+          "category": "people",
+          "confidence": 0.9,
+          "role": "Member",
+          "role_type": "mentioned",
+          "affiliation": null,
+          "is_primary": false,
+          "aliases": [],
+          "segments_present": [
+            0
+          ],
+          "id": "32ae45fc-ca73-5d0b-812d-034fe8203d52"
+        },
+        {
+          "name": "Alexa",
+          "description": "Intern",
+          "category": "people",
+          "confidence": 0.9,
+          "role": "Intern",
+          "role_type": "mentioned",
+          "affiliation": null,
+          "is_primary": false,
+          "aliases": [],
+          "segments_present": [
+            31
+          ],
+          "id": "fc9566a2-7e27-5e7f-afe8-b82f714739e7"
+        },
+        {
+          "name": "Ambassador Beyer",
+          "description": "Testimony",
+          "category": "people",
+          "confidence": 0.9,
+          "role": "Testimony",
+          "role_type": "mentioned",
+          "affiliation": null,
+          "is_primary": false,
+          "aliases": [],
+          "segments_present": [
+            35
+          ],
+          "id": "14fe8192-feb7-5882-a1f5-cbf6c0d17845"
+        },
+        {
+          "name": "BILL POSEY",
+          "description": "Member",
+          "category": "people",
+          "confidence": 0.9,
+          "role": "Member",
+          "role_type": "mentioned",
+          "affiliation": null,
+          "is_primary": false,
+          "aliases": [],
+          "segments_present": [
+            0
+          ],
+          "id": "a35c8105-9437-5950-b796-8365153839da"
+        },
+        {
+          "name": "Barbara Comstock",
+          "description": "Chairwoman, Subcommittee on Research and Technology, Committee on Science, Space, and Technology",
+          "category": "people",
+          "confidence": 1.0,
+          "role": "Chairwoman",
+          "role_type": "mentioned",
+          "affiliation": "Subcommittee on Research and Technology, Committee on Science, Space, and Technology",
+          "is_primary": true,
+          "aliases": [],
+          "segments_present": [
+            0,
+            1
+          ],
+          "id": "7457fc14-afff-5c77-aeac-eb5e97935600"
+        },
+        {
+          "name": "Bruce Westerman",
+          "description": "Representative from Arkansas",
+          "category": "people",
+          "confidence": 1.0,
+          "role": "Representative from Arkansas",
+          "role_type": "mentioned",
+          "affiliation": null,
+          "is_primary": true,
+          "aliases": [],
+          "segments_present": [
+            0,
+            1
+          ],
+          "id": "701d1ba7-3c16-5059-915c-213d2f1845d3"
+        },
+        {
+          "name": "Bryan, Texas",
+          "description": "hometown of Mrs. Comstock's family",
+          "category": "people",
+          "confidence": 0.9,
+          "role": "hometown",
+          "role_type": "mentioned",
+          "affiliation": "Mrs. Comstock's family",
+          "is_primary": false,
+          "aliases": [],
+          "segments_present": [
+            6
+          ],
+          "id": "b1364438-c306-5fef-a059-aef3b744a136"
+        },
+        {
+          "name": "Congressman Moolenaar",
+          "description": "Legislation",
+          "category": "people",
+          "confidence": 0.9,
+          "role": "Legislation",
+          "role_type": "mentioned",
+          "affiliation": null,
+          "is_primary": false,
+          "aliases": [],
+          "segments_present": [
+            35
+          ],
+          "id": "a064e4ea-d79d-57c9-a185-b40da33fbdcc"
+        },
+        {
+          "name": "Darin LaHood",
+          "description": "Representative from Illinois",
+          "category": "people",
+          "confidence": 0.9,
+          "role": "Representative from Illinois",
+          "role_type": "mentioned",
+          "affiliation": null,
+          "is_primary": false,
+          "aliases": [],
+          "segments_present": [
+            1
+          ],
+          "id": "7a5ff812-57d0-5b44-85ec-686628421d31"
+        },
+        {
+          "name": "Donna F. Edwards",
+          "description": "Ranking Minority Member, Subcommittee on Space, Committee on Science, Space, and Technology",
+          "category": "people",
+          "confidence": 1.0,
+          "role": "Ranking Minority Member",
+          "role_type": "mentioned",
+          "affiliation": "Subcommittee on Space, Committee on Science, Space, and Technology",
+          "is_primary": true,
+          "aliases": [],
+          "segments_present": [
+            0,
+            1
+          ],
+          "id": "4139aa80-e85d-5cc8-852f-7b5e5a8684fb"
+        },
+        {
+          "name": "Dr. Angela Olinto",
+          "description": "Chair, Astronomy and Astrophysics Advisory Committee (AAAC), Homer J. Livingston Professor, Department of Astronomy and Astrophysics, Enrico Fermi Institute, University of Chicago",
+          "category": "people",
+          "confidence": 1.0,
+          "role": "Chair",
+          "role_type": "mentioned",
+          "affiliation": "Astronomy and Astrophysics Advisory Committee (AAAC), Homer J. Livingston Professor, Department of Astronomy and Astrophysics, Enrico Fermi Institute, University of Chicago",
+          "is_primary": true,
+          "aliases": [],
+          "segments_present": [
+            2,
+            8
+          ],
+          "id": "a612686f-9b6f-5334-9db7-85126b798746"
+        },
+        {
+          "name": "Dr. Shelly Wright",
+          "description": "Assistant Professor, University of California, San Diego, Center for Astrophysics and Space Sciences, Breakthrough Listen Advisory Committee",
+          "category": "people",
+          "confidence": 1.0,
+          "role": "Assistant Professor",
+          "role_type": "expert",
+          "affiliation": "University of California, San Diego, Center for Astrophysics and Space Sciences, Breakthrough Listen Advisory Committee",
+          "is_primary": true,
+          "aliases": [],
+          "segments_present": [
+            2,
+            14
+          ],
+          "id": "8f7eb17e-1808-5eda-9b9b-3b8f3f531c99"
+        },
+        {
+          "name": "Eddie Bernice Johnson",
+          "description": "Ranking Member, Committee on Science, Space, and Technology",
+          "category": "people",
+          "confidence": 1.0,
+          "role": "Ranking Member",
+          "role_type": "mentioned",
+          "affiliation": "Committee on Science, Space, and Technology",
+          "is_primary": true,
+          "aliases": [],
+          "segments_present": [
+            0,
+            1,
+            8
+          ],
+          "id": "7bd0b317-94d4-5512-9827-0945bd16c00b"
+        },
+        {
+          "name": "Eric Swalwell",
+          "description": "Representative from California",
+          "category": "people",
+          "confidence": 0.9,
+          "role": "Representative from California",
+          "role_type": "mentioned",
+          "affiliation": null,
+          "is_primary": false,
+          "aliases": [],
+          "segments_present": [
+            1
+          ],
+          "id": "2aae6823-e365-5a8f-8557-60453602c3af"
+        },
+        {
+          "name": "Fred Drake",
+          "description": "Scientist (1961)",
+          "category": "people",
+          "confidence": 0.9,
+          "role": "Scientist (1961)",
+          "role_type": "expert",
+          "affiliation": null,
+          "is_primary": false,
+          "aliases": [],
+          "segments_present": [
+            31
+          ],
+          "id": "ac187d02-3899-5604-89d9-2d6c3e89e45f"
+        },
+        {
+          "name": "Gary Palmer",
+          "description": "Representative from Alabama",
+          "category": "people",
+          "confidence": 0.9,
+          "role": "Representative from Alabama",
+          "role_type": "mentioned",
+          "affiliation": null,
+          "is_primary": false,
+          "aliases": [],
+          "segments_present": [
+            1
+          ],
+          "id": "f9a17d38-005a-55d2-84da-fb667a7db977"
+        },
+        {
+          "name": "Hon. Brian Babin",
+          "description": "Chairman, Subcommittee on Space, Committee on Science, Space, and Technology, U.S. House of Representatives",
+          "category": "people",
+          "confidence": 0.9,
+          "role": "Chairman",
+          "role_type": "official",
+          "affiliation": "Subcommittee on Space, Committee on Science, Space, and Technology, U.S. House of Representatives",
+          "is_primary": false,
+          "aliases": [],
+          "segments_present": [
+            2
+          ],
+          "id": "d5cf8456-3d6f-55c4-94ca-44939a291ec7"
+        },
+        {
+          "name": "Kepler Mission Team",
+          "description": "Researchers",
+          "category": "people",
+          "confidence": 0.9,
+          "role": "Researchers",
+          "role_type": "expert",
+          "affiliation": null,
+          "is_primary": false,
+          "aliases": [],
+          "segments_present": [
+            15
+          ],
+          "id": "fdc6a484-f361-593e-8869-f43b3c973737"
+        },
+        {
+          "name": "Lamar S. Smith",
+          "description": "Chairman, Committee on Science, Space, and Technology",
+          "category": "people",
+          "confidence": 1.0,
+          "role": "Chairman",
+          "role_type": "official",
+          "affiliation": "Committee on Science, Space, and Technology",
+          "is_primary": true,
+          "aliases": [],
+          "segments_present": [
+            0,
+            1
+          ],
+          "id": "50349751-c204-55ae-a645-1815243b7a1e"
+        },
+        {
+          "name": "MICHAEL T. McCAUL",
+          "description": "Member",
+          "category": "people",
+          "confidence": 0.9,
+          "role": "Member",
+          "role_type": "mentioned",
+          "affiliation": null,
+          "is_primary": false,
+          "aliases": [],
+          "segments_present": [
+            0
+          ],
+          "id": "c8efbff7-9b71-5028-8548-37809aaee2cc"
+        },
+        {
+          "name": "MO BROOKS",
+          "description": "Member",
+          "category": "people",
+          "confidence": 0.9,
+          "role": "Member",
+          "role_type": "mentioned",
+          "affiliation": null,
+          "is_primary": false,
+          "aliases": [],
+          "segments_present": [
+            0
+          ],
+          "id": "a9425cce-475f-53b4-8270-a89902a62bfb"
+        },
+        {
+          "name": "Max",
+          "description": "Intern",
+          "category": "people",
+          "confidence": 0.9,
+          "role": "Intern",
+          "role_type": "mentioned",
+          "affiliation": null,
+          "is_primary": false,
+          "aliases": [],
+          "segments_present": [
+            31
+          ],
+          "id": "c6d1be15-3f95-51f2-b0eb-50666f160ff0"
+        },
+        {
+          "name": "Mr. Lucas",
+          "description": "Congressional Representative from Oklahoma",
+          "category": "people",
+          "confidence": 1.0,
+          "role": "Congressional Representative from Oklahoma",
+          "role_type": "mentioned",
+          "affiliation": null,
+          "is_primary": true,
+          "aliases": [],
+          "segments_present": [
+            25,
+            26,
+            27
+          ],
+          "id": "3a29bbcb-5286-5114-928e-199025853258"
+        },
+        {
+          "name": "Mr. Perlmutter",
+          "description": "Speaker at seminar and symposium",
+          "category": "people",
+          "confidence": 1.0,
+          "role": "Speaker",
+          "role_type": "mentioned",
+          "affiliation": "seminar and symposium",
+          "is_primary": true,
+          "aliases": [],
+          "segments_present": [
+            34,
+            36
+          ],
+          "id": "5d0132ff-629d-5e79-a3e4-344e8b0e1bff"
+        },
+        {
+          "name": "Mr. Rohrabacher",
+          "description": "Speaker/Politician",
+          "category": "people",
+          "confidence": 1.0,
+          "role": "Speaker/Politician",
+          "role_type": "mentioned",
+          "affiliation": null,
+          "is_primary": true,
+          "aliases": [],
+          "segments_present": [
+            28,
+            29,
+            30,
+            31
+          ],
+          "id": "b725c25a-fcd1-5ac8-be73-18c8af00de4d"
+        },
+        {
+          "name": "President of the AAS",
+          "description": "Astronomical Association President",
+          "category": "people",
+          "confidence": 0.9,
+          "role": "Astronomical Association President",
+          "role_type": "subject",
+          "affiliation": null,
+          "is_primary": false,
+          "aliases": [],
+          "segments_present": [
+            17
+          ],
+          "id": "19aceeb8-7388-57fd-8f04-7b1e03bf910d"
+        },
+        {
+          "name": "RANDY NEUGEBAUER",
+          "description": "Member",
+          "category": "people",
+          "confidence": 0.9,
+          "role": "Member",
+          "role_type": "mentioned",
+          "affiliation": null,
+          "is_primary": false,
+          "aliases": [],
+          "segments_present": [
+            0
+          ],
+          "id": "10c4a2ac-6ec4-5c5c-bfa3-68de77d7c01a"
+        },
+        {
+          "name": "Ralph Lee Abraham",
+          "description": "Representative from Louisiana",
+          "category": "people",
+          "confidence": 0.9,
+          "role": "Representative from Louisiana",
+          "role_type": "mentioned",
+          "affiliation": null,
+          "is_primary": false,
+          "aliases": [],
+          "segments_present": [
+            1
+          ],
+          "id": "6544ac5f-98df-5440-8c09-c896b73c7664"
+        },
+        {
+          "name": "Ranking Member Edwards",
+          "description": "Subcommittee Member",
+          "category": "people",
+          "confidence": 1.0,
+          "role": "Subcommittee Member",
+          "role_type": "mentioned",
+          "affiliation": null,
+          "is_primary": true,
+          "aliases": [],
+          "segments_present": [
+            11,
+            12,
+            16
+          ],
+          "id": "1d927d45-5281-56f9-9310-40ce20a95767"
+        },
+        {
+          "name": "Ranking Member Lipinski",
+          "description": "Subcommittee Member",
+          "category": "people",
+          "confidence": 0.9,
+          "role": "Subcommittee Member",
+          "role_type": "mentioned",
+          "affiliation": null,
+          "is_primary": false,
+          "aliases": [],
+          "segments_present": [
+            12
+          ],
+          "id": "bd0166c7-afe8-5067-b154-7f13acbed9cc"
+        },
+        {
+          "name": "Riccardo Giacconi",
+          "description": "Nobel Prize-winning astronomer",
+          "category": "people",
+          "confidence": 0.9,
+          "role": "Nobel Prize-winning astronomer",
+          "role_type": "mentioned",
+          "affiliation": null,
+          "is_primary": false,
+          "aliases": [],
+          "segments_present": [
+            17
+          ],
+          "id": "ec696c35-0ff1-53f7-abe4-d8f23b6cabce"
+        },
+        {
+          "name": "STEPHEN KNIGHT",
+          "description": "Member",
+          "category": "people",
+          "confidence": 0.9,
+          "role": "Member",
+          "role_type": "mentioned",
+          "affiliation": null,
+          "is_primary": false,
+          "aliases": [],
+          "segments_present": [
+            0
+          ],
+          "id": "eb105401-601e-548c-91ce-00a7d41be112"
+        },
+        {
+          "name": "Sara Barber",
+          "description": "Fellow with Congress",
+          "category": "people",
+          "confidence": 0.9,
+          "role": "Fellow with Congress",
+          "role_type": "mentioned",
+          "affiliation": null,
+          "is_primary": false,
+          "aliases": [],
+          "segments_present": [
+            5
+          ],
+          "id": "f3979dd3-8f0e-50d1-bc77-4621921ba657"
+        },
+        {
+          "name": "Sarah",
+          "description": "Miss Sarah Reese's name mentioned in passing",
+          "category": "people",
+          "confidence": 0.9,
+          "role": "Miss Sarah Reese's name mentioned in passing",
+          "role_type": "mentioned",
+          "affiliation": null,
+          "is_primary": false,
+          "aliases": [],
+          "segments_present": [
+            5
+          ],
+          "id": "1091d7c6-edb1-5733-88e4-e148f421b40a"
+        },
+        {
+          "name": "Shelley Wright",
+          "description": "member of the Breakthrough Listen Advisory Committee and assistant professor at the University of California in San Diego",
+          "category": "people",
+          "confidence": 0.9,
+          "role": "member",
+          "role_type": "mentioned",
+          "affiliation": "the Breakthrough Listen Advisory Committee and assistant professor at the University of California in San Diego",
+          "is_primary": false,
+          "aliases": [],
+          "segments_present": [
+            9
+          ],
+          "id": "7a8da80a-23a8-590c-8ffe-51ab84247f3f"
+        },
+        {
+          "name": "Suzanne Bonamici",
+          "description": "Representative from Oregon",
+          "category": "people",
+          "confidence": 1.0,
+          "role": "Representative from Oregon",
+          "role_type": "mentioned",
+          "affiliation": null,
+          "is_primary": true,
+          "aliases": [],
+          "segments_present": [
+            0,
+            1
+          ],
+          "id": "88803780-5898-5d90-8c9a-e9f1e4831cfa"
+        },
+        {
+          "name": "THOMAS MASSIE",
+          "description": "Member",
+          "category": "people",
+          "confidence": 0.9,
+          "role": "Member",
+          "role_type": "mentioned",
+          "affiliation": null,
+          "is_primary": false,
+          "aliases": [],
+          "segments_present": [
+            0
+          ],
+          "id": "e1fbaac3-c978-54cd-9728-b385fd44de1a"
+        },
+        {
+          "name": "Yuri Milner",
+          "description": "Philanthropist",
+          "category": "people",
+          "confidence": 0.9,
+          "role": "Philanthropist",
+          "role_type": "mentioned",
+          "affiliation": null,
+          "is_primary": false,
+          "aliases": [],
+          "segments_present": [
+            15
+          ],
+          "id": "73e5f3a6-75fd-563a-8702-edbfb8f026ee"
+        },
+        {
+          "name": "ZOE LOFGREN",
+          "description": "Member",
+          "category": "people",
+          "confidence": 0.9,
+          "role": "Member",
+          "role_type": "mentioned",
+          "affiliation": null,
+          "is_primary": false,
+          "aliases": [],
+          "segments_present": [
+            0
+          ],
+          "id": "dc600e15-d857-563f-94ab-6c01fba955c4"
+        }
+      ],
+      "organizations": [
+        {
+          "name": "American Astronomical Society",
+          "description": "Professional society of astronomers in the United States",
+          "category": "organizations",
+          "confidence": 1.0,
+          "type": "nonprofit",
+          "role": "Professional society of astronomers in the United States",
+          "aliases": [],
+          "segments_present": [
+            1,
+            2,
+            8,
+            16,
+            18
+          ],
+          "id": "0d838a12-bfc5-590d-8cc5-660e6ca41059"
+        },
+        {
+          "name": "Arecibo Science Advocacy Partnership",
+          "description": "Non-government organization",
+          "category": "organizations",
+          "confidence": 0.9,
+          "type": "government",
+          "role": "Non-government organization",
+          "aliases": [],
+          "segments_present": [
+            4
+          ],
+          "id": "9194e39e-2011-5c13-8c94-92197ae7c183"
+        },
+        {
+          "name": "Association of Universities for Research and Astronomy",
+          "description": "Non-profit organization",
+          "category": "organizations",
+          "confidence": 0.9,
+          "type": "nonprofit",
+          "role": "Non-profit organization",
+          "aliases": [],
+          "segments_present": [
+            4
+          ],
+          "id": "27c4079e-c5f0-5aab-8122-bd2350d130a4"
+        },
+        {
+          "name": "Astronomy and Astrophysics Advisory Committee",
+          "description": "Advisory committee for astronomy and astrophysics",
+          "category": "organizations",
+          "confidence": 1.0,
+          "type": "organization",
+          "role": "Advisory committee for astronomy and astrophysics",
+          "aliases": [
+            "AAAC"
+          ],
+          "segments_present": [
+            1,
+            2,
+            8,
+            12
+          ],
+          "id": "a8793ec8-05d2-53c6-ac02-4165b517e5f5"
+        },
+        {
+          "name": "Berkeley",
+          "description": "University",
+          "category": "organizations",
+          "confidence": 0.9,
+          "type": "academic",
+          "role": "University",
+          "aliases": [],
+          "segments_present": [
+            15
+          ],
+          "id": "8f51ae51-6189-5618-b710-14408ffbf2b8"
+        },
+        {
+          "name": "Breakthrough Listen Project",
+          "description": "Project focused on searching for intelligent life in the universe",
+          "category": "organizations",
+          "confidence": 1.0,
+          "type": "organization",
+          "role": "Project focused on searching for intelligent life in the universe",
+          "aliases": [],
+          "segments_present": [
+            7,
+            8
+          ],
+          "id": "44c8c42c-9a8f-5436-a1d0-e1970d8b0dc9"
+        },
+        {
+          "name": "Congress",
+          "description": "Legislative body",
+          "category": "organizations",
+          "confidence": 0.9,
+          "type": "organization",
+          "role": "Legislative body",
+          "aliases": [],
+          "segments_present": [
+            11
+          ],
+          "id": "31a3fc11-e43c-590c-8dc1-1268d6d60b1c"
+        },
+        {
+          "name": "DOE",
+          "description": "Government department",
+          "category": "organizations",
+          "confidence": 1.0,
+          "type": "government",
+          "role": "Government department",
+          "aliases": [
+            "Department of Energy"
+          ],
+          "segments_present": [
+            12,
+            32,
+            36
+          ],
+          "id": "47085d0e-7978-53c1-baee-cc35e4137dca"
+        },
+        {
+          "name": "Enrico Fermi Institute",
+          "description": "Research institute at the University of Chicago",
+          "category": "organizations",
+          "confidence": 0.9,
+          "type": "academic",
+          "role": "Research institute at the University of Chicago",
+          "aliases": [],
+          "segments_present": [
+            2
+          ],
+          "id": "e175ced1-ec1f-5e7f-951b-649d87451ce1"
+        },
+        {
+          "name": "FEMA",
+          "description": "Response Agency",
+          "category": "organizations",
+          "confidence": 1.0,
+          "type": "government",
+          "role": "Response Agency",
+          "aliases": [],
+          "segments_present": [
+            35,
+            36
+          ],
+          "id": "49a705e4-65ab-50a6-b724-43c6cb87f3fd"
+        },
+        {
+          "name": "Global Oscillations Network Group",
+          "description": "Interagency Project",
+          "category": "organizations",
+          "confidence": 0.9,
+          "type": "government",
+          "role": "Interagency Project",
+          "aliases": [],
+          "segments_present": [
+            35
+          ],
+          "id": "cef729f7-38d4-5449-837b-e789b81a6cff"
+        },
+        {
+          "name": "INCLUDES",
+          "description": "Initiative by NSF",
+          "category": "organizations",
+          "confidence": 0.9,
+          "type": "organization",
+          "role": "Initiative by NSF",
+          "aliases": [],
+          "segments_present": [
+            27
+          ],
+          "id": "1e2ed0e8-ef30-5c6c-aef3-548e2ae4f9bf"
+        },
+        {
+          "name": "Inspector General",
+          "description": "Office within an organization",
+          "category": "organizations",
+          "confidence": 0.9,
+          "type": "nonprofit",
+          "role": "Office within an organization",
+          "aliases": [],
+          "segments_present": [
+            37
+          ],
+          "id": "f524d1f4-70ec-56eb-a917-f5e0b2a70d3d"
+        },
+        {
+          "name": "LIGO",
+          "description": "Scientific collaboration",
+          "category": "organizations",
+          "confidence": 0.9,
+          "type": "academic",
+          "role": "Scientific collaboration",
+          "aliases": [],
+          "segments_present": [
+            6
+          ],
+          "id": "30d2db03-dd8e-5cf9-89c1-784a9f6bb3e3"
+        },
+        {
+          "name": "LSST",
+          "description": "Future astronomical survey telescope",
+          "category": "organizations",
+          "confidence": 0.9,
+          "type": "organization",
+          "role": "Future astronomical survey telescope",
+          "aliases": [],
+          "segments_present": [
+            29
+          ],
+          "id": "3fc39c68-2261-5685-8cf2-0929076db79a"
+        },
+        {
+          "name": "Leuschner Observatories",
+          "description": "Astronomical observatory",
+          "category": "organizations",
+          "confidence": 0.9,
+          "type": "research",
+          "role": "Astronomical observatory",
+          "aliases": [],
+          "segments_present": [
+            15
+          ],
+          "id": "bd0cf547-fc13-54ce-8352-ecdd06e7f44a"
+        },
+        {
+          "name": "NASA",
+          "description": "Government agency",
+          "category": "organizations",
+          "confidence": 1.0,
+          "type": "government",
+          "role": "Government agency",
+          "aliases": [],
+          "segments_present": [
+            2,
+            3,
+            7,
+            8,
+            11,
+            12,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            21,
+            22,
+            23,
+            24,
+            25,
+            29,
+            32,
+            35
+          ],
+          "id": "3a77dca6-e53e-54f6-ab92-80782bc12ee3"
+        },
+        {
+          "name": "NOAO",
+          "description": "National Optical Astronomy Observatory",
+          "category": "organizations",
+          "confidence": 0.9,
+          "type": "research",
+          "role": "National Optical Astronomy Observatory",
+          "aliases": [],
+          "segments_present": [
+            25
+          ],
+          "id": "c9f01ca7-a5f3-5a45-bfba-b7128f08bea7"
+        },
+        {
+          "name": "NRAO",
+          "description": "National Radio Astronomy Observatory",
+          "category": "organizations",
+          "confidence": 0.9,
+          "type": "media",
+          "role": "National Radio Astronomy Observatory",
+          "aliases": [],
+          "segments_present": [
+            25
+          ],
+          "id": "ca9e1a81-3327-5751-8051-e3dc5c543806"
+        },
+        {
+          "name": "Government Publishing Office",
+          "description": null,
+          "category": "organizations",
+          "confidence": 0.7,
+          "type": "organization",
+          "role": null,
+          "aliases": [],
+          "id": "92a99a0b-eba9-5470-97ba-a44f39a81f61"
+        },
+        {
+          "name": "Rayburn House Office",
+          "description": null,
+          "category": "organizations",
+          "confidence": 0.7,
+          "type": "organization",
+          "role": null,
+          "aliases": [],
+          "id": "cd0b488c-e726-544f-8d43-015adf74b2ac"
+        },
+        {
+          "name": "European Space Agency",
+          "description": null,
+          "category": "organizations",
+          "confidence": 0.7,
+          "type": "organization",
+          "role": null,
+          "aliases": [],
+          "id": "2d7e27dc-6760-532e-914c-2f85833a1e9c"
+        },
+        {
+          "name": "Canadian Space",
+          "description": null,
+          "category": "organizations",
+          "confidence": 0.7,
+          "type": "organization",
+          "role": null,
+          "aliases": [],
+          "id": "d53577b7-5422-5bc6-a852-7a0f51af4914"
+        },
+        {
+          "name": "Agency",
+          "description": null,
+          "category": "organizations",
+          "confidence": 0.7,
+          "type": "organization",
+          "role": null,
+          "aliases": [],
+          "id": "f0c14143-b0dc-544c-aad9-9976a1b3c3e6"
+        },
+        {
+          "name": "NASA",
+          "description": null,
+          "category": "organizations",
+          "confidence": 0.7,
+          "type": "organization",
+          "role": null,
+          "aliases": [],
+          "id": "20d736e1-6c77-59eb-8d58-54fd275db3cd"
+        },
+        {
+          "name": "U.S. Air Force",
+          "description": null,
+          "category": "organizations",
+          "confidence": 0.7,
+          "type": "organization",
+          "role": null,
+          "aliases": [],
+          "id": "a3eb27df-6444-504b-9f90-b785167c6cf9"
+        },
+        {
+          "name": "Daniel K. Inouye Solar Telescope",
+          "description": "Upcoming astronomical observatory",
+          "category": "organizations",
+          "confidence": 0.9,
+          "type": "research",
+          "role": "Upcoming astronomical observatory",
+          "aliases": [],
+          "id": "c4389193-2245-513f-9d44-88527db36309"
+        },
+        {
+          "name": "INSPIRE Act",
+          "description": "Legislation mentioned by Representative Comstock",
+          "category": "organizations",
+          "confidence": 0.9,
+          "type": "organization",
+          "role": "Legislation mentioned by Representative Comstock",
+          "aliases": [],
+          "id": "9b398279-4616-5322-8df8-849bae34584b"
+        },
+        {
+          "name": "Gemini Observatory",
+          "description": "International astronomy project",
+          "category": "organizations",
+          "confidence": 0.9,
+          "type": "organization",
+          "role": "International astronomy project",
+          "aliases": [],
+          "id": "cf472543-5835-5fb1-a225-bdf7ba54942e"
+        },
+        {
+          "name": "Atacama Large Millimeter Array",
+          "description": "International astronomy project",
+          "category": "organizations",
+          "confidence": 0.9,
+          "type": "organization",
+          "role": "International astronomy project",
+          "aliases": [
+            "ALMA"
+          ],
+          "id": "4e954351-f807-5977-8f18-9eae000a820a"
+        }
+      ],
+      "locations": [
+        {
+          "name": "40 telescopes",
+          "description": "Referring to NOAO's telescopes since 2004",
+          "category": "locations",
+          "confidence": 0.9,
+          "type": null,
+          "segments_present": [
+            25
+          ],
+          "id": "3bad02fe-209c-5b18-9fcb-207dec38f5c4"
+        },
+        {
+          "name": "Appendix II",
+          "description": "Document section",
+          "category": "locations",
+          "confidence": 0.9,
+          "type": null,
+          "segments_present": [
+            4
+          ],
+          "id": "2e8d83a8-fa2a-5ed7-b49f-bbfcc50ab16e"
+        },
+        {
+          "name": "Arecibo",
+          "description": "Radio telescope in Puerto Rico (mentioned as a comparison)",
+          "category": "locations",
+          "confidence": 1.0,
+          "type": null,
+          "segments_present": [
+            22,
+            24,
+            29,
+            30,
+            31
+          ],
+          "id": "7463e70c-126f-5161-bc69-b3b7cc98ac0b"
+        },
+        {
+          "name": "Arizona",
+          "description": "Location of telescope",
+          "category": "locations",
+          "confidence": 0.9,
+          "type": null,
+          "segments_present": [
+            23
+          ],
+          "id": "8a36b56b-637d-5000-945d-29d620572697"
+        },
+        {
+          "name": "Atlanta",
+          "description": "City where the speaker grew up",
+          "category": "locations",
+          "confidence": 0.9,
+          "type": null,
+          "segments_present": [
+            34
+          ],
+          "id": "70d6ad89-1c31-5e17-bd52-3886ae68b89a"
+        },
+        {
+          "name": "Austin",
+          "description": "capital of Texas, USA",
+          "category": "locations",
+          "confidence": 0.9,
+          "type": null,
+          "segments_present": [
+            18
+          ],
+          "id": "ef829466-ca7b-553b-af3d-52849d7f9c5d"
+        },
+        {
+          "name": "Australia",
+          "description": "Location of Parkes radio telescope",
+          "category": "locations",
+          "confidence": 0.9,
+          "type": null,
+          "segments_present": [
+            15
+          ],
+          "id": "054219ee-27c0-5d52-aa09-e1bd7011129e"
+        },
+        {
+          "name": "Boulder, Colorado",
+          "description": "Location of the Global Oscillations Network Group",
+          "category": "locations",
+          "confidence": 0.9,
+          "type": null,
+          "segments_present": [
+            35
+          ],
+          "id": "51bdfae2-8cc3-5e37-acf3-306fe34529c3"
+        },
+        {
+          "name": "Cape",
+          "description": "Location for Apollo launches, near NASA Kennedy Space Center",
+          "category": "locations",
+          "confidence": 0.9,
+          "type": null,
+          "segments_present": [
+            34
+          ],
+          "id": "6a6ebac1-7d62-5524-b18f-2a03f6916dff"
+        },
+        {
+          "name": "Chicago, Illinois",
+          "description": "Home to the Enrico Fermi Institute",
+          "category": "locations",
+          "confidence": 0.9,
+          "type": null,
+          "segments_present": [
+            2
+          ],
+          "id": "043cc807-cb3e-51e0-b458-74f4beb6a65a"
+        },
+        {
+          "name": "China",
+          "description": "Country collaborating on FAST telescope",
+          "category": "locations",
+          "confidence": 1.0,
+          "type": null,
+          "segments_present": [
+            15,
+            24
+          ],
+          "id": "40b244a0-665f-5dd0-b24c-ccad67b3f169"
+        },
+        {
+          "name": "Connecticut",
+          "description": "Member location",
+          "category": "locations",
+          "confidence": 0.9,
+          "type": null,
+          "segments_present": [
+            0
+          ],
+          "id": "3d503cd7-07fb-56c8-9e92-e4bbe9f20021"
+        },
+        {
+          "name": "Dallas",
+          "description": "Location of memorial service",
+          "category": "locations",
+          "confidence": 0.9,
+          "type": null,
+          "segments_present": [
+            8
+          ],
+          "id": "e5f9cc71-10f8-553e-9c1c-bc9cb73c2baa"
+        },
+        {
+          "name": "Dark Energy Survey",
+          "description": "Survey telescope",
+          "category": "locations",
+          "confidence": 0.9,
+          "type": null,
+          "segments_present": [
+            30
+          ],
+          "id": "be54bd73-5743-507c-820b-3b295841ac9f"
+        },
+        {
+          "name": "Dayton, Ohio",
+          "description": "Grew up near Wright-Patterson Air Force Base and Neil Armstrong Space Museum",
+          "category": "locations",
+          "confidence": 1.0,
+          "type": null,
+          "segments_present": [
+            33,
+            36
+          ],
+          "id": "aa496c53-9417-5f46-97f2-70ab48d9cb74"
+        },
+        {
+          "name": "Goldstone",
+          "description": "NASA radar for asteroid tracking",
+          "category": "locations",
+          "confidence": 0.9,
+          "type": null,
+          "segments_present": [
+            30
+          ],
+          "id": "33e21893-6b20-5128-a7e2-605157003cc6"
+        },
+        {
+          "name": "Grapevine",
+          "description": "city in Texas, USA",
+          "category": "locations",
+          "confidence": 0.9,
+          "type": null,
+          "segments_present": [
+            18
+          ],
+          "id": "1f44aa59-17bd-5114-bd0c-a248c6afcc9c"
+        },
+        {
+          "name": "HL Tau",
+          "description": "Star, 450 light-years away",
+          "category": "locations",
+          "confidence": 0.9,
+          "type": null,
+          "segments_present": [
+            11
+          ],
+          "id": "13f65bf7-deb2-571c-b9be-a8a18b078e87"
+        },
+        {
+          "name": "Washington, D.C.",
+          "description": null,
+          "category": "locations",
+          "confidence": 0.7,
+          "type": null,
+          "id": "ab1aaa41-926f-5ff7-b11e-8aa73213b913"
+        },
+        {
+          "name": "Houston",
+          "description": null,
+          "category": "locations",
+          "confidence": 0.7,
+          "type": null,
+          "id": "d140f991-4fd9-5541-b890-52824d59c14b"
+        },
+        {
+          "name": "Johnson Space Center",
+          "description": null,
+          "category": "locations",
+          "confidence": 0.7,
+          "type": null,
+          "id": "35ccb163-ecf1-55bf-95a0-98a0f22edfb8"
+        },
+        {
+          "name": "Oklahoma",
+          "description": null,
+          "category": "locations",
+          "confidence": 0.7,
+          "type": null,
+          "id": "154f02fa-2b71-5d93-b89d-c5b7bc412bb6"
+        },
+        {
+          "name": "California",
+          "description": null,
+          "category": "locations",
+          "confidence": 0.7,
+          "type": null,
+          "id": "9832247a-5669-57a1-ada9-74df3351abb7"
+        },
+        {
+          "name": "Wisconsin",
+          "description": null,
+          "category": "locations",
+          "confidence": 0.7,
+          "type": null,
+          "id": "3212e47b-1d0b-5fec-b78f-a6512bb00c2f"
+        },
+        {
+          "name": "Florida",
+          "description": null,
+          "category": "locations",
+          "confidence": 0.7,
+          "type": null,
+          "id": "cd62da94-3d2a-51fe-a0b5-4353cc7071a6"
+        },
+        {
+          "name": "Maryland",
+          "description": null,
+          "category": "locations",
+          "confidence": 0.7,
+          "type": null,
+          "id": "072b4d50-45e7-56bd-a970-d1ebc2266f47"
+        },
+        {
+          "name": "Oregon",
+          "description": null,
+          "category": "locations",
+          "confidence": 0.7,
+          "type": null,
+          "id": "0797b48c-8a59-541e-8767-6483a968cb17"
+        },
+        {
+          "name": "Massachusetts",
+          "description": null,
+          "category": "locations",
+          "confidence": 0.7,
+          "type": null,
+          "id": "f710d5fa-ef3b-5624-b03a-3c4fb0440960"
+        },
+        {
+          "name": "Virginia",
+          "description": null,
+          "category": "locations",
+          "confidence": 0.7,
+          "type": null,
+          "id": "96e73daa-e29a-5b61-b4db-642d274077f0"
+        },
+        {
+          "name": "Georgia",
+          "description": null,
+          "category": "locations",
+          "confidence": 0.7,
+          "type": null,
+          "id": "efb61002-3fef-536c-a3ff-fb5ec7ea2bec"
+        },
+        {
+          "name": "Louisiana",
+          "description": null,
+          "category": "locations",
+          "confidence": 0.7,
+          "type": null,
+          "id": "604a4fa0-9ca8-5e1d-8e94-4909211af924"
+        },
+        {
+          "name": "Alabama",
+          "description": null,
+          "category": "locations",
+          "confidence": 0.7,
+          "type": null,
+          "id": "138e6db3-6289-5f97-89c6-607aa5935e1a"
+        },
+        {
+          "name": "New York",
+          "description": null,
+          "category": "locations",
+          "confidence": 0.7,
+          "type": null,
+          "id": "99be86df-3d0a-571a-a6f4-c5ff58db474f"
+        },
+        {
+          "name": "Kentucky",
+          "description": null,
+          "category": "locations",
+          "confidence": 0.7,
+          "type": null,
+          "id": "81390cb8-f64c-50d5-a12a-2bc79cd79743"
+        },
+        {
+          "name": "South Carolina",
+          "description": null,
+          "category": "locations",
+          "confidence": 0.7,
+          "type": null,
+          "id": "0ec072ac-d05b-548f-bf83-cda00456d8b3"
+        },
+        {
+          "name": "Hawaii",
+          "description": null,
+          "category": "locations",
+          "confidence": 0.7,
+          "type": null,
+          "id": "ef5910d3-b0e8-5ae0-82ee-a6e88a7a189e"
+        },
+        {
+          "name": "The District of Columbia",
+          "description": null,
+          "category": "locations",
+          "confidence": 0.7,
+          "type": null,
+          "id": "a8249254-084c-5663-a952-2509dab8ad62"
+        },
+        {
+          "name": "The United States",
+          "description": null,
+          "category": "locations",
+          "confidence": 0.7,
+          "type": null,
+          "id": "cefd31a2-03fe-50d4-aec4-8436447f667e"
+        },
+        {
+          "name": "The Milky Way",
+          "description": null,
+          "category": "locations",
+          "confidence": 0.7,
+          "type": null,
+          "id": "d3b71cbb-a966-5c62-9de0-49c53a015fd9"
+        },
+        {
+          "name": "Optical laser transmission surveys",
+          "description": "A promising field of inquiry discussed by Representative Brian Babin",
+          "category": "locations",
+          "confidence": 0.9,
+          "type": null,
+          "id": "9844d587-8381-5bba-9816-a8e3554bdbc6"
+        }
+      ],
+      "dates_and_time_periods": [
+        {
+          "name": "400 million years after the Big Bang",
+          "description": "time frame for detecting galaxies with Hubble Space Telescope",
+          "category": "dates_and_time_periods",
+          "confidence": 0.9,
+          "segments_present": [
+            9
+          ],
+          "id": "ea9af404-5fca-5cfe-a40a-93c0bf485ef7"
+        },
+        {
+          "name": "August",
+          "description": "Meeting date to discuss next phases of optical SETI and infrared study experiment",
+          "category": "dates_and_time_periods",
+          "confidence": 0.9,
+          "segments_present": [
+            22
+          ],
+          "id": "1c66ea6d-7438-5499-8ca7-39f6df3ee885"
+        },
+        {
+          "name": "February",
+          "description": "discussion on the historic breakthrough of gravitational wave observations",
+          "category": "dates_and_time_periods",
+          "confidence": 1.0,
+          "segments_present": [
+            4,
+            13
+          ],
+          "id": "b02e3a93-3c58-504d-8726-5e2c12135a51"
+        },
+        {
+          "name": "January",
+          "description": "month when conference will be held in Grapevine",
+          "category": "dates_and_time_periods",
+          "confidence": 0.9,
+          "segments_present": [
+            18
+          ],
+          "id": "f3c7b0e5-39ec-5730-9fdd-b619871c42d2"
+        },
+        {
+          "name": "June 2020",
+          "description": "Revised project schedule with an 80% probability of being met",
+          "category": "dates_and_time_periods",
+          "confidence": 1.0,
+          "segments_present": [
+            18,
+            37
+          ],
+          "id": "31d416f1-29ee-540d-b966-dc97b31612ae"
+        },
+        {
+          "name": "last decade",
+          "description": "Period during which success rates declined in grants and programs",
+          "category": "dates_and_time_periods",
+          "confidence": 0.9,
+          "segments_present": [
+            14
+          ],
+          "id": "6dee2445-49c4-5e8e-b3b2-dae9ea38ad6c"
+        },
+        {
+          "name": "late 2019",
+          "description": "Initial project schedule for completion (6% probability of being met)",
+          "category": "dates_and_time_periods",
+          "confidence": 0.9,
+          "segments_present": [
+            37
+          ],
+          "id": "76a78fc4-1295-5882-83a4-45de17c52ee4"
+        },
+        {
+          "name": "mid-2020s",
+          "description": "launch period for Wide Field Infrared Survey Telescope (WFIRST)",
+          "category": "dates_and_time_periods",
+          "confidence": 0.9,
+          "segments_present": [
+            9
+          ],
+          "id": "cd5378f1-7f05-53c9-b525-ef6b1685cdfc"
+        },
+        {
+          "name": "two weeks",
+          "description": "Duration the record will remain open for additional comments and questions",
+          "category": "dates_and_time_periods",
+          "confidence": 0.9,
+          "segments_present": [
+            37
+          ],
+          "id": "7b919c6f-58b4-576f-b3c7-c70a75ebe9e0"
+        },
+        {
+          "name": "1960",
+          "description": "SETI is predominantly conducted",
+          "category": "dates_and_time_periods",
+          "confidence": 0.9,
+          "id": "2fe363e1-c4f4-5e5f-b245-a7d2e3376454"
+        },
+        {
+          "name": "1961",
+          "description": "came up with the famous",
+          "category": "dates_and_time_periods",
+          "confidence": 0.9,
+          "id": "54918c60-bc03-5d10-937f-e22938d1357a"
+        },
+        {
+          "name": "1977",
+          "description": "there has been roughly a flat rate of refereed",
+          "category": "dates_and_time_periods",
+          "confidence": 0.9,
+          "id": "fa7fc10e-5272-5f28-b0f8-bb5db7f40b86"
+        },
+        {
+          "name": "1995",
+          "description": "over 3,000 exoplanets have been identified,",
+          "category": "dates_and_time_periods",
+          "confidence": 0.9,
+          "id": "5a1b6c44-c18d-525a-a362-78f44fde5cb7"
+        },
+        {
+          "name": "2000",
+          "description": "seven of the eight people to receive Nobel",
+          "category": "dates_and_time_periods",
+          "confidence": 0.9,
+          "id": "9b4d83c1-9788-5cf1-96db-c9701f545f92"
+        },
+        {
+          "name": "2004",
+          "description": "year referenced in transcript",
+          "category": "dates_and_time_periods",
+          "confidence": 0.9,
+          "id": "5ee8b153-4e36-5636-9a77-1f32cd3fb90a"
+        },
+        {
+          "name": "2010",
+          "description": "by the National Academies",
+          "category": "dates_and_time_periods",
+          "confidence": 0.9,
+          "id": "c7916f67-b0ce-5112-ba44-7c174c6d70bb"
+        },
+        {
+          "name": "2012",
+          "description": "to 2021, as outlined in the New Worlds,",
+          "category": "dates_and_time_periods",
+          "confidence": 0.9,
+          "id": "f63fb77b-8804-544b-a403-5861bee7719d"
+        },
+        {
+          "name": "2013",
+          "description": "because there was a two-year delay in access to the",
+          "category": "dates_and_time_periods",
+          "confidence": 0.9,
+          "id": "d14614f0-4f10-5c3d-b73e-81a1d532f924"
+        },
+        {
+          "name": "2016",
+          "description": "__________",
+          "category": "dates_and_time_periods",
+          "confidence": 0.9,
+          "id": "c44dae3e-ecc1-5b71-98a1-11d582326572"
+        },
+        {
+          "name": "2017",
+          "description": "______________________________________________________________________________",
+          "category": "dates_and_time_periods",
+          "confidence": 0.9,
+          "id": "33c68bb8-f5f5-5783-8805-d90a1be21e3f"
+        },
+        {
+          "name": "2018",
+          "description": "year referenced in transcript",
+          "category": "dates_and_time_periods",
+          "confidence": 0.9,
+          "id": "77440c38-0db5-55ea-aa0d-26215869ccce"
+        },
+        {
+          "name": "2021",
+          "description": "as outlined in the New Worlds,",
+          "category": "dates_and_time_periods",
+          "confidence": 0.9,
+          "id": "53bad8db-cb23-5c3d-a4c9-c77cc3c12d90"
+        }
+      ],
+      "technology": [
+        {
+          "name": "ALMA",
+          "description": "Observatory for studying exoplanets and cosmic phenomena",
+          "category": "technology",
+          "confidence": 1.0,
+          "segments_present": [
+            11,
+            12
+          ],
+          "id": "3fd9b91e-2a05-5d88-b821-e8ab2ea93daa"
+        },
+        {
+          "name": "Apollo testing",
+          "description": "historical testing conducted in Chamber A",
+          "category": "technology",
+          "confidence": 0.9,
+          "segments_present": [
+            18
+          ],
+          "id": "7858824f-9a55-5522-8376-474ad94fa936"
+        },
+        {
+          "name": "Breakthrough Listen",
+          "description": "SETI initiative",
+          "category": "technology",
+          "confidence": 0.9,
+          "segments_present": [
+            15
+          ],
+          "id": "9d30d3ca-6809-5c6f-bad8-509f34d9ceec"
+        },
+        {
+          "name": "Chamber A",
+          "description": "Thermal vacuum testing chamber used for simulating space environment",
+          "category": "technology",
+          "confidence": 1.0,
+          "segments_present": [
+            3,
+            18,
+            19
+          ],
+          "id": "a018b379-1da3-5dc8-923a-4a635ea5fe52"
+        },
+        {
+          "name": "Chandra",
+          "description": "X-ray observatory",
+          "category": "technology",
+          "confidence": 0.9,
+          "segments_present": [
+            25
+          ],
+          "id": "efbedc19-a1fd-5609-bc55-4b29605665d2"
+        },
+        {
+          "name": "Compton Gamma Ray Observatory",
+          "description": "Part of NASA's Great Observatories, aimed at observing the universe over the entire electromagnetic spectrum",
+          "category": "technology",
+          "confidence": 0.9,
+          "segments_present": [
+            2
+          ],
+          "id": "aaf9cf31-e1f3-561e-850d-3604f3931c06"
+        },
+        {
+          "name": "Gemini Planet Imager",
+          "description": "Instrument for imaging planets and obtaining low-resolution spectroscopy",
+          "category": "technology",
+          "confidence": 0.9,
+          "segments_present": [
+            23
+          ],
+          "id": "85ea520d-c92b-50ce-8e21-745cd5f22bee"
+        },
+        {
+          "name": "Goldstone radar",
+          "description": "Part of NASA's deep space network, smaller dish than Arecibo",
+          "category": "technology",
+          "confidence": 0.9,
+          "segments_present": [
+            30
+          ],
+          "id": "f96f0a70-1088-5e47-8e40-6e161d93bcd5"
+        },
+        {
+          "name": "High-resolution spectrograph",
+          "description": "Device for measuring masses of planets",
+          "category": "technology",
+          "confidence": 0.9,
+          "segments_present": [
+            23
+          ],
+          "id": "1ffff5dd-d0e5-5562-bbbf-958cb4553876"
+        },
+        {
+          "name": "Hubble",
+          "description": "Space telescope",
+          "category": "technology",
+          "confidence": 0.9,
+          "segments_present": [
+            25
+          ],
+          "id": "2b28360d-a275-5d91-8188-a3afc03c3db4"
+        },
+        {
+          "name": "I love Lucy",
+          "description": "Television show used as a metaphor",
+          "category": "technology",
+          "confidence": 0.9,
+          "segments_present": [
+            25
+          ],
+          "id": "7c190671-b9f8-5ed9-a4d2-dd462cbcef93"
+        },
+        {
+          "name": "International Space Station",
+          "description": "Space station for international collaboration",
+          "category": "technology",
+          "confidence": 0.9,
+          "segments_present": [
+            29
+          ],
+          "id": "f484155c-75ff-5c75-9bac-a1060753a087"
+        },
+        {
+          "name": "JWST",
+          "description": "James Webb Space Telescope",
+          "category": "technology",
+          "confidence": 1.0,
+          "segments_present": [
+            3,
+            13
+          ],
+          "id": "6729917a-4ddd-5bad-aad0-91a7b4294f1d"
+        },
+        {
+          "name": "Kepler mission",
+          "description": "NASA mission that found an exoplanet orbiting two suns",
+          "category": "technology",
+          "confidence": 1.0,
+          "segments_present": [
+            15,
+            16
+          ],
+          "id": "1043bd2c-304a-5254-a632-0c4acda84db8"
+        },
+        {
+          "name": "LISA Pathfinder",
+          "description": "Laser Interferometer Space Antenna (LISA) pathfinder mission",
+          "category": "technology",
+          "confidence": 0.9,
+          "segments_present": [
+            13
+          ],
+          "id": "f921e104-4720-5b3c-adb5-df16d8b5ba7a"
+        },
+        {
+          "name": "Large Synoptic Survey Telescope",
+          "description": "highest priority ground-based recommendation, will revolutionize modern astrophysics",
+          "category": "technology",
+          "confidence": 1.0,
+          "segments_present": [
+            4,
+            6,
+            7,
+            12,
+            22
+          ],
+          "id": "bf0fc114-78d3-5863-a97e-d369826c142a"
+        },
+        {
+          "name": "Orion",
+          "description": "Deep space exploration vehicle",
+          "category": "technology",
+          "confidence": 0.9,
+          "segments_present": [
+            19
+          ],
+          "id": "60102286-8e20-53c2-a822-4dce2a07cf01"
+        },
+        {
+          "name": "SLS",
+          "description": "A powerful launch vehicle for future NASA missions",
+          "category": "technology",
+          "confidence": 0.9,
+          "segments_present": [
+            20
+          ],
+          "id": "a120c83b-3c06-5423-bb76-b07d25bcd93e"
+        },
+        {
+          "name": "Spitzer Space Telescope",
+          "description": "Part of NASA's Great Observatories, aimed at observing the universe over the entire electromagnetic spectrum",
+          "category": "technology",
+          "confidence": 1.0,
+          "segments_present": [
+            2,
+            10
+          ],
+          "id": "5b32025c-a743-54bd-bc22-b36c9191aac0"
+        },
+        {
+          "name": "WFIRST",
+          "description": "future space observatory mentioned in the segment",
+          "category": "technology",
+          "confidence": 1.0,
+          "segments_present": [
+            10,
+            13
+          ],
+          "id": "3dc9f352-32a8-5cc3-b8ac-ba51658aa829"
+        },
+        {
+          "name": "Webb telescope",
+          "description": "next-generation space observatory designed for exoplanet studies through transit spectroscopy and direct imaging",
+          "category": "technology",
+          "confidence": 1.0,
+          "segments_present": [
+            10,
+            19
+          ],
+          "id": "de795900-13e4-5f3a-803f-458114b15965"
+        },
+        {
+          "name": "cutting-edge detectors",
+          "description": "Advanced equipment used in multi-messenger astronomy",
+          "category": "technology",
+          "confidence": 0.9,
+          "segments_present": [
+            5
+          ],
+          "id": "04a75843-0bd3-563d-9afc-0b640c340715"
+        },
+        {
+          "name": "electromagnetic pulses",
+          "description": "Potential manmade or natural phenomena that can disrupt communications and electrical grids",
+          "category": "technology",
+          "confidence": 0.9,
+          "segments_present": [
+            36
+          ],
+          "id": "4ce6f3c3-bd94-552c-a31b-016980666d2d"
+        },
+        {
+          "name": "ground-based missions",
+          "description": "Astronomical observations from Earth-based telescopes",
+          "category": "technology",
+          "confidence": 0.9,
+          "segments_present": [
+            25
+          ],
+          "id": "8285af3e-e1ea-5503-ae65-37c13b9b0c23"
+        },
+        {
+          "name": "ground-based observatories",
+          "description": "used through universities for testing new instrumentation",
+          "category": "technology",
+          "confidence": 0.9,
+          "segments_present": [
+            26
+          ],
+          "id": "1acef8c7-42ae-597b-a6f5-1f2d5ea846ef"
+        },
+        {
+          "name": "large mirrors",
+          "description": "Essential components for future observatories",
+          "category": "technology",
+          "confidence": 0.9,
+          "segments_present": [
+            20
+          ],
+          "id": "45b50e26-bb2c-5087-acf8-6e1a33ad9bf3"
+        },
+        {
+          "name": "near-infrared SETI experiment",
+          "description": "First-ever program designed to search for extraterrestrial intelligence in the near-infrared spectrum",
+          "category": "technology",
+          "confidence": 0.9,
+          "segments_present": [
+            16
+          ],
+          "id": "5bd8b4a3-ced7-5422-a85a-053e485818e0"
+        },
+        {
+          "name": "optical SETI",
+          "description": "Search for extraterrestrial intelligence using optical signals",
+          "category": "technology",
+          "confidence": 0.9,
+          "segments_present": [
+            22
+          ],
+          "id": "8ef38f0f-a67e-5144-b997-7fbbf6cf3877"
+        },
+        {
+          "name": "oscillating universe model",
+          "description": "Model suggesting the universe expands and contracts",
+          "category": "technology",
+          "confidence": 0.9,
+          "segments_present": [
+            31
+          ],
+          "id": "68ae9c32-06a9-5ff3-b9e1-9e4f149a5354"
+        },
+        {
+          "name": "planetarium",
+          "description": "Venue for educational programs and shows about celestial objects",
+          "category": "technology",
+          "confidence": 0.9,
+          "segments_present": [
+            34
+          ],
+          "id": "1584defb-a60c-5b4b-9cc5-8bf1918bec7a"
+        },
+        {
+          "name": "receiver",
+          "description": "Component for FAST telescope",
+          "category": "technology",
+          "confidence": 0.9,
+          "segments_present": [
+            24
+          ],
+          "id": "444b14ff-36fc-5a14-97f5-d1d7d3217bb7"
+        },
+        {
+          "name": "small-based facilities",
+          "description": "used for innovative new instrumentation testing",
+          "category": "technology",
+          "confidence": 0.9,
+          "segments_present": [
+            26
+          ],
+          "id": "271ccdfd-3e68-5919-8c78-3c57b2da5266"
+        },
+        {
+          "name": "space-based telescopes",
+          "description": "advanced technology platforms for astrophysics research",
+          "category": "technology",
+          "confidence": 1.0,
+          "segments_present": [
+            17,
+            26
+          ],
+          "id": "23f05af7-e769-5962-a36f-2ecb30b6f3e4"
+        },
+        {
+          "name": "spacecraft",
+          "description": "Vehicle to carry the telescope",
+          "category": "technology",
+          "confidence": 0.9,
+          "segments_present": [
+            37
+          ],
+          "id": "6193c60b-02a4-5614-9c98-b4892ee34fbb"
+        },
+        {
+          "name": "x-ray scanners",
+          "description": "Security screening technology",
+          "category": "technology",
+          "confidence": 0.9,
+          "segments_present": [
+            17
+          ],
+          "id": "b69c123d-8c4e-56cb-9ded-e1b6fb623662"
+        },
+        {
+          "name": "Wide Field Infrared Survey Telescope",
+          "description": null,
+          "category": "technology",
+          "confidence": 0.7,
+          "id": "5f2b1ee9-d627-5fa9-8c65-5f1ece2b9d64"
+        },
+        {
+          "name": "Thirty Meter Telescope",
+          "description": null,
+          "category": "technology",
+          "confidence": 0.7,
+          "id": "2770a483-9096-5025-a85c-26e1cdcc95ac"
+        },
+        {
+          "name": "IRIS",
+          "description": null,
+          "category": "technology",
+          "confidence": 0.7,
+          "id": "d1cf5388-f23b-521d-af10-399475b97aed"
+        },
+        {
+          "name": "Jim Ulvestad",
+          "description": "Director of Division of Astronomical Sciences at NSF",
+          "category": "technology",
+          "confidence": 0.9,
+          "id": "25b8b056-8935-5b11-9896-a125f09e191c"
+        },
+        {
+          "name": "Christine Jones",
+          "description": "Senior Astrophysicist at Smithsonian Astrophysical Observatory, President of American Astronomical Society",
+          "category": "technology",
+          "confidence": 0.9,
+          "id": "96e90e93-ee5e-5f4d-9a26-f22b74f51027"
+        },
+        {
+          "name": "Memorial service in Dallas",
+          "description": "Attended by Ranking Member Eddie Bernice Johnson",
+          "category": "technology",
+          "confidence": 0.9,
+          "id": "192bdb1b-76ee-5533-ad44-e527912d12b0"
+        }
+      ],
+      "scientific_concepts": [
+        {
+          "name": "Big Bang",
+          "description": "theory describing the origin and evolution of the universe",
+          "category": "scientific_concepts",
+          "confidence": 1.0,
+          "segments_present": [
+            9,
+            32
+          ],
+          "id": "9cbc3ffd-e837-502e-a0ec-adb2aac0347b"
+        },
+        {
+          "name": "Decadal survey",
+          "description": "A process that sets priorities for large space missions based on scientific recommendations",
+          "category": "scientific_concepts",
+          "confidence": 0.9,
+          "segments_present": [
+            21
+          ],
+          "id": "01098f06-6511-568b-829c-9c154c8c5153"
+        },
+        {
+          "name": "Earth-like planet",
+          "description": "Planet similar to Earth in size, composition, or potential habitability",
+          "category": "scientific_concepts",
+          "confidence": 1.0,
+          "segments_present": [
+            15,
+            31
+          ],
+          "id": "dc5ec6c9-4046-5b47-81c8-6e22758ac097"
+        },
+        {
+          "name": "Front pages of major newspapers",
+          "description": "public interest and media coverage of astronomical discoveries",
+          "category": "scientific_concepts",
+          "confidence": 0.9,
+          "segments_present": [
+            18
+          ],
+          "id": "0ce44ef4-8f3c-52f0-8661-610684906c83"
+        },
+        {
+          "name": "Jupiter-like orbits",
+          "description": "Orbits similar to Jupiter's around stars",
+          "category": "scientific_concepts",
+          "confidence": 0.9,
+          "segments_present": [
+            23
+          ],
+          "id": "343b63f6-a6c8-59e2-89c5-47121ccab90c"
+        },
+        {
+          "name": "L2 Lagrange point",
+          "description": "Location in space where gravitational forces balance out, allowing a spacecraft to remain relatively stationary relative to two larger bodies",
+          "category": "scientific_concepts",
+          "confidence": 0.9,
+          "segments_present": [
+            19
+          ],
+          "id": "f3acb32d-d9e8-5fdb-b130-925d88e02d09"
+        },
+        {
+          "name": "Neutron stars",
+          "description": "Compact, dense stellar remnants",
+          "category": "scientific_concepts",
+          "confidence": 0.9,
+          "segments_present": [
+            33
+          ],
+          "id": "3d93db74-b08e-5944-b4dd-3076193565e7"
+        },
+        {
+          "name": "Pulsars",
+          "description": "Highly magnetized rotating neutron stars that emit beams of electromagnetic radiation",
+          "category": "scientific_concepts",
+          "confidence": 0.9,
+          "segments_present": [
+            33
+          ],
+          "id": "83ef434f-5336-532f-ad5c-c9981cb861c3"
+        },
+        {
+          "name": "Rubble pile",
+          "description": "Type of asteroid composition",
+          "category": "scientific_concepts",
+          "confidence": 0.9,
+          "segments_present": [
+            30
+          ],
+          "id": "dcd8728f-ee74-5e23-960c-0ce18d79ba63"
+        },
+        {
+          "name": "SETI",
+          "description": "Scientific pursuit to detect technological transmissions from other intelligent life in the universe",
+          "category": "scientific_concepts",
+          "confidence": 1.0,
+          "segments_present": [
+            14,
+            15,
+            16,
+            26
+          ],
+          "id": "fcb1144f-89ab-5c8d-800b-9dedbb8ecd25"
+        },
+        {
+          "name": "Solid iron mass",
+          "description": "Type of asteroid composition",
+          "category": "scientific_concepts",
+          "confidence": 0.9,
+          "segments_present": [
+            30
+          ],
+          "id": "1058b4ed-6ea1-5f4d-b414-289883cfba60"
+        },
+        {
+          "name": "Space-time",
+          "description": "Concept related to relativity and gravitational waves",
+          "category": "scientific_concepts",
+          "confidence": 0.9,
+          "segments_present": [
+            6
+          ],
+          "id": "0eae73b9-12d1-5a1c-bbd5-f6d4ce4393df"
+        },
+        {
+          "name": "archive",
+          "description": "Collection of astronomical data",
+          "category": "scientific_concepts",
+          "confidence": 0.9,
+          "segments_present": [
+            25
+          ],
+          "id": "340496df-2f46-5fce-aa0c-0f68b8493a00"
+        },
+        {
+          "name": "Breakthrough Listen",
+          "description": "Large-scale astronomical survey for detecting potential signs of intelligent extraterrestrial life",
+          "category": "scientific_concepts",
+          "confidence": 0.9,
+          "id": "5d2557d0-499e-552a-aefa-33c6cf9ad84d"
+        },
+        {
+          "name": "Exoplanet",
+          "description": "Planet outside the solar system",
+          "category": "scientific_concepts",
+          "confidence": 0.9,
+          "id": "dd1aab4f-b77c-5f4b-b7c1-f3c859b4b3b8"
+        },
+        {
+          "name": "Hubble Space Telescope",
+          "description": "Orbiting observatory that has produced some of the most detailed images of the universe",
+          "category": "scientific_concepts",
+          "confidence": 0.9,
+          "id": "fa05ee65-6c48-5fbb-9eb5-94bc63055cb9"
+        },
+        {
+          "name": "James Webb Space Telescope",
+          "description": "Next-generation space telescope set to launch in 2018 for studying distant objects and exoplanets",
+          "category": "scientific_concepts",
+          "confidence": 0.9,
+          "id": "1621d675-252a-58fa-ba01-9977a76ee6ed"
+        },
+        {
+          "name": "Large Synoptic Survey Telescope",
+          "description": "Ground-based observatory designed to survey the entire visible sky every few nights",
+          "category": "scientific_concepts",
+          "confidence": 0.9,
+          "id": "c0c5e871-9172-5138-8208-d12bc5e62b07"
+        },
+        {
+          "name": "Multimessenger astronomy",
+          "description": "Approach that uses multiple types of signals (e.g., light, particles, gravitational waves) to study astronomical phenomena",
+          "category": "scientific_concepts",
+          "confidence": 0.9,
+          "id": "a3abfca8-5c61-5d11-ad75-3a453a9061d3"
+        },
+        {
+          "name": "Optical laser",
+          "description": "Type of laser used in various applications including space communications and experiments",
+          "category": "scientific_concepts",
+          "confidence": 0.9,
+          "id": "9bf3ae75-c707-5d70-ac7e-f05ef2cf9e5e"
+        },
+        {
+          "name": "Spectroscopy",
+          "description": "Technique for analyzing the interaction between matter and electromagnetic radiation to determine chemical composition",
+          "category": "scientific_concepts",
+          "confidence": 0.9,
+          "id": "f4d89841-7579-50a5-9de9-4bb83fea2691"
+        },
+        {
+          "name": "Physical phenomena",
+          "description": null,
+          "category": "scientific_concepts",
+          "confidence": 0.7,
+          "id": "882b338a-2ee9-5dd3-afc9-0921ee7150fe"
+        },
+        {
+          "name": "Engineering principles",
+          "description": null,
+          "category": "scientific_concepts",
+          "confidence": 0.7,
+          "id": "0c96cf1a-e2d9-58a5-ac22-88a26525b8e1"
+        },
+        {
+          "name": "None explicitly mentioned",
+          "description": null,
+          "category": "scientific_concepts",
+          "confidence": 0.7,
+          "id": "2d2730b2-3d90-557c-9cba-310665fa34ef"
+        },
+        {
+          "name": "Economic models",
+          "description": null,
+          "category": "scientific_concepts",
+          "confidence": 0.7,
+          "id": "085dda5a-7d3b-5da2-8f17-c35072e2eb43"
+        },
+        {
+          "name": "None explicitly mentioned",
+          "description": null,
+          "category": "scientific_concepts",
+          "confidence": 0.7,
+          "id": "2d2730b2-3d90-557c-9cba-310665fa34ef"
+        },
+        {
+          "name": "Physical forces and effects",
+          "description": null,
+          "category": "scientific_concepts",
+          "confidence": 0.7,
+          "id": "7af4df1e-c17c-55fd-acf0-0000ac7dd239"
+        },
+        {
+          "name": "Thermal vacuum testing",
+          "description": null,
+          "category": "scientific_concepts",
+          "confidence": 0.7,
+          "id": "b15de4d3-4caa-5d92-8831-a24c732f0bf7"
+        },
+        {
+          "name": "Cryo-temperature conditions",
+          "description": null,
+          "category": "scientific_concepts",
+          "confidence": 0.7,
+          "id": "492180d2-227a-5042-881c-46b7bcfc13bb"
+        },
+        {
+          "name": "Material science concepts",
+          "description": null,
+          "category": "scientific_concepts",
+          "confidence": 0.7,
+          "id": "87d5e898-f8bb-50d2-b840-562e7d98e49f"
+        },
+        {
+          "name": "Composite materials in telescope construction",
+          "description": null,
+          "category": "scientific_concepts",
+          "confidence": 0.7,
+          "id": "2a268f31-7f23-5b1e-a371-95017a717661"
+        },
+        {
+          "name": "Material fatigue of space-based observatory components",
+          "description": null,
+          "category": "scientific_concepts",
+          "confidence": 0.7,
+          "id": "251847df-542b-54b3-8284-5887621e30aa"
+        },
+        {
+          "name": "Paul Hertz",
+          "description": "Director of Astrophysics Division at NASA",
+          "category": "scientific_concepts",
+          "confidence": 0.9,
+          "id": "d7be3a32-60c3-53ee-9527-29b51ed51d4b"
+        },
+        {
+          "name": "Angela Olinto",
+          "description": "Chair of Astronomy and Astrophysics Advisory Committee, University of Chicago",
+          "category": "scientific_concepts",
+          "confidence": 0.9,
+          "id": "de167182-96d4-582c-b59a-85aaff7e32b6"
+        },
+        {
+          "name": "Shelly Wright",
+          "description": "Assistant Professor at the University of California, San Diego, Center for Astrophysics and Space Sciences",
+          "category": "scientific_concepts",
+          "confidence": 0.9,
+          "id": "52480ed7-0271-574d-9547-cbae534c7e04"
+        }
+      ],
+      "events_and_milestones": [
+        {
+          "name": "2016 budget request",
+          "description": "Funding for enhancing space weather prediction",
+          "category": "events_and_milestones",
+          "confidence": 0.9,
+          "segments_present": [
+            35
+          ],
+          "id": "5d504fef-ba4e-5cd2-b53a-07aefd394f4f"
+        },
+        {
+          "name": "2016 funding appropriation",
+          "description": "NASA's fiscal year 2016 budget for astrophysics and astronomy",
+          "category": "events_and_milestones",
+          "confidence": 0.9,
+          "segments_present": [
+            3
+          ],
+          "id": "3ab913d0-04ff-5825-990d-adb6d4938845"
+        },
+        {
+          "name": "2018 launch of James Webb Space Telescope",
+          "description": "detection of light from first stars and galaxies after Big Bang",
+          "category": "events_and_milestones",
+          "confidence": 0.9,
+          "segments_present": [
+            9
+          ],
+          "id": "befc95c9-d099-5a3c-b96b-7ac4a2bb7820"
+        },
+        {
+          "name": "Almost 3,000 exoplanets discovered",
+          "description": "Significant milestone in exoplanet discovery",
+          "category": "events_and_milestones",
+          "confidence": 0.9,
+          "segments_present": [
+            16
+          ],
+          "id": "802860ef-ffc5-5490-abdb-e1e2aecfaee7"
+        },
+        {
+          "name": "Apollo launches",
+          "description": "Major events that influenced early interest in astronomy",
+          "category": "events_and_milestones",
+          "confidence": 0.9,
+          "segments_present": [
+            34
+          ],
+          "id": "d1dd2161-3b8e-56c7-9f85-37709c2cd90f"
+        },
+        {
+          "name": "Breakthrough Listen operations began",
+          "description": "Launch of major SETI initiative",
+          "category": "events_and_milestones",
+          "confidence": 0.9,
+          "segments_present": [
+            15
+          ],
+          "id": "f57d90ee-fe52-51e8-a058-614d07d92b08"
+        },
+        {
+          "name": "Cosmos series by Carl Sagan",
+          "description": "Educational program that sparked interest in astronomy",
+          "category": "events_and_milestones",
+          "confidence": 0.9,
+          "segments_present": [
+            34
+          ],
+          "id": "1ea694f1-e7ce-57cd-86dd-134abd5ecd8b"
+        },
+        {
+          "name": "First-ever near-infrared SETI experiment",
+          "description": "Development of a new program in SETI research",
+          "category": "events_and_milestones",
+          "confidence": 0.9,
+          "segments_present": [
+            16
+          ],
+          "id": "7678dc30-a63b-5b14-a84c-b6d61f121710"
+        },
+        {
+          "name": "Hubble Space Telescope development and operation challenges",
+          "description": "Mentioned as facing threats and being the subject of late-night jokes",
+          "category": "events_and_milestones",
+          "confidence": 0.9,
+          "segments_present": [
+            20
+          ],
+          "id": "0d12b91e-a97b-5319-b75f-6ebcb6d1a923"
+        },
+        {
+          "name": "INSPIRE Act",
+          "description": "Passed earlier on this Committee, aimed at increasing women's participation in STEM fields",
+          "category": "events_and_milestones",
+          "confidence": 0.9,
+          "segments_present": [
+            7
+          ],
+          "id": "ecc4b944-43f2-5f3c-82d6-a903440eb23a"
+        },
+        {
+          "name": "JWST project on track",
+          "description": "Executing re-plan laid out in 2010 with consistent funding from Congress",
+          "category": "events_and_milestones",
+          "confidence": 0.9,
+          "segments_present": [
+            36
+          ],
+          "id": "70fb4502-6ea4-50ea-b0e5-79f693610d94"
+        },
+        {
+          "name": "James Webb Space Telescope testing at Johnson Space Center's Chamber A",
+          "description": "upcoming event",
+          "category": "events_and_milestones",
+          "confidence": 0.9,
+          "segments_present": [
+            18
+          ],
+          "id": "5926e282-6ed9-5187-a3b4-65210fa01c97"
+        },
+        {
+          "name": "Kepler spacecraft discoveries",
+          "description": "Led to the estimation of Earth-sized exoplanets in habitable zones around sun-like stars",
+          "category": "events_and_milestones",
+          "confidence": 0.9,
+          "segments_present": [
+            7
+          ],
+          "id": "5615c29c-c43b-58c7-b2dd-ad19759ca6ae"
+        },
+        {
+          "name": "Webb telescope launch",
+          "description": "planned to examine the makeup of known exoplanets through both transit spectroscopy and direct imaging",
+          "category": "events_and_milestones",
+          "confidence": 0.9,
+          "segments_present": [
+            10
+          ],
+          "id": "34b0f58b-a412-549d-bdb2-e9ad092ee158"
+        },
+        {
+          "name": "decline in success rates from 30 percent to 20 percent",
+          "description": "Significant decrease in research funding approval",
+          "category": "events_and_milestones",
+          "confidence": 0.9,
+          "segments_present": [
+            14
+          ],
+          "id": "3747b54b-901e-5c21-90ea-56b1d591c5dc"
+        },
+        {
+          "name": "present day",
+          "description": "New discoveries about extrasolar planets have changed the Drake Equation's predictions",
+          "category": "events_and_milestones",
+          "confidence": 0.9,
+          "segments_present": [
+            31
+          ],
+          "id": "0b60d3a0-d2f0-5fcb-b27a-310f959531bc"
+        },
+        {
+          "name": "JWST Development Initiated",
+          "description": null,
+          "category": "events_and_milestones",
+          "confidence": 0.7,
+          "id": "e73a8718-3e61-5986-b9ae-868811866fa6"
+        },
+        {
+          "name": "Gravitational Waves Detected",
+          "description": null,
+          "category": "events_and_milestones",
+          "confidence": 0.7,
+          "id": "febdd25c-f701-50b6-9659-9367a782b083"
+        },
+        {
+          "name": "LSST Construction Scheduled",
+          "description": null,
+          "category": "events_and_milestones",
+          "confidence": 0.7,
+          "id": "8662eb26-46c4-55f7-adae-c9637efdb448"
+        },
+        {
+          "name": "Kepler Mission Success",
+          "description": null,
+          "category": "events_and_milestones",
+          "confidence": 0.7,
+          "id": "58ee9785-579d-5e6b-a5dd-319b037a2ab5"
+        },
+        {
+          "name": "NSF Grants Support International Collaboration",
+          "description": null,
+          "category": "events_and_milestones",
+          "confidence": 0.7,
+          "id": "b1bf72cf-a274-5a5b-8baa-86c5123d760e"
+        },
+        {
+          "name": "Arecibo Observatory Near End of Lifecycle",
+          "description": null,
+          "category": "events_and_milestones",
+          "confidence": 0.7,
+          "id": "8a43fb64-1c9b-5ba6-89f9-2210de56d572"
+        },
+        {
+          "name": "JWST end-to-end testing begins",
+          "description": null,
+          "category": "events_and_milestones",
+          "confidence": 0.7,
+          "id": "ca9b2bf1-f098-5f71-bff4-1fe60e2d994c"
+        },
+        {
+          "name": "NASA FY2016 budget approved",
+          "description": null,
+          "category": "events_and_milestones",
+          "confidence": 0.7,
+          "id": "09f373b6-b624-57c5-b81e-1714459690ce"
+        },
+        {
+          "name": "Hubble Space Telescope's impact on public engagement",
+          "description": null,
+          "category": "events_and_milestones",
+          "confidence": 0.7,
+          "id": "350e498e-0f2d-5691-89b0-09959d30469b"
+        },
+        {
+          "name": "Exoplanet discoveries",
+          "description": null,
+          "category": "events_and_milestones",
+          "confidence": 0.7,
+          "id": "76cc5df2-7bbe-5aab-9cc9-0dd242b276ee"
+        },
+        {
+          "name": "James Webb Space Telescope launch imminent",
+          "description": null,
+          "category": "events_and_milestones",
+          "confidence": 0.7,
+          "id": "fc60ef2f-24d4-5e34-829a-c7262cb87dad"
+        },
+        {
+          "name": "Transiting Exoplanet Survey Satellite scheduled",
+          "description": null,
+          "category": "events_and_milestones",
+          "confidence": 0.7,
+          "id": "c5632915-a3b3-50d6-afea-f8d27170864e"
+        },
+        {
+          "name": "LSST and other ground-based telescopes planned",
+          "description": null,
+          "category": "events_and_milestones",
+          "confidence": 0.7,
+          "id": "68b4480a-5308-5a98-bf9c-b55f2b6fa660"
+        },
+        {
+          "name": "New Worlds, New Horizons decadal survey completed",
+          "description": null,
+          "category": "events_and_milestones",
+          "confidence": 0.7,
+          "id": "4a4ada02-fa29-5fac-929d-a43a9c33b2a7"
+        }
+      ],
+      "statistics_and_measurements": [
+        {
+          "name": "$1.35 billion",
+          "description": "Amount appropriated to NASA for astrophysics and astronomy in fiscal year 2016",
+          "category": "statistics_and_measurements",
+          "confidence": 1.0,
+          "segments_present": [
+            3,
+            10
+          ],
+          "id": "7f23fcca-18f2-5d38-bf8f-c49a4eed22f8"
+        },
+        {
+          "name": "$100 million",
+          "description": "Additional budget for observatory construction projects in fiscal year 2016",
+          "category": "statistics_and_measurements",
+          "confidence": 1.0,
+          "segments_present": [
+            8,
+            12,
+            15,
+            16,
+            37
+          ],
+          "id": "e9d127b6-b22a-54b3-a161-03c0821139da"
+        },
+        {
+          "name": "$100 million",
+          "description": "Funding for Breakthrough Listen",
+          "category": "statistics_and_measurements",
+          "confidence": 1.0,
+          "segments_present": [
+            8,
+            12,
+            15,
+            16,
+            37
+          ],
+          "id": "e9d127b6-b22a-54b3-a161-03c0821139da"
+        },
+        {
+          "name": "$17 million",
+          "description": "Flat rate of refereed publications about SETI since 1977",
+          "category": "statistics_and_measurements",
+          "confidence": 1.0,
+          "segments_present": [
+            8,
+            12,
+            15,
+            16,
+            37
+          ],
+          "id": "76e4d1b8-126c-564a-be92-9c5b0f4b8d81"
+        },
+        {
+          "name": "$17 million",
+          "description": "cost for the Large Synoptic Survey Telescope construction",
+          "category": "statistics_and_measurements",
+          "confidence": 1.0,
+          "segments_present": [
+            8,
+            12,
+            15,
+            16,
+            37
+          ],
+          "id": "76e4d1b8-126c-564a-be92-9c5b0f4b8d81"
+        },
+        {
+          "name": "$246 million",
+          "description": "Annual budget of the Division of Astronomical Sciences at NSF",
+          "category": "statistics_and_measurements",
+          "confidence": 1.0,
+          "segments_present": [
+            8,
+            12,
+            15,
+            16,
+            37
+          ],
+          "id": "d7d269a2-7bfe-5bb5-bb01-72f39aaa9bea"
+        },
+        {
+          "name": "$250,000 students",
+          "description": "Number of students enrolled in Undergraduate Astro 101 courses annually",
+          "category": "statistics_and_measurements",
+          "confidence": 1.0,
+          "segments_present": [
+            5,
+            17
+          ],
+          "id": "e1708ebb-9b6c-561c-ac12-3fc5cfe706d5"
+        },
+        {
+          "name": "$300,000",
+          "description": "Cost of REU program at Smithsonian",
+          "category": "statistics_and_measurements",
+          "confidence": 0.9,
+          "id": "e5d428ff-91c1-5249-a046-63c33c6e714c"
+        },
+        {
+          "name": "$5.9 billion",
+          "description": "estimated cost of Webb telescope",
+          "category": "statistics_and_measurements",
+          "confidence": 1.0,
+          "segments_present": [
+            3,
+            10
+          ],
+          "id": "913274b6-0480-57bb-85b1-0e70e37569eb"
+        },
+        {
+          "name": "$80 million",
+          "description": "Additional budget allocated after re-baselining in 2013 (inferred from context)",
+          "category": "statistics_and_measurements",
+          "confidence": 1.0,
+          "segments_present": [
+            8,
+            12,
+            15,
+            16,
+            37
+          ],
+          "id": "3f6ea971-37cd-57fd-af8e-eb4e867ff5c3"
+        },
+        {
+          "name": "10 million transient sources per night",
+          "description": "Number of new astronomical sources detected by Large Synoptic Survey Telescope each night",
+          "category": "statistics_and_measurements",
+          "confidence": 0.9,
+          "segments_present": [
+            22
+          ],
+          "id": "f84f1941-3b16-5bb5-95ed-5b066d3e0a4d"
+        },
+        {
+          "name": "10% of all college students",
+          "description": "Percentage of college students taking Undergraduate Astro 101 courses",
+          "category": "statistics_and_measurements",
+          "confidence": 0.9,
+          "segments_present": [
+            17
+          ],
+          "id": "399c44c2-f8ee-5add-865a-36757b6e19ec"
+        },
+        {
+          "name": "10,000 years",
+          "description": "Duration of human civilization",
+          "category": "statistics_and_measurements",
+          "confidence": 1.0,
+          "segments_present": [
+            27,
+            31
+          ],
+          "id": "205e2ad4-6889-50cd-aa6c-3fb472e2e181"
+        },
+        {
+          "name": "11 billion rocky, Earth-sized exoplanets",
+          "description": "Estimate in the Milky Way alone",
+          "category": "statistics_and_measurements",
+          "confidence": 0.9,
+          "segments_present": [
+            7
+          ],
+          "id": "d71cf920-423a-5c94-8759-8dd5cdd4195a"
+        },
+        {
+          "name": "17,000 engineers",
+          "description": "workforce involved in developing Webb telescope",
+          "category": "statistics_and_measurements",
+          "confidence": 1.0,
+          "segments_present": [
+            10,
+            26
+          ],
+          "id": "7f75a08a-376c-57b9-b3a9-02f423fbe5cc"
+        },
+        {
+          "name": "20 percent",
+          "description": "current funding rate after the decrease",
+          "category": "statistics_and_measurements",
+          "confidence": 1.0,
+          "segments_present": [
+            28,
+            31
+          ],
+          "id": "40d9a6f4-34e1-569d-9adb-4e0bdfe6cc78"
+        },
+        {
+          "name": "20 years",
+          "description": "Duration of REU program at Smithsonian",
+          "category": "statistics_and_measurements",
+          "confidence": 1.0,
+          "segments_present": [
+            27,
+            31
+          ],
+          "id": "cb45b813-ff60-54f1-9a06-8aa282704be4"
+        },
+        {
+          "name": "22 percent",
+          "description": "Probability of finding an Earth-like planet around a sun-like star (one in five)",
+          "category": "statistics_and_measurements",
+          "confidence": 1.0,
+          "segments_present": [
+            28,
+            31
+          ],
+          "id": "8785feb5-c1f0-56d9-a0a8-5969ff2e85bd"
+        },
+        {
+          "name": "3 billion years",
+          "description": "Age of life on Earth",
+          "category": "statistics_and_measurements",
+          "confidence": 0.9,
+          "segments_present": [
+            31
+          ],
+          "id": "3da67279-f4a5-5528-89d2-3aebf2f56d34"
+        },
+        {
+          "name": "3,000 exoplanets identified since 1995",
+          "description": "Number of known exoplanets",
+          "category": "statistics_and_measurements",
+          "confidence": 0.9,
+          "segments_present": [
+            7
+          ],
+          "id": "06150932-19e0-5e80-894e-a9053a7cc451"
+        },
+        {
+          "name": "$246",
+          "description": null,
+          "category": "statistics_and_measurements",
+          "confidence": 0.7,
+          "id": "872f670d-2b67-5fef-8405-0a4e0b29a1a9"
+        },
+        {
+          "name": "million",
+          "description": "plus major observatory construction projects with an",
+          "category": "statistics_and_measurements",
+          "confidence": 0.9,
+          "id": "cbf21396-f38a-536d-b713-b7ce3ad00421"
+        },
+        {
+          "name": "30 percent",
+          "description": "to 20 percent, and this is affecting the morale of the",
+          "category": "statistics_and_measurements",
+          "confidence": 0.9,
+          "id": "4ab06701-f8a5-5960-8fa7-046d2f82b5f6"
+        },
+        {
+          "name": "73 percent",
+          "description": "have been women,",
+          "category": "statistics_and_measurements",
+          "confidence": 0.9,
+          "id": "232c8fd2-093f-5bdc-ba75-099d1a0cb3ca"
+        },
+        {
+          "name": "80 percent",
+          "description": "of all of",
+          "category": "statistics_and_measurements",
+          "confidence": 0.9,
+          "id": "56a79bb1-2964-5292-90a8-13e74873c260"
+        },
+        {
+          "name": "50 percent",
+          "description": null,
+          "category": "statistics_and_measurements",
+          "confidence": 0.7,
+          "id": "331f5b2f-7899-5f7b-ae81-4d025bdfb4c9"
+        },
+        {
+          "name": "100 percent",
+          "description": null,
+          "category": "statistics_and_measurements",
+          "confidence": 0.7,
+          "id": "28b1ddc2-1bb5-5274-9e3f-c2d266ac9029"
+        },
+        {
+          "name": "24 hours",
+          "description": "a day, seven days a week, 365 days a year and",
+          "category": "statistics_and_measurements",
+          "confidence": 0.9,
+          "id": "76ffd2db-b9d1-5f4e-a9a2-1b6acd64806e"
+        },
+        {
+          "name": "4,500 miles",
+          "description": "per hour",
+          "category": "statistics_and_measurements",
+          "confidence": 0.9,
+          "id": "e3026800-b784-5aec-9741-2876b6f84da5"
+        },
+        {
+          "name": "500 meters",
+          "description": "in diameter",
+          "category": "statistics_and_measurements",
+          "confidence": 0.9,
+          "id": "ca8b2156-ab7d-5286-99e0-cd7b5f66de38"
+        },
+        {
+          "name": "3 billion",
+          "description": "light years away from fields in Washington and Louisiana",
+          "category": "statistics_and_measurements",
+          "confidence": 0.9,
+          "id": "30ee470b-40bb-5589-af4b-873aa4f2cd53"
+        },
+        {
+          "name": "246",
+          "description": null,
+          "category": "statistics_and_measurements",
+          "confidence": 0.7,
+          "id": "83888e2a-0646-5f7d-9f4b-da3b3e399e80"
+        },
+        {
+          "name": "million",
+          "description": "plus major observatory construction projects with an",
+          "category": "statistics_and_measurements",
+          "confidence": 0.9,
+          "id": "cbf21396-f38a-536d-b713-b7ce3ad00421"
+        },
+        {
+          "name": "13 billion",
+          "description": "years ago, only 400 million",
+          "category": "statistics_and_measurements",
+          "confidence": 0.9,
+          "id": "b39aea1f-0b28-534d-a188-4893c9d3b293"
+        },
+        {
+          "name": "400 million",
+          "description": "years after the Big Bang",
+          "category": "statistics_and_measurements",
+          "confidence": 0.9,
+          "id": "00a5cf7f-161e-584b-b78d-f9408702532a"
+        },
+        {
+          "name": "10",
+          "description": null,
+          "category": "statistics_and_measurements",
+          "confidence": 0.5,
+          "id": "22ddf36a-371d-5a73-aafc-568a0f29fe75"
+        },
+        {
+          "name": "million",
+          "description": "transient sources per night",
+          "category": "statistics_and_measurements",
+          "confidence": 0.9,
+          "id": "cbf21396-f38a-536d-b713-b7ce3ad00421"
+        },
+        {
+          "name": "400 students",
+          "description": "number receiving bachelor's degrees in astronomy annually",
+          "category": "statistics_and_measurements",
+          "confidence": 0.9,
+          "id": "d1de947e-d66d-54ec-ae07-c19d06ca1b6c"
+        },
+        {
+          "name": "3,000 exoplanets",
+          "description": "confirmed existence of nearly this many throughout the universe in the past decade",
+          "category": "statistics_and_measurements",
+          "confidence": 0.9,
+          "id": "db5ad329-ba04-5528-8063-7ecd92790416"
+        },
+        {
+          "name": "8 exoplanets",
+          "description": "number being roughly the size of Earth and residing in a habitable range of their stars",
+          "category": "statistics_and_measurements",
+          "confidence": 0.9,
+          "id": "1af21cd3-558f-5ae8-a790-4afa82315db0"
+        }
+      ],
+      "themes": [
+        {
+          "name": "Comparison with other telescopes",
+          "description": "Goldstone, Pan-STARRS, Dark Energy Survey, LSST",
+          "category": "themes",
+          "confidence": 0.9,
+          "segments_present": [
+            30
+          ],
+          "id": "6b654b3e-373e-5efa-8c8d-07b4e1f1bc09"
+        },
+        {
+          "name": "Cybersecurity Threats",
+          "description": "Discussion on potential electromagnetic pulses affecting critical infrastructure",
+          "category": "themes",
+          "confidence": 0.9,
+          "segments_present": [
+            36
+          ],
+          "id": "3e08ea04-9de1-5503-a123-58479107c42d"
+        },
+        {
+          "name": "Data Mining",
+          "description": "Use of software to analyze existing data sets for unusual signals",
+          "category": "themes",
+          "confidence": 0.9,
+          "segments_present": [
+            22
+          ],
+          "id": "bd7c3e1c-5da3-5bf9-be50-938cda2d7dff"
+        },
+        {
+          "name": "Exoplanet Diversity",
+          "description": "highlighting the variety and uniqueness of exoplanets discovered by various telescopes",
+          "category": "themes",
+          "confidence": 0.9,
+          "segments_present": [
+            10
+          ],
+          "id": "00e9e37b-88fb-52d2-8151-1aa1a5b2f562"
+        },
+        {
+          "name": "Exoplanets",
+          "description": "studying planets outside our solar system",
+          "category": "themes",
+          "confidence": 0.9,
+          "segments_present": [
+            9
+          ],
+          "id": "487125e3-1e2f-51ef-a6fb-add9283248b4"
+        },
+        {
+          "name": "Extraterrestrial Life",
+          "description": "Discussion about the likelihood and search for intelligent life in the universe",
+          "category": "themes",
+          "confidence": 0.9,
+          "segments_present": [
+            31
+          ],
+          "id": "57f847ac-d26f-5f11-b23f-698aa3d2f3e4"
+        },
+        {
+          "name": "Galaxies, Stars, Planets",
+          "description": "understanding celestial bodies and their formation",
+          "category": "themes",
+          "confidence": 0.9,
+          "segments_present": [
+            9
+          ],
+          "id": "c6049976-16d2-5024-b896-f1358a3989da"
+        },
+        {
+          "name": "Government and private sector collaboration",
+          "description": "Vital for creating a sustainable community of SETI researchers",
+          "category": "themes",
+          "confidence": 0.9,
+          "segments_present": [
+            16
+          ],
+          "id": "8861cab9-528c-5f5e-a9bf-c902f7221304"
+        },
+        {
+          "name": "Importance of Decadal Surveys in Mission Planning",
+          "description": "Emphasizing the need to prioritize based on available resources and technology",
+          "category": "themes",
+          "confidence": 0.9,
+          "segments_present": [
+            20
+          ],
+          "id": "d5c7bd3d-ea8e-5525-b9c4-eb652a3b696a"
+        },
+        {
+          "name": "Merit-based review process",
+          "description": "Process used to set program priorities",
+          "category": "themes",
+          "confidence": 0.9,
+          "segments_present": [
+            21
+          ],
+          "id": "08cf50bc-2d7a-594d-b6b3-0714efaa5d12"
+        },
+        {
+          "name": "NSF Funding",
+          "description": "Discussion of NSF's role in funding major astronomy projects",
+          "category": "themes",
+          "confidence": 0.9,
+          "segments_present": [
+            6
+          ],
+          "id": "632ae381-55a6-503f-a972-32fb37394a8e"
+        },
+        {
+          "name": "Operational vs. Research Roles",
+          "description": "Balancing between transitioning research capabilities to operations and maintaining long-term research focus",
+          "category": "themes",
+          "confidence": 0.9,
+          "segments_present": [
+            36
+          ],
+          "id": "d792de47-48cf-5b0f-b22f-27c70cc1c91e"
+        },
+        {
+          "name": "Project Management",
+          "description": "Challenges and adjustments in the telescope's development",
+          "category": "themes",
+          "confidence": 0.9,
+          "segments_present": [
+            37
+          ],
+          "id": "1ecb65e8-8df1-54a4-bd96-a0931aff4a7d"
+        },
+        {
+          "name": "Public Participation",
+          "description": "Emphasis on the public's ability to participate in and benefit from these projects",
+          "category": "themes",
+          "confidence": 0.9,
+          "segments_present": [
+            6
+          ],
+          "id": "8bf9617d-c5b9-58d6-957e-0f8494746fb0"
+        },
+        {
+          "name": "Public and private support for astronomy",
+          "description": "Importance of funding in advancing astronomical discoveries",
+          "category": "themes",
+          "confidence": 0.9,
+          "segments_present": [
+            16
+          ],
+          "id": "07d21310-e7af-565f-b21f-2934f0aae6de"
+        },
+        {
+          "name": "Public-Private Partnerships",
+          "description": "Strengthening collaborations between private sector groups like the Breakthrough Listen project and government agencies for exoplanet surveys and astrobiology exploration.",
+          "category": "themes",
+          "confidence": 0.9,
+          "id": "d34f9f0a-5f7e-53e4-944f-6278feb12730"
+        },
+        {
+          "name": "Optical Laser Technology",
+          "description": "Potential advancements in using optical lasers in astronomical research, though not explicitly mentioned, it is implied as a future area of focus.",
+          "category": "themes",
+          "confidence": 0.9,
+          "id": "fa5a5658-9744-54e5-b0e0-7d87ace7bd9a"
+        },
+        {
+          "name": "Innovation vs Cost/affordability trade-offs",
+          "description": null,
+          "category": "themes",
+          "confidence": 0.7,
+          "id": "ee232083-003f-55e4-82c5-10190a68a82a"
+        },
+        {
+          "name": "Competition and corporate/organizational rivalry",
+          "description": null,
+          "category": "themes",
+          "confidence": 0.7,
+          "id": "c1b674b7-f1a2-5b29-b5ca-d1a97f51b1c1"
+        },
+        {
+          "name": "Human stakes: risk, pressure, personal sacrifice by test pilots and engineers",
+          "description": null,
+          "category": "themes",
+          "confidence": 0.7,
+          "id": "0339fc21-3717-521d-9b3a-d5d3269ead59"
+        },
+        {
+          "name": "Heritage, legacy, and historical continuity in engineering/aerospace",
+          "description": null,
+          "category": "themes",
+          "confidence": 0.7,
+          "id": "024e0a1b-51c9-570b-a15a-e1c4fb25a52c"
+        },
+        {
+          "name": "Engineering under extreme time/budget/political pressure",
+          "description": null,
+          "category": "themes",
+          "confidence": 0.7,
+          "id": "f0ebcbd5-499e-5cd6-8d99-6608dcd23b24"
+        },
+        {
+          "name": "International dimensions and cooperation",
+          "description": null,
+          "category": "themes",
+          "confidence": 0.7,
+          "id": "a8300bb5-ca8d-5b1a-8bfd-f089303528e9"
+        },
+        {
+          "name": "Scientific Discoveries and Advancements",
+          "description": null,
+          "category": "themes",
+          "confidence": 0.7,
+          "id": "e8940731-1f6e-527f-ab23-a114f9cb6a6b"
+        },
+        {
+          "name": "Congressional Oversight and Funding",
+          "description": null,
+          "category": "themes",
+          "confidence": 0.7,
+          "id": "7a11e64b-cec7-5d80-9c02-9b77ce490257"
+        },
+        {
+          "name": "Public Engagement and Education",
+          "description": null,
+          "category": "themes",
+          "confidence": 0.7,
+          "id": "f75499e7-921d-54d2-a69b-af7afe6f552f"
+        },
+        {
+          "name": "Technological Innovation and Development",
+          "description": null,
+          "category": "themes",
+          "confidence": 0.7,
+          "id": "1a573b25-2a3b-58ec-b622-2316f6e3a973"
+        },
+        {
+          "name": "Interdisciplinary Collaboration",
+          "description": null,
+          "category": "themes",
+          "confidence": 0.7,
+          "id": "209d6a37-d97a-5e89-8b65-bdaaeb05e8d3"
+        },
+        {
+          "name": "Exoplanet Exploration and Habitable Worlds",
+          "description": null,
+          "category": "themes",
+          "confidence": 0.7,
+          "id": "624ca722-d02d-5ff7-8ce4-1a24e2290c15"
+        },
+        {
+          "name": "Legacy and Future Directions in Astronomy",
+          "description": null,
+          "category": "themes",
+          "confidence": 0.7,
+          "id": "fc91f33f-57ed-5bd0-806c-78cf2e5ca530"
+        }
+      ]
+    },
+    "chunk_summaries": [
+      "The hearing was held before the Subcommittee on Space and the Subcommittee on Research and Technology of the Committee on Science, Space, and Technology in the U.S. House of Representatives on July 12, 2016.",
+      "The transcript includes opening statements from various representatives of the U.S. House of Representatives, including Brian Babin, Donna F. Edwards, Barbara Comstock, and Lamar S. Smith, as well as testimonies from scientists Dr. Paul Hertz, Dr. Jim Ulvestad, Dr. Angela Olinto, Dr. Shelly Wright, and Dr. Christine Jones.",
+      "The hearing focused on the advancements in space-based astrophysics and astronomical science. Key figures included Drs. Paul Hertz, Jim Ulvestad, Angela Olinto, Shelly Wright, and Christine Jones, who discussed their roles and contributions to the field. The discussion covered historical observatories like the Hubble Space Telescope and future projects such as the James Webb Space Telescope.",
+      "The segment discusses the use of NASA's Chamber A at Johnson Space Center for testing the James Webb Space Telescope (JWST) in a simulated cryo-temperature and vacuum space environment. It also mentions the Transiting Exoplanet Survey Satellite (TESS), fiscal year 2016 funding, and the National Academy of Sciences' decadal surveys.",
+      "The hearing discusses the importance of astronomy, astrophysics, and astrobiology, with a focus on citizen science contributions and upcoming telescopes like the James Webb Space Telescope. Witnesses are thanked for their testimonies.",
+      "The hearing discusses the impact of astronomical discoveries on public engagement, focusing on the Hubble Space Telescope and citizen science. It highlights the role of astronomy in attracting students to STEM fields and the importance of multi-messenger astronomy and cutting-edge technology.",
+      "The segment introduces Mrs. Comstock from Virginia, discussing the achievements of American scientists in astrophysics and astrobiology research, including recent discoveries by LIGO and upcoming projects like the Large Synoptic Survey Telescope and Daniel K. Inouye Solar Telescope.",
+      "The hearing features a panel of accomplished witnesses, including the NSF director and NASA's Chief Scientist. The discussion covers past and future space-based observations, exoplanet discoveries, and potential life detection in the next decade.",
+      "The hearing focuses on expanding public-private partnerships to advance optical laser transmission surveys, with witnesses representing NASA, NSF, the Astrophysics Advisory Committee, and the Breakthrough Listen Project. Ranking Member Eddie Bernice Johnson's statement is read by a substitute due to her absence at a memorial service.",
+      "Dr. Paul Hertz discusses current and future NASA astrophysics programs focusing on understanding the universe's origins, galaxies, stars, planets, and dark energy. Key contributors include Drs. Shelley Wright and Christine Jones from the University of California in San Diego and Smithsonian Astrophysical Observatory respectively.",
+      "The segment discusses the discoveries made by ground-based observatories, Kepler Space Telescope, Hubble Space Telescope, Spitzer Space Telescope, and future space telescopes like Webb and WFIRST. It highlights the diversity of exoplanets found and the potential for discovering Earth-like planets capable of supporting life.",
+      "The testimony discusses exoplanet imaging missions, NASA’s support from Congress, NSF’s role in multi-messenger astrophysics, and upcoming observatories like the Daniel K. Inouye Solar Telescope.",
+      "The testimony discusses space weather impacts on technology, NSF's construction of the Large Synoptic Survey Telescope (LSST), and the importance of multi-messenger astrophysics. Dr. Angela Olinto highlights the AAAC's role in assessing astronomy and astrophysics programs for NSF, NASA, and DOE.",
+      "The segment discusses the advancements in astronomy and astrophysics over the past few decades, highlighting the importance of long-term national investment. It mentions the first observations of gravitational waves by LIGO, the success of the LISA Pathfinder mission, and upcoming space missions like JWST and TESS.",
+      "Dr. Olinto discusses the challenges faced by competed grants and midscale programs due to flat or declining budgets at NSF and NASA, while Dr. Wright highlights the importance of supporting the next generation of scientists and engineers in their pursuit of finding extraterrestrial intelligence.",
+      "The documentary discusses the ongoing efforts to find extraterrestrial life through SETI, focusing on radio and laser technologies. It highlights the Kepler mission’s discovery of Earth-like planets around sun-like stars, Breakthrough Listen's ten-year initiative, and advancements in infrared detection.",
+      "The transcript discusses the development of near-infrared SETI experiments, the disparity between public interest and funding for SETI research, and the role of government and private support in advancing astronomical discoveries. Dr. Christine Jones testifies on behalf of the American Astronomical Society about the importance of space- and ground-based observatories and recent advancements in exoplanet discovery.",
+      "The U.S.-led team using a European ground-based telescope discovered an exoplanet with three stars, highlighting the importance of both ground- and space-based observations. The research focuses on supermassive black holes' impact on their host galaxies and emphasizes technology transfer from astronomy to other fields.",
+      "The segment discusses the Hubble program, NSF research experiences for undergraduates, and the importance of inclusivity in scientific fields. It also mentions the American Astronomical Society's mission to enhance human understanding of the universe and highlights the role of Congress in funding space missions like the James Webb Space Telescope.",
+      "The Webb telescope is being assembled at Goddard Space Flight Center and will be tested in Chamber A in Houston. Dr. Olinto discusses the challenges of servicing deep space telescopes like JWST, emphasizing the importance of ground testing before launch. Dr. Hertz highlights the SLS's capabilities for future space-based observatories.",
+      "The segment discusses ongoing NASA mission studies for future observatories, emphasizing the role of large mirrors in these missions. It mentions Hubble Space Telescope and Kepler as past projects that faced challenges but were crucial for inspiring new generations.",
+      "The discussion revolves around a merit-based review process used in setting priorities for large programs, with references to the decadal survey's role in mission decisions at NASA. The challenges of projecting future budgets and threats to U.S. leadership are also mentioned.",
+      "The discussion centers around the potential for detecting optical transmissions from other worlds using advanced astronomical tools. Key figures include Chairman Babin, Chairman Smith, Dr. Hertz, Dr. Wright, and Dr. Ulvestad, who discuss ongoing and planned projects in this field.",
+      "The discussion centers on upcoming exoplanet discoveries using high-resolution spectroscopy in Arizona, the Gemini Planet Imager for imaging Jupiter-like planets, and international cooperation with the European Space Agency on missions like ATHENA and L3.",
+      "NASA collaborates extensively with international partners for its astrophysics missions, including the James Webb Space Telescope and WFIRST Observatory. The agency is also considering partnerships with European Space Agency on future observatories like ATHENA and a space-based gravitational wave observatory.",
+      "Dr. Jones discusses the importance of making astronomical observations publicly available within a year, emphasizing their value for research and public engagement. Mr. Lucas questions the relevance of SETI in an era of immediate gratification, using the example of radio waves traveling light-years out into space.",
+      "The discussion centers on the current state of astrophysics research programs in American universities, emphasizing the importance of maintaining technology and investments in people. Dr. Wright highlights the growth in interest and facilities, while Dr. Olinto discusses challenges with flat budgets and the need to protect grants for new ideas and emerging talent.",
+      "The discussion centered on the current representation of women and minorities in astronomy and astrophysics communities, with Dr. Jones mentioning growth but noting small numbers, while Dr. Ulvestad highlighted challenges at higher academic levels and NSF's new INCLUDES initiative.",
+      "Dr. Jones and Dr. Olinto discuss how low proposal success rates affect the nature of funded projects in a high-pressure environment, impacting support for long-term investigations and discouraging younger researchers.",
+      "The discussion centers on international cooperation, particularly with Russia, for space exploration projects like the International Space Station (ISS). The importance of early warning systems using telescopes is highlighted, specifically mentioning Arecibo's role in radar characterization.",
+      "The discussion centers around the unique capabilities of the Arecibo telescope for radar characterization of asteroids, distinguishing its role from other telescopes like Goldstone and Pan-STARRS. The conversation also touches on the importance of funding awards for discovering potentially threatening Earth objects.",
+      "The discussion revolves around the importance of protecting Earth from space objects, the decadal study's priorities, and the impact of recent events on optimism. Dr. Wright discusses the Drake Equation and its evolution with new discoveries about extrasolar planets, while Dr. Jones addresses questions about the oscillating universe model in light of current cosmic observations.",
+      "The discussion revolves around the asymmetry between matter and antimatter in the universe, with Dr. Olinto explaining how scientists are studying this through the microwave background radiation from the Big Bang, involving NASA, DOE, and NSF.",
+      "The segment discusses the importance of mentorship and inspiration for young people interested in STEM fields, particularly astronomy. It highlights personal paths to success and mentions specific locations like Dayton, Ohio, and Wright-Patterson Air Force Base.",
+      "The segment discusses early influences on astronomers including the Cosmos series by Carl Sagan, Apollo missions, Griffith Observatory in Los Angeles, and university experiences at Southern California and UCLA.",
+      "Ambassador Beyer and Congressman Moolenaar discuss space weather legislation, with Dr. Ulvestad explaining the development of a national space weather strategy involving NASA, NSF, and FEMA. The Inouye Solar Telescope is highlighted for its role in understanding solar magnetic processes.",
+      "The discussion covers both operational and long-term research roles, focusing on cybersecurity threats such as electromagnetic pulses, the NSF's research contributions to predict better outcomes, and the James Webb Space Telescope project management.",
+      "The documentary discusses the construction of a telescope in Maui, which is over budget but on schedule. The Inspector General issued an alert warning about cost and schedule risks. NASA's funding for large mission concept studies will inform the 2020 National Academy of Sciences decadal survey."
+    ],
+    "description_tiers": {
+      "headline": "U.S. House Hearing on Space-Based Astrophysics and Astronomical Discoveries",
+      "short": "This hearing, held in July 2016, focused on advancements in space-based astrophysics and the importance of astronomical research. Key figures like Drs. Paul Hertz, Jim Ulvestad, Angela Olinto, Shelly Wright, and Christine Jones discussed their roles and contributions to projects such as the James Webb Space Telescope.",
+      "long": "The hearing, held before the Subcommittee on Space and the Subcommittee on Research and Technology of the Committee on Science, Space, and Technology in the U.S. House of Representatives on July 12, 2016, was a pivotal moment in discussing the future of space-based astrophysics and astronomical science. Key figures included Drs. Paul Hertz, Jim Ulvestad, Angela Olinto, Shelly Wright, and Christine Jones, who provided detailed insights into their roles and contributions to projects like the James Webb Space Telescope (JWST). The discussion centered on the importance of astronomy, astrophysics, and astrobiology, with a focus on citizen science contributions and upcoming telescopes. Drs. Hertz and Wright highlighted current and future NASA astrophysics programs aimed at understanding the universe's origins, galaxies, stars, planets, and dark energy. The hearing also covered the use of NASA’s Chamber A at Johnson Space Center for testing the JWST in a simulated cryo-temperature and vacuum space environment. The segment discussed the impact of astronomical discoveries on public engagement, focusing on the Hubble Space Telescope and citizen science. It highlighted the role of astronomy in attracting students to STEM fields and the importance of multi-messenger astronomy and cutting-edge technology. Dr. Olinto emphasized the challenges faced by competed grants and midscale programs due to flat or declining budgets at NSF and NASA. The hearing also featured discussions on expanding public-private partnerships, with witnesses representing NASA, NSF, the Astrophysics Advisory Committee, and the Breakthrough Listen Project. The segment introduced Mrs. Comstock from Virginia, discussing American scientists' achievements in astrophysics and astrobiology research, including recent discoveries by LIGO and upcoming projects like the Large Synoptic Survey Telescope. The discussion centered on the importance of long-term national investment in astronomy and astrophysics, highlighting advancements such as the first observations of gravitational waves by LIGO and the success of the LISA Pathfinder mission. Drs. Wright and Jones discussed the challenges faced by low proposal success rates and the need to support the next generation of scientists and engineers. The hearing also touched on international cooperation, particularly with Russia, for space exploration projects like the International Space Station (ISS). The importance of early warning systems using telescopes was highlighted, specifically mentioning Arecibo's role in radar characterization. Drs. Olinto and Wright discussed the asymmetry between matter and antimatter in the universe, involving NASA, DOE, and NSF. The segment concluded with discussions on mentorship and inspiration for young people interested in STEM fields, particularly astronomy. It highlighted personal paths to success and mentioned specific locations like Dayton, Ohio, and Wright-Patterson Air Force Base. The hearing underscored the critical role of continued investment in space-based observatories and the importance of public engagement in advancing our understanding of the universe.",
+      "educational": "This documentary episode provides a comprehensive overview of the U.S. House Hearing on Space-Based Astrophysics and Astronomical Discoveries, held in July 2016. Viewers will learn about the key figures involved, such as Drs. Paul Hertz, Jim Ulvestad, Angela Olinto, Shelly Wright, and Christine Jones, who discussed their roles and contributions to projects like the James Webb Space Telescope (JWST). The hearing highlighted the importance of astronomy, astrophysics, and astrobiology, with a focus on citizen science contributions and upcoming telescopes. Viewers will gain insights into the challenges faced by competed grants and midscale programs due to flat or declining budgets at NSF and NASA, as well as the role of public-private partnerships in advancing astronomical discoveries. This episode underscores the critical need for continued investment in space-based observatories and the importance of public engagement in advancing our understanding of the universe.",
+      "medium": "The July 12, 2016, hearing before the U.S. House Committee on Science, Space, and Technology focused on advancements in space-based astrophysics and astronomical science, with key figures including Drs. Paul Hertz, Jim Ulvestad, Angela Olinto, Shelly Wright, and Christine Jones. The discussion covered historical observatories like the Hubble Space Telescope and future projects such as the James Webb Space Telescope (JWST), emphasizing the importance of public-private partnerships in advancing optical laser transmission surveys. Drs. Wright and Olinto highlighted challenges faced by competed grants and midscale programs due to flat or declining budgets, while Dr. Jones discussed the importance of making astronomical observations publicly available within a year for research and public engagement."
+    },
+    "synthesis": {
+      "description": "On July 12, 2016, U.S. representatives and scientists discussed advancements in space-based astrophysics, including the James Webb Space Telescope and exoplanet discoveries.",
+      "headline": "NASA and Science Subcommittee Hearing on Astrophysics",
+      "themes": [
+        "Space Telescopes",
+        "Exoplanets",
+        "Funding",
+        "Public Engagement",
+        "Scientific Discoveries"
+      ],
+      "narrative_arc": "Representatives and scientists debated funding and future projects in space-based astrophysics, emphasizing the importance of public engagement and scientific discovery."
+    },
+    "segment_provenance": [
+      {
+        "segment_index": 0,
+        "char_start": 0,
+        "char_end": 2972,
+        "title": "Joint Hearing on Astronomy, Astrophysics, and Astrobiology",
+        "entities_extracted": {
+          "people": 14,
+          "locations": 1
+        }
+      },
+      {
+        "segment_index": 1,
+        "char_start": 2973,
+        "char_end": 6002,
+        "title": "Opening Statements and Witness Testimonies",
+        "entities_extracted": {
+          "people": 10,
+          "organizations": 2
+        }
+      },
+      {
+        "segment_index": 2,
+        "char_start": 6003,
+        "char_end": 8998,
+        "title": "Astronomy, Astrophysics, and Astrobiology",
+        "entities_extracted": {
+          "people": 3,
+          "organizations": 4,
+          "locations": 1,
+          "dates_and_time_periods": 1,
+          "technology": 2
+        }
+      },
+      {
+        "segment_index": 3,
+        "char_start": 8999,
+        "char_end": 11874,
+        "title": "JWST Testing at Johnson Space Center",
+        "entities_extracted": {
+          "organizations": 1,
+          "locations": 1,
+          "dates_and_time_periods": 1,
+          "technology": 2,
+          "events_and_milestones": 1,
+          "statistics_and_measurements": 2
+        }
+      },
+      {
+        "segment_index": 4,
+        "char_start": 11875,
+        "char_end": 14887,
+        "title": "Astronomy and Astrophysics Hearing",
+        "entities_extracted": {
+          "organizations": 2,
+          "locations": 1,
+          "dates_and_time_periods": 2,
+          "technology": 1
+        }
+      },
+      {
+        "segment_index": 5,
+        "char_start": 14888,
+        "char_end": 17857,
+        "title": "Astronomy and Public Engagement",
+        "entities_extracted": {
+          "people": 2,
+          "technology": 1,
+          "statistics_and_measurements": 1
+        }
+      },
+      {
+        "segment_index": 6,
+        "char_start": 17858,
+        "char_end": 20819,
+        "title": "Astrophysics Research and NSF Funding",
+        "entities_extracted": {
+          "people": 1,
+          "organizations": 1,
+          "locations": 1,
+          "technology": 1,
+          "scientific_concepts": 1,
+          "themes": 2
+        }
+      },
+      {
+        "segment_index": 7,
+        "char_start": 20820,
+        "char_end": 23830,
+        "title": "Exoplanet Discoveries and Future Missions",
+        "entities_extracted": {
+          "organizations": 2,
+          "technology": 1,
+          "events_and_milestones": 2,
+          "statistics_and_measurements": 2
+        }
+      },
+      {
+        "segment_index": 8,
+        "char_start": 23831,
+        "char_end": 26836,
+        "title": "Public-Private Partnerships in Astronomy",
+        "entities_extracted": {
+          "people": 2,
+          "organizations": 4,
+          "locations": 1,
+          "statistics_and_measurements": 4
+        }
+      },
+      {
+        "segment_index": 9,
+        "char_start": 26837,
+        "char_end": 29741,
+        "title": "Astrophysics Programs and Observatories",
+        "entities_extracted": {
+          "people": 1,
+          "dates_and_time_periods": 2,
+          "scientific_concepts": 1,
+          "events_and_milestones": 1,
+          "themes": 2
+        }
+      },
+      {
+        "segment_index": 10,
+        "char_start": 29742,
+        "char_end": 32684,
+        "title": "Exoplanet Discoveries and Future Space Observatories",
+        "entities_extracted": {
+          "dates_and_time_periods": 1,
+          "technology": 3,
+          "events_and_milestones": 1,
+          "statistics_and_measurements": 3,
+          "themes": 1
+        }
+      },
+      {
+        "segment_index": 11,
+        "char_start": 32685,
+        "char_end": 35514,
+        "title": "Exoplanet Imaging Mission and Scientific Discoveries",
+        "entities_extracted": {
+          "people": 1,
+          "organizations": 2,
+          "locations": 1,
+          "technology": 1
+        }
+      },
+      {
+        "segment_index": 12,
+        "char_start": 35515,
+        "char_end": 38498,
+        "title": "Space Weather and Astrophysical Discoveries",
+        "entities_extracted": {
+          "people": 2,
+          "organizations": 3,
+          "technology": 2,
+          "statistics_and_measurements": 4
+        }
+      },
+      {
+        "segment_index": 13,
+        "char_start": 38499,
+        "char_end": 41358,
+        "title": "Astronomical Discoveries and Investments",
+        "entities_extracted": {
+          "dates_and_time_periods": 1,
+          "technology": 3
+        }
+      },
+      {
+        "segment_index": 14,
+        "char_start": 41359,
+        "char_end": 44342,
+        "title": "Challenges and Opportunities in Scientific Research",
+        "entities_extracted": {
+          "people": 1,
+          "organizations": 1,
+          "dates_and_time_periods": 1,
+          "scientific_concepts": 1,
+          "events_and_milestones": 1
+        }
+      },
+      {
+        "segment_index": 15,
+        "char_start": 44343,
+        "char_end": 47314,
+        "title": "SETI and Laser Technology",
+        "entities_extracted": {
+          "people": 2,
+          "organizations": 3,
+          "locations": 2,
+          "technology": 2,
+          "scientific_concepts": 2,
+          "events_and_milestones": 1,
+          "statistics_and_measurements": 4
+        }
+      },
+      {
+        "segment_index": 16,
+        "char_start": 47315,
+        "char_end": 50251,
+        "title": "SETI Research and Astrobiology",
+        "entities_extracted": {
+          "people": 1,
+          "organizations": 2,
+          "technology": 2,
+          "scientific_concepts": 1,
+          "events_and_milestones": 2,
+          "statistics_and_measurements": 4,
+          "themes": 2
+        }
+      },
+      {
+        "segment_index": 17,
+        "char_start": 50252,
+        "char_end": 53221,
+        "title": "Exoplanet Discovery and Astronomical Research",
+        "entities_extracted": {
+          "people": 2,
+          "organizations": 2,
+          "technology": 2,
+          "statistics_and_measurements": 2
+        }
+      },
+      {
+        "segment_index": 18,
+        "char_start": 53222,
+        "char_end": 56236,
+        "title": "Astronomy and Space Missions",
+        "entities_extracted": {
+          "organizations": 2,
+          "locations": 2,
+          "dates_and_time_periods": 3,
+          "technology": 2,
+          "scientific_concepts": 2,
+          "events_and_milestones": 1
+        }
+      },
+      {
+        "segment_index": 19,
+        "char_start": 56237,
+        "char_end": 59181,
+        "title": "Webb Telescope Assembly and Testing",
+        "entities_extracted": {
+          "organizations": 1,
+          "locations": 1,
+          "technology": 3,
+          "scientific_concepts": 1
+        }
+      },
+      {
+        "segment_index": 20,
+        "char_start": 59182,
+        "char_end": 62041,
+        "title": "NASA Missions and Future Observatories",
+        "entities_extracted": {
+          "technology": 2,
+          "events_and_milestones": 1,
+          "themes": 1
+        }
+      },
+      {
+        "segment_index": 21,
+        "char_start": 62042,
+        "char_end": 64919,
+        "title": "Merit-Based Review Process",
+        "entities_extracted": {
+          "organizations": 1,
+          "scientific_concepts": 1,
+          "themes": 1
+        }
+      },
+      {
+        "segment_index": 22,
+        "char_start": 64920,
+        "char_end": 67973,
+        "title": "Optical SETI and Infrared Study",
+        "entities_extracted": {
+          "organizations": 1,
+          "locations": 1,
+          "dates_and_time_periods": 2,
+          "technology": 2,
+          "statistics_and_measurements": 1,
+          "themes": 1
+        }
+      },
+      {
+        "segment_index": 23,
+        "char_start": 67974,
+        "char_end": 71030,
+        "title": "Exoplanet Discoveries and International Cooperation",
+        "entities_extracted": {
+          "organizations": 1,
+          "locations": 1,
+          "technology": 2,
+          "scientific_concepts": 1
+        }
+      },
+      {
+        "segment_index": 24,
+        "char_start": 71031,
+        "char_end": 73923,
+        "title": "International Partnerships in NASA's Astrophysics Missions",
+        "entities_extracted": {
+          "organizations": 1,
+          "locations": 2,
+          "technology": 1
+        }
+      },
+      {
+        "segment_index": 25,
+        "char_start": 73924,
+        "char_end": 76738,
+        "title": "Public Availability of Astronomical Observations",
+        "entities_extracted": {
+          "people": 1,
+          "organizations": 3,
+          "locations": 1,
+          "technology": 4,
+          "scientific_concepts": 1
+        }
+      },
+      {
+        "segment_index": 26,
+        "char_start": 76739,
+        "char_end": 79798,
+        "title": "Astrophysics Research Programs and SETI",
+        "entities_extracted": {
+          "people": 1,
+          "technology": 3,
+          "scientific_concepts": 1,
+          "statistics_and_measurements": 1
+        }
+      },
+      {
+        "segment_index": 27,
+        "char_start": 79799,
+        "char_end": 82849,
+        "title": "Astronomy Community Representation",
+        "entities_extracted": {
+          "people": 1,
+          "organizations": 1,
+          "statistics_and_measurements": 2
+        }
+      },
+      {
+        "segment_index": 28,
+        "char_start": 82850,
+        "char_end": 85833,
+        "title": "Impact of Low Proposal Success Rates",
+        "entities_extracted": {
+          "people": 1,
+          "statistics_and_measurements": 2
+        }
+      },
+      {
+        "segment_index": 29,
+        "char_start": 85834,
+        "char_end": 88841,
+        "title": "International Cooperation and Space Telescopes",
+        "entities_extracted": {
+          "people": 1,
+          "organizations": 2,
+          "locations": 1,
+          "technology": 2
+        }
+      },
+      {
+        "segment_index": 30,
+        "char_start": 88842,
+        "char_end": 91862,
+        "title": "Arecibo Telescope and Radar Characterization",
+        "entities_extracted": {
+          "people": 1,
+          "locations": 3,
+          "technology": 1,
+          "scientific_concepts": 2,
+          "themes": 1
+        }
+      },
+      {
+        "segment_index": 31,
+        "char_start": 91863,
+        "char_end": 94896,
+        "title": "Extraterrestrial Life and Space Object Safety",
+        "entities_extracted": {
+          "people": 4,
+          "locations": 1,
+          "technology": 2,
+          "scientific_concepts": 2,
+          "events_and_milestones": 1,
+          "statistics_and_measurements": 5,
+          "themes": 1
+        }
+      },
+      {
+        "segment_index": 32,
+        "char_start": 94897,
+        "char_end": 97888,
+        "title": "Cosmic Asymmetry and Fundamental Physics",
+        "entities_extracted": {
+          "organizations": 2,
+          "scientific_concepts": 1
+        }
+      },
+      {
+        "segment_index": 33,
+        "char_start": 97889,
+        "char_end": 100935,
+        "title": "Mentorship and Inspiration in Astronomy",
+        "entities_extracted": {
+          "locations": 1,
+          "scientific_concepts": 2
+        }
+      },
+      {
+        "segment_index": 34,
+        "char_start": 100936,
+        "char_end": 103988,
+        "title": "Early Influences on Astronomers",
+        "entities_extracted": {
+          "people": 1,
+          "locations": 2,
+          "dates_and_time_periods": 1,
+          "technology": 1,
+          "events_and_milestones": 2
+        }
+      },
+      {
+        "segment_index": 35,
+        "char_start": 103989,
+        "char_end": 106903,
+        "title": "Space Weather and Future Research",
+        "entities_extracted": {
+          "people": 2,
+          "organizations": 3,
+          "locations": 1,
+          "technology": 1,
+          "events_and_milestones": 1
+        }
+      },
+      {
+        "segment_index": 36,
+        "char_start": 106904,
+        "char_end": 109935,
+        "title": "Operational and Research Roles",
+        "entities_extracted": {
+          "people": 1,
+          "organizations": 2,
+          "locations": 1,
+          "technology": 1,
+          "events_and_milestones": 1,
+          "themes": 2
+        }
+      },
+      {
+        "segment_index": 37,
+        "char_start": 109936,
+        "char_end": 113711,
+        "title": "Telescope Construction and Project Management",
+        "entities_extracted": {
+          "organizations": 1,
+          "dates_and_time_periods": 3,
+          "technology": 1,
+          "statistics_and_measurements": 4,
+          "themes": 1
+        }
+      }
+    ],
+    "summary": "=== DESCRIPTION ===\n\nThe July 12, 2016, hearing before the U.S. House Committee on Science, Space, and Technology focused on advancements in space-based astrophysics and astronomical science, with key figures including Drs. Paul Hertz, Jim Ulvestad, Angela Olinto, Shelly Wright, and Christine Jones. The discussion covered historical observatories like the Hubble Space Telescope and future projects such as the James Webb Space Telescope (JWST), emphasizing the importance of public-private partnerships in advancing optical laser transmission surveys. Drs. Wright and Olinto highlighted challenges faced by competed grants and midscale programs due to flat or declining budgets, while Dr. Jones discussed the importance of making astronomical observations publicly available within a year for research and public engagement.\n\n\n=== NARRATIVE SUMMARY ===\n\n[Section 1] The hearing was held before the Subcommittee on Space and the Subcommittee on Research and Technology of the Committee on Science, Space, and Technology in the U.S. House of Representatives on July 12, 2016.\n\n[Section 2] The transcript includes opening statements from various representatives of the U.S. House of Representatives, including Brian Babin, Donna F. Edwards, Barbara Comstock, and Lamar S. Smith, as well as testimonies from scientists Dr. Paul Hertz, Dr. Jim Ulvestad, Dr. Angela Olinto, Dr. Shelly Wright, and Dr. Christine Jones.\n\n[Section 3] The hearing focused on the advancements in space-based astrophysics and astronomical science. Key figures included Drs. Paul Hertz, Jim Ulvestad, Angela Olinto, Shelly Wright, and Christine Jones, who discussed their roles and contributions to the field. The discussion covered historical observatories like the Hubble Space Telescope and future projects such as the James Webb Space Telescope.\n\n[Section 4] The segment discusses the use of NASA's Chamber A at Johnson Space Center for testing the James Webb Space Telescope (JWST) in a simulated cryo-temperature and vacuum space environment. It also mentions the Transiting Exoplanet Survey Satellite (TESS), fiscal year 2016 funding, and the National Academy of Sciences' decadal surveys.\n\n[Section 5] The hearing discusses the importance of astronomy, astrophysics, and astrobiology, with a focus on citizen science contributions and upcoming telescopes like the James Webb Space Telescope. Witnesses are thanked for their testimonies.\n\n[Section 6] The hearing discusses the impact of astronomical discoveries on public engagement, focusing on the Hubble Space Telescope and citizen science. It highlights the role of astronomy in attracting students to STEM fields and the importance of multi-messenger astronomy and cutting-edge technology.\n\n[Section 7] The segment introduces Mrs. Comstock from Virginia, discussing the achievements of American scientists in astrophysics and astrobiology research, including recent discoveries by LIGO and upcoming projects like the Large Synoptic Survey Telescope and Daniel K. Inouye Solar Telescope.\n\n[Section 8] The hearing features a panel of accomplished witnesses, including the NSF director and NASA's Chief Scientist. The discussion covers past and future space-based observations, exoplanet discoveries, and potential life detection in the next decade.\n\n[Section 9] The hearing focuses on expanding public-private partnerships to advance optical laser transmission surveys, with witnesses representing NASA, NSF, the Astrophysics Advisory Committee, and the Breakthrough Listen Project. Ranking Member Eddie Bernice Johnson's statement is read by a substitute due to her absence at a memorial service.\n\n[Section 10] Dr. Paul Hertz discusses current and future NASA astrophysics programs focusing on understanding the universe's origins, galaxies, stars, planets, and dark energy. Key contributors include Drs. Shelley Wright and Christine Jones from the University of California in San Diego and Smithsonian Astrophysical Observatory respectively.\n\n[Section 11] The segment discusses the discoveries made by ground-based observatories, Kepler Space Telescope, Hubble Space Telescope, Spitzer Space Telescope, and future space telescopes like Webb and WFIRST. It highlights the diversity of exoplanets found and the potential for discovering Earth-like planets capable of supporting life.\n\n[Section 12] The testimony discusses exoplanet imaging missions, NASA’s support from Congress, NSF’s role in multi-messenger astrophysics, and upcoming observatories like the Daniel K. Inouye Solar Telescope.\n\n[Section 13] The testimony discusses space weather impacts on technology, NSF's construction of the Large Synoptic Survey Telescope (LSST), and the importance of multi-messenger astrophysics. Dr. Angela Olinto highlights the AAAC's role in assessing astronomy and astrophysics programs for NSF, NASA, and DOE.\n\n[Section 14] The segment discusses the advancements in astronomy and astrophysics over the past few decades, highlighting the importance of long-term national investment. It mentions the first observations of gravitational waves by LIGO, the success of the LISA Pathfinder mission, and upcoming space missions like JWST and TESS.\n\n[Section 15] Dr. Olinto discusses the challenges faced by competed grants and midscale programs due to flat or declining budgets at NSF and NASA, while Dr. Wright highlights the importance of supporting the next generation of scientists and engineers in their pursuit of finding extraterrestrial intelligence.\n\n[Section 16] The documentary discusses the ongoing efforts to find extraterrestrial life through SETI, focusing on radio and laser technologies. It highlights the Kepler mission’s discovery of Earth-like planets around sun-like stars, Breakthrough Listen's ten-year initiative, and advancements in infrared detection.\n\n[Section 17] The transcript discusses the development of near-infrared SETI experiments, the disparity between public interest and funding for SETI research, and the role of government and private support in advancing astronomical discoveries. Dr. Christine Jones testifies on behalf of the American Astronomical Society about the importance of space- and ground-based observatories and recent advancements in exoplanet discovery.\n\n[Section 18] The U.S.-led team using a European ground-based telescope discovered an exoplanet with three stars, highlighting the importance of both ground- and space-based observations. The research focuses on supermassive black holes' impact on their host galaxies and emphasizes technology transfer from astronomy to other fields.\n\n[Section 19] The segment discusses the Hubble program, NSF research experiences for undergraduates, and the importance of inclusivity in scientific fields. It also mentions the American Astronomical Society's mission to enhance human understanding of the universe and highlights the role of Congress in funding space missions like the James Webb Space Telescope.\n\n[Section 20] The Webb telescope is being assembled at Goddard Space Flight Center and will be tested in Chamber A in Houston. Dr. Olinto discusses the challenges of servicing deep space telescopes like JWST, emphasizing the importance of ground testing before launch. Dr. Hertz highlights the SLS's capabilities for future space-based observatories.\n\n[Section 21] The segment discusses ongoing NASA mission studies for future observatories, emphasizing the role of large mirrors in these missions. It mentions Hubble Space Telescope and Kepler as past projects that faced challenges but were crucial for inspiring new generations.\n\n[Section 22] The discussion revolves around a merit-based review process used in setting priorities for large programs, with references to the decadal survey's role in mission decisions at NASA. The challenges of projecting future budgets and threats to U.S. leadership are also mentioned.\n\n[Section 23] The discussion centers around the potential for detecting optical transmissions from other worlds using advanced astronomical tools. Key figures include Chairman Babin, Chairman Smith, Dr. Hertz, Dr. Wright, and Dr. Ulvestad, who discuss ongoing and planned projects in this field.\n\n[Section 24] The discussion centers on upcoming exoplanet discoveries using high-resolution spectroscopy in Arizona, the Gemini Planet Imager for imaging Jupiter-like planets, and international cooperation with the European Space Agency on missions like ATHENA and L3.\n\n[Section 25] NASA collaborates extensively with international partners for its astrophysics missions, including the James Webb Space Telescope and WFIRST Observatory. The agency is also considering partnerships with European Space Agency on future observatories like ATHENA and a space-based gravitational wave observatory.\n\n[Section 26] Dr. Jones discusses the importance of making astronomical observations publicly available within a year, emphasizing their value for research and public engagement. Mr. Lucas questions the relevance of SETI in an era of immediate gratification, using the example of radio waves traveling light-years out into space.\n\n[Section 27] The discussion centers on the current state of astrophysics research programs in American universities, emphasizing the importance of maintaining technology and investments in people. Dr. Wright highlights the growth in interest and facilities, while Dr. Olinto discusses challenges with flat budgets and the need to protect grants for new ideas and emerging talent.\n\n[Section 28] The discussion centered on the current representation of women and minorities in astronomy and astrophysics communities, with Dr. Jones mentioning growth but noting small numbers, while Dr. Ulvestad highlighted challenges at higher academic levels and NSF's new INCLUDES initiative.\n\n[Section 29] Dr. Jones and Dr. Olinto discuss how low proposal success rates affect the nature of funded projects in a high-pressure environment, impacting support for long-term investigations and discouraging younger researchers.\n\n[Section 30] The discussion centers on international cooperation, particularly with Russia, for space exploration projects like the International Space Station (ISS). The importance of early warning systems using telescopes is highlighted, specifically mentioning Arecibo's role in radar characterization.\n\n[Section 31] The discussion centers around the unique capabilities of the Arecibo telescope for radar characterization of asteroids, distinguishing its role from other telescopes like Goldstone and Pan-STARRS. The conversation also touches on the importance of funding awards for discovering potentially threatening Earth objects.\n\n[Section 32] The discussion revolves around the importance of protecting Earth from space objects, the decadal study's priorities, and the impact of recent events on optimism. Dr. Wright discusses the Drake Equation and its evolution with new discoveries about extrasolar planets, while Dr. Jones addresses questions about the oscillating universe model in light of current cosmic observations.\n\n[Section 33] The discussion revolves around the asymmetry between matter and antimatter in the universe, with Dr. Olinto explaining how scientists are studying this through the microwave background radiation from the Big Bang, involving NASA, DOE, and NSF.\n\n[Section 34] The segment discusses the importance of mentorship and inspiration for young people interested in STEM fields, particularly astronomy. It highlights personal paths to success and mentions specific locations like Dayton, Ohio, and Wright-Patterson Air Force Base.\n\n[Section 35] The segment discusses early influences on astronomers including the Cosmos series by Carl Sagan, Apollo missions, Griffith Observatory in Los Angeles, and university experiences at Southern California and UCLA.\n\n[Section 36] Ambassador Beyer and Congressman Moolenaar discuss space weather legislation, with Dr. Ulvestad explaining the development of a national space weather strategy involving NASA, NSF, and FEMA. The Inouye Solar Telescope is highlighted for its role in understanding solar magnetic processes.\n\n[Section 37] The discussion covers both operational and long-term research roles, focusing on cybersecurity threats such as electromagnetic pulses, the NSF's research contributions to predict better outcomes, and the James Webb Space Telescope project management.\n\n[Section 38] The documentary discusses the construction of a telescope in Maui, which is over budget but on schedule. The Inspector General issued an alert warning about cost and schedule risks. NASA's funding for large mission concept studies will inform the 2020 National Academy of Sciences decadal survey.\n\n\n=== PEOPLE & ROLES ===\nALAN GRAYSON — Member\nAlexa — Intern\nAmbassador Beyer — Testimony\nBILL POSEY — Member\nBarbara Comstock — Chairwoman, Subcommittee on Research and Technology, Committee on Science, Space, and Technology\nBruce Westerman — Representative from Arkansas\nBryan, Texas — hometown of Mrs. Comstock's family\nCongressman Moolenaar — Legislation\nDarin LaHood — Representative from Illinois\nDonna F. Edwards — Ranking Minority Member, Subcommittee on Space, Committee on Science, Space, and Technology\nDr. Angela Olinto — Chair, Astronomy and Astrophysics Advisory Committee (AAAC), Homer J. Livingston Professor, Department of Astronomy and Astrophysics, Enrico Fermi Institute, University of Chicago\nDr. Shelly Wright — Assistant Professor, University of California, San Diego, Center for Astrophysics and Space Sciences, Breakthrough Listen Advisory Committee\nEddie Bernice Johnson — Ranking Member, Committee on Science, Space, and Technology\nEric Swalwell — Representative from California\nFred Drake — Scientist (1961)\nGary Palmer — Representative from Alabama\nHon. Brian Babin — Chairman, Subcommittee on Space, Committee on Science, Space, and Technology, U.S. House of Representatives\nKepler Mission Team — Researchers\nLamar S. Smith — Chairman, Committee on Science, Space, and Technology\nMICHAEL T. McCAUL — Member\nMO BROOKS — Member\nMax — Intern\nMr. Lucas — Congressional Representative from Oklahoma\nMr. Perlmutter — Speaker at seminar and symposium\nMr. Rohrabacher — Speaker/Politician\nPresident of the AAS — Astronomical Association President\nRANDY NEUGEBAUER — Member\nRalph Lee Abraham — Representative from Louisiana\nRanking Member Edwards — Subcommittee Member\nRanking Member Lipinski — Subcommittee Member\nRiccardo Giacconi — Nobel Prize-winning astronomer\nSTEPHEN KNIGHT — Member\nSara Barber — Fellow with Congress\nSarah — Miss Sarah Reese's name mentioned in passing\nShelley Wright — member of the Breakthrough Listen Advisory Committee and assistant professor at the University of California in San Diego\nSuzanne Bonamici — Representative from Oregon\nTHOMAS MASSIE — Member\nYuri Milner — Philanthropist\nZOE LOFGREN — Member\n\n\n=== ORGANIZATIONS & INSTITUTIONS ===\nAmerican Astronomical Society — Professional society of astronomers in the United States\nArecibo Science Advocacy Partnership — Non-government organization\nAssociation of Universities for Research and Astronomy — Non-profit organization\nAstronomy and Astrophysics Advisory Committee (AAAC) — Advisory committee for astronomy and astrophysics\nBerkeley — University\nBreakthrough Listen Project — Project focused on searching for intelligent life in the universe\nCongress — Legislative body\nDOE (Department of Energy) — Government department\nEnrico Fermi Institute — Research institute at the University of Chicago\nFEMA (Federal Emergency Management Agency) — Response Agency\nGlobal Oscillations Network Group — Interagency Project\nINCLUDES — Initiative by NSF\nInspector General — Office within an organization\nLIGO (Laser Interferometer Gravitational-Wave Observatory) — Scientific collaboration\nLSST (Large Synoptic Survey Telescope) — Future astronomical survey telescope\nLeuschner Observatories — Astronomical observatory\nNASA (National Aeronautics and Space Administration) — Government agency\nNOAO — National Optical Astronomy Observatory\nNRAO — National Radio Astronomy Observatory\nGovernment Publishing Office\nRayburn House Office\nEuropean Space Agency\nCanadian Space\nAgency\nNASA\n- U.S. Air Force\nDaniel K. Inouye Solar Telescope - Upcoming astronomical observatory\nINSPIRE Act - Legislation mentioned by Representative Comstock\nGemini Observatory - International astronomy project\nAtacama Large Millimeter Array (ALMA) - International astronomy project\n\n\n=== LOCATIONS ===\n40 telescopes — Referring to NOAO's telescopes since 2004\nAppendix II — Document section\nArecibo — Radio telescope in Puerto Rico (mentioned as a comparison)\nArizona — Location of telescope\nAtlanta — City where the speaker grew up\nAustin — capital of Texas, USA\nAustralia — Location of Parkes radio telescope\nBoulder, Colorado — Location of the Global Oscillations Network Group\nCape — Location for Apollo launches, near NASA Kennedy Space Center\nChicago, Illinois — Home to the Enrico Fermi Institute\nChina — Country collaborating on FAST telescope\nConnecticut — Member location\nDallas — Location of memorial service\nDark Energy Survey — Survey telescope\nDayton, Ohio — Grew up near Wright-Patterson Air Force Base and Neil Armstrong Space Museum\nGoldstone — NASA radar for asteroid tracking\nGrapevine — city in Texas, USA\nHL Tau — Star, 450 light-years away\n- Washington, D.C.\n- Houston\n- Johnson Space Center\n- Oklahoma\n- California\n- Wisconsin\n- Florida\n- Maryland\n- Oregon\n- Massachusetts\n- Virginia\n- Georgia\n- Louisiana\n- Alabama\n- New York\n- Kentucky\n- South Carolina\n- Hawaii\n- The District of Columbia\n- The United States\n- The Milky Way\n- Optical laser transmission surveys — A promising field of inquiry discussed by Representative Brian Babin\n\n\n=== DATES & TIME PERIODS ===\n400 million years after the Big Bang — time frame for detecting galaxies with Hubble Space Telescope\nAugust — Meeting date to discuss next phases of optical SETI and infrared study experiment\nFebruary — discussion on the historic breakthrough of gravitational wave observations\nJanuary — month when conference will be held in Grapevine\nJune 2020 — Revised project schedule with an 80% probability of being met\nlast decade — Period during which success rates declined in grants and programs\nlate 2019 — Initial project schedule for completion (6% probability of being met)\nmid-2020s — launch period for Wide Field Infrared Survey Telescope (WFIRST)\ntwo weeks — Duration the record will remain open for additional comments and questions\n1960 — SETI is predominantly conducted\n1961 — came up with the famous\n1977 — there has been roughly a flat rate of refereed\n1995 — over 3,000 exoplanets have been identified,\n2000 — seven of the eight people to receive Nobel\n2004 — year referenced in transcript\n2010 — by the National Academies\n2012 — to 2021, as outlined in the New Worlds,\n2013 — because there was a two-year delay in access to the\n2016 — __________\n2017 — ______________________________________________________________________________\n2018 — year referenced in transcript\n2021 — as outlined in the New Worlds,\n\n\n=== TECHNOLOGY & ENGINEERING ===\nALMA (Atacama Large Millimeter/submillimeter Array) — Observatory for studying exoplanets and cosmic phenomena\nApollo testing — historical testing conducted in Chamber A\nBreakthrough Listen — SETI initiative\nChamber A — Thermal vacuum testing chamber used for simulating space environment\nChandra — X-ray observatory\nCompton Gamma Ray Observatory — Part of NASA's Great Observatories, aimed at observing the universe over the entire electromagnetic spectrum\nGemini Planet Imager — Instrument for imaging planets and obtaining low-resolution spectroscopy\nGoldstone radar — Part of NASA's deep space network, smaller dish than Arecibo\nHigh-resolution spectrograph — Device for measuring masses of planets\nHubble — Space telescope\nI love Lucy — Television show used as a metaphor\nInternational Space Station (ISS) — Space station for international collaboration\nJWST — James Webb Space Telescope\nKepler mission — NASA mission that found an exoplanet orbiting two suns\nLISA Pathfinder — Laser Interferometer Space Antenna (LISA) pathfinder mission\nLarge Synoptic Survey Telescope (LSST) — highest priority ground-based recommendation, will revolutionize modern astrophysics\nOrion — Deep space exploration vehicle\nSLS (Space Launch System) — A powerful launch vehicle for future NASA missions\nSpitzer Space Telescope — Part of NASA's Great Observatories, aimed at observing the universe over the entire electromagnetic spectrum\nWFIRST (Wide Field Infrared Surveyor) — future space observatory mentioned in the segment\nWebb telescope — next-generation space observatory designed for exoplanet studies through transit spectroscopy and direct imaging\ncutting-edge detectors — Advanced equipment used in multi-messenger astronomy\nelectromagnetic pulses — Potential manmade or natural phenomena that can disrupt communications and electrical grids\nground-based missions — Astronomical observations from Earth-based telescopes\nground-based observatories — used through universities for testing new instrumentation\nlarge mirrors — Essential components for future observatories\nnear-infrared SETI experiment — First-ever program designed to search for extraterrestrial intelligence in the near-infrared spectrum\noptical SETI — Search for extraterrestrial intelligence using optical signals\noscillating universe model — Model suggesting the universe expands and contracts\nplanetarium — Venue for educational programs and shows about celestial objects\nreceiver — Component for FAST telescope\nsmall-based facilities — used for innovative new instrumentation testing\nspace-based telescopes — advanced technology platforms for astrophysics research\nspacecraft — Vehicle to carry the telescope\nx-ray scanners — Security screening technology\n- Wide Field Infrared Survey Telescope (WFIRST)\n- Thirty Meter Telescope\n- IRIS (First Light Instrument for the future Thirty Meter Telescope)\n- Jim Ulvestad — Director of Division of Astronomical Sciences at NSF\n- Christine Jones — Senior Astrophysicist at Smithsonian Astrophysical Observatory, President of American Astronomical Society\n- Memorial service in Dallas — Attended by Ranking Member Eddie Bernice Johnson\n\n\n=== SCIENTIFIC CONCEPTS ===\nBig Bang — theory describing the origin and evolution of the universe\nDecadal survey — A process that sets priorities for large space missions based on scientific recommendations\nEarth-like planet — Planet similar to Earth in size, composition, or potential habitability\nFront pages of major newspapers — public interest and media coverage of astronomical discoveries\nJupiter-like orbits — Orbits similar to Jupiter's around stars\nL2 Lagrange point — Location in space where gravitational forces balance out, allowing a spacecraft to remain relatively stationary relative to two larger bodies\nNeutron stars — Compact, dense stellar remnants\nPulsars — Highly magnetized rotating neutron stars that emit beams of electromagnetic radiation\nRubble pile — Type of asteroid composition\nSETI (Search for Extraterrestrial Intelligence) — Scientific pursuit to detect technological transmissions from other intelligent life in the universe\nSolid iron mass — Type of asteroid composition\nSpace-time — Concept related to relativity and gravitational waves\narchive — Collection of astronomical data\nBreakthrough Listen — Large-scale astronomical survey for detecting potential signs of intelligent extraterrestrial life\nExoplanet — Planet outside the solar system\nHubble Space Telescope — Orbiting observatory that has produced some of the most detailed images of the universe\nJames Webb Space Telescope (JWST) — Next-generation space telescope set to launch in 2018 for studying distant objects and exoplanets\nLarge Synoptic Survey Telescope (LSST) — Ground-based observatory designed to survey the entire visible sky every few nights\nMultimessenger astronomy — Approach that uses multiple types of signals (e.g., light, particles, gravitational waves) to study astronomical phenomena\nOptical laser — Type of laser used in various applications including space communications and experiments\nSpectroscopy — Technique for analyzing the interaction between matter and electromagnetic radiation to determine chemical composition\n- Physical phenomena (e.g., environmental effects, stress fractures, instability under load)\n- Engineering principles (e.g., efficiency ratio, load-to-weight ratio)\n- None explicitly mentioned\n- Economic models (e.g., death spiral of rising unit costs)\n- None explicitly mentioned\n- Physical forces and effects (e.g., friction loss, operational physics)\n- Thermal vacuum testing\n- Cryo-temperature conditions\n- Material science concepts (e.g., composite materials, material fatigue)\n- Composite materials in telescope construction\n- Material fatigue of space-based observatory components\n- Paul Hertz — Director of Astrophysics Division at NASA\n- Angela Olinto — Chair of Astronomy and Astrophysics Advisory Committee, University of Chicago\n- Shelly Wright — Assistant Professor at the University of California, San Diego, Center for Astrophysics and Space Sciences\n\n\n=== EVENTS & MILESTONES ===\n2016 budget request — Funding for enhancing space weather prediction\n2016 funding appropriation — NASA's fiscal year 2016 budget for astrophysics and astronomy\n2018 launch of James Webb Space Telescope — detection of light from first stars and galaxies after Big Bang\nAlmost 3,000 exoplanets discovered — Significant milestone in exoplanet discovery\nApollo launches — Major events that influenced early interest in astronomy\nBreakthrough Listen operations began — Launch of major SETI initiative\nCosmos series by Carl Sagan — Educational program that sparked interest in astronomy\nFirst-ever near-infrared SETI experiment — Development of a new program in SETI research\nHubble Space Telescope development and operation challenges — Mentioned as facing threats and being the subject of late-night jokes\nINSPIRE Act — Passed earlier on this Committee, aimed at increasing women's participation in STEM fields\nJWST project on track — Executing re-plan laid out in 2010 with consistent funding from Congress\nJames Webb Space Telescope testing at Johnson Space Center's Chamber A — upcoming event\nKepler spacecraft discoveries — Led to the estimation of Earth-sized exoplanets in habitable zones around sun-like stars\nWebb telescope launch — planned to examine the makeup of known exoplanets through both transit spectroscopy and direct imaging\ndecline in success rates from 30 percent to 20 percent — Significant decrease in research funding approval\npresent day — New discoveries about extrasolar planets have changed the Drake Equation's predictions\nJWST Development Initiated\nGravitational Waves Detected\nLSST Construction Scheduled\nKepler Mission Success\nNSF Grants Support International Collaboration\nArecibo Observatory Near End of Lifecycle\n- JWST end-to-end testing begins\n- NASA FY2016 budget approved ($1.35B for astrophysics)\n- Hubble Space Telescope's impact on public engagement\n- Exoplanet discoveries (3,000+ confirmed in 10 years)\n- James Webb Space Telescope launch imminent (2018)\n- Transiting Exoplanet Survey Satellite scheduled (2017)\n- LSST and other ground-based telescopes planned\n- New Worlds, New Horizons decadal survey completed\n\n\n=== STATISTICS & MEASUREMENTS ===\n$1.35 billion — Amount appropriated to NASA for astrophysics and astronomy in fiscal year 2016\n$100 million — Additional budget for observatory construction projects in fiscal year 2016\n$100 million — Funding for Breakthrough Listen\n$17 million — Flat rate of refereed publications about SETI since 1977\n$17 million — cost for the Large Synoptic Survey Telescope construction\n$246 million — Annual budget of the Division of Astronomical Sciences at NSF\n$250,000 students — Number of students enrolled in Undergraduate Astro 101 courses annually\n$300,000 — Cost of REU program at Smithsonian\n$5.9 billion — estimated cost of Webb telescope\n$80 million — Additional budget allocated after re-baselining in 2013 (inferred from context)\n10 million transient sources per night — Number of new astronomical sources detected by Large Synoptic Survey Telescope each night\n10% of all college students — Percentage of college students taking Undergraduate Astro 101 courses\n10,000 years — Duration of human civilization\n11 billion rocky, Earth-sized exoplanets — Estimate in the Milky Way alone\n17,000 engineers — workforce involved in developing Webb telescope\n20 percent — current funding rate after the decrease\n20 years — Duration of REU program at Smithsonian\n22 percent — Probability of finding an Earth-like planet around a sun-like star (one in five)\n3 billion years — Age of life on Earth\n3,000 exoplanets identified since 1995 — Number of known exoplanets\n$246\nmillion — plus major observatory construction projects with an\n30 percent — to 20 percent, and this is affecting the morale of the\n73 percent — have been women,\n80 percent — of all of\n50 percent\n100 percent\n24 hours — a day, seven days a week, 365 days a year and\n4,500 miles — per hour\n500 meters — in diameter\n1.3 billion — light years away from fields in Washington and Louisiana\n246\nmillion — plus major observatory construction projects with an\n13 billion — years ago, only 400 million\n400 million — years after the Big Bang\n10\nmillion — transient sources per night\n- 400 students — number receiving bachelor's degrees in astronomy annually\n- 3,000 exoplanets — confirmed existence of nearly this many throughout the universe in the past decade\n- 8 exoplanets — number being roughly the size of Earth and residing in a habitable range of their stars\n\n\n=== THEMES ===\nComparison with other telescopes — Goldstone, Pan-STARRS, Dark Energy Survey, LSST\nCybersecurity Threats — Discussion on potential electromagnetic pulses affecting critical infrastructure\nData Mining — Use of software to analyze existing data sets for unusual signals\nExoplanet Diversity — highlighting the variety and uniqueness of exoplanets discovered by various telescopes\nExoplanets — studying planets outside our solar system\nExtraterrestrial Life — Discussion about the likelihood and search for intelligent life in the universe\nGalaxies, Stars, Planets — understanding celestial bodies and their formation\nGovernment and private sector collaboration — Vital for creating a sustainable community of SETI researchers\nImportance of Decadal Surveys in Mission Planning — Emphasizing the need to prioritize based on available resources and technology\nMerit-based review process — Process used to set program priorities\nNSF Funding — Discussion of NSF's role in funding major astronomy projects\nOperational vs. Research Roles — Balancing between transitioning research capabilities to operations and maintaining long-term research focus\nProject Management — Challenges and adjustments in the telescope's development\nPublic Participation — Emphasis on the public's ability to participate in and benefit from these projects\nPublic and private support for astronomy — Importance of funding in advancing astronomical discoveries\nPublic-Private Partnerships — Strengthening collaborations between private sector groups like the Breakthrough Listen project and government agencies for exoplanet surveys and astrobiology exploration.\nOptical Laser Technology — Potential advancements in using optical lasers in astronomical research, though not explicitly mentioned, it is implied as a future area of focus.\nInnovation vs Cost/affordability trade-offs\nCompetition and corporate/organizational rivalry\nHuman stakes: risk, pressure, personal sacrifice by test pilots and engineers\nHeritage, legacy, and historical continuity in engineering/aerospace\nEngineering under extreme time/budget/political pressure\nInternational dimensions and cooperation\n- Scientific Discoveries and Advancements\n- Congressional Oversight and Funding\n- Public Engagement and Education\n- Technological Innovation and Development\n- Interdisciplinary Collaboration\n- Exoplanet Exploration and Habitable Worlds\n- Legacy and Future Directions in Astronomy\n",
+    "quality": {
+      "entity_count": 307,
+      "categories_with_output": 9,
+      "avg_entity_length": 21.1,
+      "hallucination_rate": 0.0285,
+      "description_length": 806,
+      "points": 100,
+      "grade": "A"
+    },
+    "stats": {
+      "input_chars": 114135,
+      "output_chars": 32096,
+      "description_chars": 806,
+      "model": "qwen2.5:7b",
+      "gapfill_model": "qwen2.5:7b",
+      "duration_seconds": 1559.2
+    }
+  },
+  "enrichment_model": "qwen2.5:7b",
+  "hierarchy": {},
+  "low_confidence": false,
+  "l7_tags": [],
+  "fine_tags": [
+    "apollo-testing-historical-testing-conducted-in-chamber-a",
+    "archive-collection-of-astronomical-data",
+    "breakthrough-listen-seti-initiative",
+    "chandra-x-ray-observatory",
+    "competition-and-corporateorganizational-rivalry",
+    "composite-materials-in-telescope-construction",
+    "congressional-oversight-and-funding",
+    "cryo-temperature-conditions",
+    "economic-models-eg-death-spiral-of-rising-unit-costs",
+    "engineering-under-extreme-timebudgetpolitical-pressure",
+    "exoplanet-exploration-and-habitable-worlds",
+    "exoplanet-planet-outside-the-solar-system",
+    "exoplanets-studying-planets-outside-our-solar-system",
+    "hubble-space-telescope",
+    "i-love-lucy-television-show-used-as-a-metaphor",
+    "innovation-vs-costaffordability-trade-offs",
+    "interdisciplinary-collaboration",
+    "international-dimensions-and-cooperation",
+    "jwst-james-webb-space-telescope",
+    "legacy-and-future-directions-in-astronomy",
+    "material-fatigue-of-space-based-observatory-components",
+    "neutron-stars-compact-dense-stellar-remnants",
+    "none-explicitly-mentioned",
+    "orion-deep-space-exploration-vehicle",
+    "paul-hertz-director-of-astrophysics-division-at-nasa",
+    "public-engagement-and-education",
+    "receiver-component-for-fast-telescope",
+    "rubble-pile-type-of-asteroid-composition",
+    "scientific-discoveries-and-advancements",
+    "solid-iron-mass-type-of-asteroid-composition"
+  ],
+  "multi_label_clusters": [],
+  "related_episodes": [],
+  "show_grouping": null,
+  "pipeline_run_id": "20260709-105956",
+  "entity_count": 307,
+  "quality_grade": "A",
+  "duration_secs": null,
+  "match_data": null
+}

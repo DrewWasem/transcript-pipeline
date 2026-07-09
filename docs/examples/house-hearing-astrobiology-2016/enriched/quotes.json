@@ -1,0 +1,1466 @@
+{
+  "quotes": [
+    {
+      "text": "e6819689a6859395928e838a96c885898b",
+      "speaker": null,
+      "char_start": 1174,
+      "char_end": 1210,
+      "quotability": 0.3,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": true
+    },
+    {
+      "text": "/cdn-cgi/l/email-protection",
+      "speaker": null,
+      "char_start": 1110,
+      "char_end": 1139,
+      "quotability": 0.15,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": true
+    },
+    {
+      "text": "NASA has a long history of space-based astrophysics and astronomical science.",
+      "speaker": null,
+      "char_start": 8200,
+      "char_end": -1,
+      "quotability": 0.4,
+      "tags": [
+        "educational"
+      ],
+      "is_direct_quote": true,
+      "source": "llm"
+    },
+    {
+      "text": "Since the 1960s, NASA has operated space-based observatories.",
+      "speaker": null,
+      "char_start": 8279,
+      "char_end": -1,
+      "quotability": 0.45,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": true,
+      "source": "llm"
+    },
+    {
+      "text": "The Hubble Space Telescope became the first of NASA's four Great Observatories, which aimed to observe the universe over the entire electromagnetic spectrum.",
+      "speaker": null,
+      "char_start": -1,
+      "char_end": -1,
+      "quotability": 0.7,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": true,
+      "source": "llm"
+    },
+    {
+      "text": "The James Webb Space Telescope or JWST is set to launch in 2018. This will be the most powerful space-based observatory to date and will be used to search for planets outside of our solar system that could harbor life.",
+      "speaker": null,
+      "char_start": -1,
+      "char_end": -1,
+      "quotability": 0.55,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": true,
+      "source": "llm"
+    },
+    {
+      "text": "I'm proud to represent the hardworking men and women at the Johnson Space Center who have contributed and are contributing to JWST, our nation's next great space-based observatory.",
+      "speaker": null,
+      "char_start": -1,
+      "char_end": -1,
+      "quotability": 0.7,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": true,
+      "source": "llm"
+    },
+    {
+      "text": "In fiscal year 2016, NASA was appropriated approximately $1.35 billion for astrophysics and astronomy.",
+      "speaker": null,
+      "char_start": 9430,
+      "char_end": -1,
+      "quotability": 0.45,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": true,
+      "source": "llm"
+    },
+    {
+      "text": "While I believe that this is a worthwhile investment, I also have an obligation to ensure NASA's programs are administered wisely.",
+      "speaker": null,
+      "char_start": -1,
+      "char_end": -1,
+      "quotability": 0.55,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": true,
+      "source": "llm"
+    },
+    {
+      "text": "The science priorities for NASA's astronomy and astrophysics activities are strongly informed by the National Academy of Sciences' decadal surveys.",
+      "speaker": null,
+      "char_start": 10184,
+      "char_end": -1,
+      "quotability": 0.6,
+      "tags": [
+        "educational"
+      ],
+      "is_direct_quote": true,
+      "source": "llm"
+    },
+    {
+      "text": "Perhaps one of the most remarkable achievements of the last several years is the discovery of Earth-like exoplanets orbiting distant suns.",
+      "speaker": null,
+      "char_start": -1,
+      "char_end": -1,
+      "quotability": 0.55,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": true,
+      "source": "llm"
+    },
+    {
+      "text": "Congress has long been a strong supporter of these programs at NASA and NSF, and for that our community is extremely grateful.",
+      "speaker": null,
+      "char_start": -1,
+      "char_end": -1,
+      "quotability": 0.6,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": true,
+      "source": "llm"
+    },
+    {
+      "text": "A lot's changed since then thanks to significant public and private support.",
+      "speaker": null,
+      "char_start": -1,
+      "char_end": -1,
+      "quotability": 0.4,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": true,
+      "source": "llm"
+    },
+    {
+      "text": "Today, we discovered almost 3,000 exoplanets have another 2,500 candidates.",
+      "speaker": null,
+      "char_start": 50193,
+      "char_end": -1,
+      "quotability": 0.5,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": true,
+      "source": "llm"
+    },
+    {
+      "text": "NASA's Kepler mission found an exoplanet orbiting two suns, colloquially known as Tatooine after the double star system in Star Wars.",
+      "speaker": null,
+      "char_start": 50270,
+      "char_end": -1,
+      "quotability": 0.6,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": true,
+      "source": "llm"
+    },
+    {
+      "text": "Just last week, a U.S.-led team using the European ground-based telescope announced the discovery of an exoplanet with three stars, one better than Tatooine.",
+      "speaker": null,
+      "char_start": -1,
+      "char_end": -1,
+      "quotability": 0.65,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": true,
+      "source": "llm"
+    },
+    {
+      "text": "The rest of the mass is dark matter or dark energy, which isn't even matter at all but it is driving the accelerating expansion of the universe.",
+      "speaker": null,
+      "char_start": 50762,
+      "char_end": -1,
+      "quotability": 0.4,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": true,
+      "source": "llm"
+    },
+    {
+      "text": "It's amazing to think that something so relatively small in size has an impact across the galaxy many tens of thousands of light years in size.",
+      "speaker": null,
+      "char_start": 51230,
+      "char_end": -1,
+      "quotability": 0.5,
+      "tags": [
+        "promotional"
+      ],
+      "is_direct_quote": true,
+      "source": "llm"
+    },
+    {
+      "text": "Much of the time, as you've heard, when astronomers want to study objects, they're very, very faint. They can be distant galaxies. They can be very faint objects in our own solar system.",
+      "speaker": null,
+      "char_start": -1,
+      "char_end": -1,
+      "quotability": 0.6,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": true,
+      "source": "llm"
+    },
+    {
+      "text": "Variations of that technology transferred beyond astronomy and are now the crucial components of innumerable digital imaging systems, including the camera that you probably have in all of your cell phones.",
+      "speaker": null,
+      "char_start": -1,
+      "char_end": -1,
+      "quotability": 0.25,
+      "tags": [
+        "educational"
+      ],
+      "is_direct_quote": true,
+      "source": "llm"
+    },
+    {
+      "text": "The next time you put your bag through the Smithsonian's Air and Space Museum's scanner, take a moment to look at the AS&E label that's on the side.",
+      "speaker": null,
+      "char_start": -1,
+      "char_end": -1,
+      "quotability": 0.6,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": true,
+      "source": "llm"
+    },
+    {
+      "text": "Astronomy is really a gateway science that brings people into STEM fields, and astronomers love sharing what we do with the public.",
+      "speaker": null,
+      "char_start": -1,
+      "char_end": -1,
+      "quotability": 0.55,
+      "tags": [
+        "educational"
+      ],
+      "is_direct_quote": true,
+      "source": "llm"
+    },
+    {
+      "text": "The public wants us to uncover more of the mysteries of the universe and to share those results with them. That is what astronomers do, and it is what funding from Congress facilitates.",
+      "speaker": null,
+      "char_start": -1,
+      "char_end": -1,
+      "quotability": 0.6,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": true,
+      "source": "llm"
+    },
+    {
+      "text": "In January we'll be in Grapevine and in June we'll be in Austin. Thank you very much.",
+      "speaker": null,
+      "char_start": -1,
+      "char_end": -1,
+      "quotability": 0.6,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": true,
+      "source": "llm"
+    },
+    {
+      "text": "And there are countless big ideas or future projects we could be discussing, but we all know that none of this can be ever even impossible if we're not inspiring the next generation to follow in your footsteps.",
+      "speaker": null,
+      "char_start": -1,
+      "char_end": -1,
+      "quotability": 0.45,
+      "tags": [
+        "dramatic"
+      ],
+      "is_direct_quote": true,
+      "source": "llm"
+    },
+    {
+      "text": "So that's how I started.",
+      "speaker": "Dr. Jones",
+      "char_start": 101254,
+      "char_end": -1,
+      "quotability": 0.35,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": true,
+      "source": "llm"
+    },
+    {
+      "text": "Probably the most formidable experience was in middle school. My science class, they decided to play the Cosmos series by Carl Sagan, and I was hooked by watching those.",
+      "speaker": "Dr. Wright",
+      "char_start": 101432,
+      "char_end": -1,
+      "quotability": 0.65,
+      "tags": [
+        "educational"
+      ],
+      "is_direct_quote": true,
+      "source": "llm"
+    },
+    {
+      "text": "And then I took advantage--in Los Angeles they have something called the Griffith Observatory, which is in the largest public park in L.A., and you can't imagine that you can see much of a dark sky from Los Angeles, but they had educational programs and a planetarium, and that really got me excited so that when I went to college I majored in astronomy.",
+      "speaker": "Dr. Hertz",
+      "char_start": 103080,
+      "char_end": -1,
+      "quotability": 0.4,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": true,
+      "source": "llm"
+    },
+    {
+      "text": "So the Cosmos series, which aired in Portuguese in Brazil. So the outreach is really broad in that sense.",
+      "speaker": "Dr. Olinto",
+      "char_start": -1,
+      "char_end": -1,
+      "quotability": 0.55,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": true,
+      "source": "llm"
+    },
+    {
+      "text": "And I'm just so speechless by all of your testimony, and I just thank you for being here and I thank you for your optimism and your willingness to research and look into the future because that's what this is about.",
+      "speaker": "Mr. Perlmutter",
+      "char_start": 104883,
+      "char_end": -1,
+      "quotability": 0.4,
+      "tags": [
+        "educational"
+      ],
+      "is_direct_quote": true,
+      "source": "llm"
+    },
+    {
+      "text": "So some of the most exciting were on the neutron stars, these spinning pulsars and the lectures were given by scientists at Wright-Patterson Air Force Base.",
+      "speaker": "Dr. Jones",
+      "char_start": -1,
+      "char_end": -1,
+      "quotability": 0.6,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": true,
+      "source": "llm"
+    },
+    {
+      "text": "And I have many other interests high school but certainly high school teachers were really important, also my parents. My father always challenged me for all kinds of math quizzes.",
+      "speaker": "Dr. Olinto",
+      "char_start": 102298,
+      "char_end": -1,
+      "quotability": 0.7,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": true,
+      "source": "llm"
+    },
+    {
+      "text": "We lived in Atlanta and my father gave into my love by driving us down to the cape before the Apollo launches and we would camp out on the beach and wake up the next morning and watch them blast off to the moon. And so that set my path.",
+      "speaker": "Dr. Hertz",
+      "char_start": 103616,
+      "char_end": -1,
+      "quotability": 0.5,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": true,
+      "source": "llm"
+    }
+  ],
+  "notable_statements": [
+    {
+      "text": "Space-based observations from telescopes like the Hubble \nSpace Telescope have amazed us for decades, and the James Webb \nSpace Telescope is only a couple of years away from launch.",
+      "speaker": null,
+      "char_start": 21940,
+      "char_end": 22121,
+      "quotability": 0.8,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "Chamber A is the only place in the country where we could \ndo a full end-to-end test of the James Webb Space Telescope.",
+      "speaker": null,
+      "char_start": 56289,
+      "char_end": 56408,
+      "quotability": 0.8,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "Growing up near Dayton, Ohio, near Wright-Patterson Air \nForce Base, one of the first field trips I took was to the Neil \nArmstrong Space Museum as a kid.",
+      "speaker": null,
+      "char_start": 109077,
+      "char_end": 109231,
+      "quotability": 0.8,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "Only in \nthe last few years, thanks to NASA's successful Kepler mission, \nwe know that one in every five sun-like stars in our galaxy \nharbors an Earth-like planet.",
+      "speaker": null,
+      "char_start": 44478,
+      "char_end": 44642,
+      "quotability": 0.75,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "Shelly Wright, Assistant Professor, University of California, \n San Diego, Center for Astrophysics and Space Sciences, \n Breakthrough Listen Advisory Committee.........................",
+      "speaker": null,
+      "char_start": 6527,
+      "char_end": 6711,
+      "quotability": 0.7,
+      "tags": [
+        "promotional",
+        "educational"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "Large telescopes like the James Webb Space \nTelescope and Wide Field Infrared Survey Telescope, the Large \nSynoptic Survey Telescope, are critical to the next generation \nof astronomers.",
+      "speaker": null,
+      "char_start": 14473,
+      "char_end": 14659,
+      "quotability": 0.7,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "Private sector groups like the \nBreakthrough Listen project provide funding opportunities to \nleverage limited government funding to maximize discovery.",
+      "speaker": null,
+      "char_start": 23740,
+      "char_end": 23892,
+      "quotability": 0.7,
+      "tags": [
+        "promotional"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "Shelley Wright, member of the \nBreakthrough Listen Advisory Committee and assistant professor \nat the University of California in San Diego.",
+      "speaker": null,
+      "char_start": 26915,
+      "char_end": 27055,
+      "quotability": 0.7,
+      "tags": [
+        "promotional"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "She currently serves as project scientist for \nthe first light instrument or IRIS for the future Thirty Meter \nTelescope.",
+      "speaker": null,
+      "char_start": 27268,
+      "char_end": 27389,
+      "quotability": 0.7,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "We're probing back in time with the \nHubble Space Telescope detecting faint infrared signals from \ngalaxies that formed 13 billion years ago, only 400 million \nyears after the Big Bang.",
+      "speaker": null,
+      "char_start": 28745,
+      "char_end": 28930,
+      "quotability": 0.7,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "And another is half the size of \nJupiter but speeds around its star in only four days instead of \nthe leisurely 12 years that Jupiter takes to orbit our sun.",
+      "speaker": null,
+      "char_start": 30541,
+      "char_end": 30698,
+      "quotability": 0.7,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "And the new observatories \ncoming online will discover new exoplanets for study by Webb: \nthe Transiting Exoplanet Survey Satellite test and the \npreviously mentioned WFIRST.",
+      "speaker": null,
+      "char_start": 31505,
+      "char_end": 31679,
+      "quotability": 0.7,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "Now, one thing that Hubble, Chandra, Spitzer, Webb, and \nWFIRST all have in common is that they were recommended by a \ndecadal survey.",
+      "speaker": null,
+      "char_start": 31681,
+      "char_end": 31815,
+      "quotability": 0.7,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "We are \npoised to continue a journey of discovery on behalf of the \nAmerican public, and we thank you and all U.S.",
+      "speaker": null,
+      "char_start": 37225,
+      "char_end": 37339,
+      "quotability": 0.7,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "Of my graduate students, 73 percent have been women, \nincluding the first African-American to get a Ph.D.",
+      "speaker": null,
+      "char_start": 42716,
+      "char_end": 42821,
+      "quotability": 0.7,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "SHELLY WRIGHT,\n\n ASSISTANT PROFESSOR,\n\n UNIVERSITY OF CALIFORNIA,\n\n SAN DIEGO, CENTER FOR ASTROPHYSICS\n\n AND SPACE SCIENCES,\n\n BREAKTHROUGH LISTEN ADVISORY COMMITTEE\n\n Dr.",
+      "speaker": null,
+      "char_start": 43543,
+      "char_end": 43714,
+      "quotability": 0.7,
+      "tags": [
+        "promotional",
+        "educational"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "Breakthrough Listen, a ten-year, $100 million SETI \ninitiative sparked by philanthropist Yuri Milner began \noperations just this year in January.",
+      "speaker": null,
+      "char_start": 45419,
+      "char_end": 45564,
+      "quotability": 0.7,
+      "tags": [
+        "promotional"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "Breakthrough Listen also supports an optical SETI program \nthat seeks laser signals and optical spectra at Lick \nObservatory, but another promising area for SETI is infrared \nwavelengths.",
+      "speaker": null,
+      "char_start": 47027,
+      "char_end": 47214,
+      "quotability": 0.7,
+      "tags": [
+        "promotional"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "The \ncompany American Science and Engineering where Nobel Prize-\nwinning astronomer Riccardo Giacconi worked also developed and \nbuilt the first x-ray scanners.",
+      "speaker": null,
+      "char_start": 52547,
+      "char_end": 52707,
+      "quotability": 0.7,
+      "tags": [
+        "educational"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "We are in discussions with a number of space agencies \nabout partnerships on the WFIRST Observatory for the 2020s.",
+      "speaker": null,
+      "char_start": 72117,
+      "char_end": 72231,
+      "quotability": 0.7,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "So, first, I'll say we haven't made any \ndecisions about what the future of Arecibo is.",
+      "speaker": null,
+      "char_start": 88309,
+      "char_end": 88396,
+      "quotability": 0.7,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "Well, Arecibo, as I said, is not a survey \ntelescope so it can only do radar characterization of asteroids \nthat----\n Mr.",
+      "speaker": null,
+      "char_start": 89150,
+      "char_end": 89271,
+      "quotability": 0.7,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "My \nfather always challenged me for all kinds of math quizzes.",
+      "speaker": null,
+      "char_start": 102418,
+      "char_end": 102480,
+      "quotability": 0.7,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "With representation from the NASA, the NSF, the \nAstronomy and Astrophysics Advisory Committee, the American \nAstronomical Society, and the Breakthrough Listen Project, we \nhave the opportunity to hear a number of perspectives on the \nsubjects of astronomy, astrophysics, and astrobiology.",
+      "speaker": null,
+      "char_start": 24153,
+      "char_end": 24442,
+      "quotability": 0.65,
+      "tags": [
+        "promotional"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "This year, the world celebrated the historic breakthrough \nof the first observations of gravitational waves by LIGO.",
+      "speaker": null,
+      "char_start": 39027,
+      "char_end": 39143,
+      "quotability": 0.65,
+      "tags": [
+        "promotional"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "Since then, I have mentored many students at Chicago who \nare now following their dreams in academia, national labs, and \nindustry.",
+      "speaker": null,
+      "char_start": 42584,
+      "char_end": 42715,
+      "quotability": 0.65,
+      "tags": [
+        "promotional"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "Yet many believe there is no single discovery that \nwill more fundamentally change humankind's view of our place in \nthe universe than to discover E.T.",
+      "speaker": null,
+      "char_start": 44874,
+      "char_end": 45025,
+      "quotability": 0.65,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "Our team designed and constructed the first-ever near \ninfrared SETI experiment.",
+      "speaker": null,
+      "char_start": 47458,
+      "char_end": 47538,
+      "quotability": 0.65,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "Just last week, a U.S.-led \nteam using the European ground-based telescope announced the \ndiscovery of an exoplanet with three stars, one better than \nTatooine.",
+      "speaker": null,
+      "char_start": 50406,
+      "char_end": 50566,
+      "quotability": 0.65,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "So I think \nthis is a challenge that I'm sure that if we are willing to \nspend a lot of money on it, we should be able to do it.",
+      "speaker": null,
+      "char_start": 57756,
+      "char_end": 57884,
+      "quotability": 0.65,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "And quite often, for example, when I \nwas Chairman there in your seat, we passed a bill called the \nPete Conrad Astronomy Awards Act, which gave people awards for \ndiscovering the biggest Earth object out that might threaten \nthe Earth.",
+      "speaker": null,
+      "char_start": 91709,
+      "char_end": 91945,
+      "quotability": 0.65,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "As JWST and TESS progress through the \ncritical integration and testing phase this year and next, I \nexpect regular updates from NASA on progress made and the \ninformation about any potential issues well in advance.",
+      "speaker": null,
+      "char_start": 9967,
+      "char_end": 10182,
+      "quotability": 0.6,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "A \nlittle over two decades ago, the only planets known to mankind \nwere those within our solar system.",
+      "speaker": null,
+      "char_start": 11147,
+      "char_end": 11249,
+      "quotability": 0.6,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "In February this Committee held a hearing to celebrate and \nlearn more about the first-ever detection of gravitational \nwaves.",
+      "speaker": null,
+      "char_start": 14204,
+      "char_end": 14330,
+      "quotability": 0.6,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "This amazing project was able to detect ripples in \nspace-time caused by a collision of black holes 1.3 billion \nlight years away from fields in Washington and Louisiana.",
+      "speaker": null,
+      "char_start": 18509,
+      "char_end": 18679,
+      "quotability": 0.6,
+      "tags": [
+        "promotional"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "Recently, we have seen amazing discoveries of planets outside \nour solar system and the detection of gravitation waves.",
+      "speaker": null,
+      "char_start": 22123,
+      "char_end": 22242,
+      "quotability": 0.6,
+      "tags": [
+        "promotional"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "These are the enduring questions that \nhumankind has been asking since we first looked up at the sky, \nand now, for the first time, we are able to answer those \nquestions scientifically.",
+      "speaker": null,
+      "char_start": 28558,
+      "char_end": 28744,
+      "quotability": 0.6,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "Twenty years later, \nI dreamed of doing the same thing.",
+      "speaker": null,
+      "char_start": 42295,
+      "char_end": 42350,
+      "quotability": 0.6,
+      "tags": [
+        "promotional"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "As you know from these \nother testimonies, not very long ago the only planets we knew \nabout were in our solar system.",
+      "speaker": null,
+      "char_start": 49872,
+      "char_end": 49990,
+      "quotability": 0.6,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "Thanks to ground- and space-based observations, we now know \nthat normal matter, the sort of stuff we deal with directly \nevery day, makes up only a small fraction of the mass in the \nuniverse.",
+      "speaker": null,
+      "char_start": 50568,
+      "char_end": 50761,
+      "quotability": 0.6,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "So \nI imagine that for very far away robotics would be the way to \ngo first so that we make sure our astronauts come back healthy.",
+      "speaker": null,
+      "char_start": 58200,
+      "char_end": 58330,
+      "quotability": 0.6,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "And it's sometimes tough for us on this side to \nreally understand that we've just got to weather those \nchallenges.",
+      "speaker": null,
+      "char_start": 61520,
+      "char_end": 61636,
+      "quotability": 0.6,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "I can go first because I am very proud of that \nprocess, so much so that my project in the last decadal survey \nwas ranked number four on one panel and didn't make it to the \nend.",
+      "speaker": null,
+      "char_start": 61714,
+      "char_end": 61893,
+      "quotability": 0.6,
+      "tags": [
+        "educational"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "So, you know, I think we need to always \nprioritize based on the available resources and also the \navailable technology to be able to be always successful.",
+      "speaker": null,
+      "char_start": 61964,
+      "char_end": 62119,
+      "quotability": 0.6,
+      "tags": [
+        "educational"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "And one of the challenges we face is we--as you \nalluded to is that the decadal survey committee has to make \nassumptions about what future budgets are going to be, going \nout 5, 10, 15 years.",
+      "speaker": null,
+      "char_start": 64230,
+      "char_end": 64422,
+      "quotability": 0.6,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "They \nshould always reach for the stars that we all laid and looked \nat.",
+      "speaker": null,
+      "char_start": 65047,
+      "char_end": 65119,
+      "quotability": 0.6,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "And it seems to me \nthat one of the most promising fields of discovery right now \nmay be detecting optical transmissions from other worlds.",
+      "speaker": null,
+      "char_start": 65692,
+      "char_end": 65831,
+      "quotability": 0.6,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "So I think this is the challenge we are facing now that we \nshould keep an eye on that because it obviously doesn't come in \nas a flagship mission.",
+      "speaker": null,
+      "char_start": 79543,
+      "char_end": 79690,
+      "quotability": 0.6,
+      "tags": [
+        "educational"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "And one of our challenges is \nthe--as you get to the higher levels in academia, those numbers \ntend to get smaller.",
+      "speaker": null,
+      "char_start": 82012,
+      "char_end": 82127,
+      "quotability": 0.6,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "And so a challenge us to us as a society \nis really how to maintain the interest of the people who are \ncoming in as undergraduates.",
+      "speaker": null,
+      "char_start": 82128,
+      "char_end": 82260,
+      "quotability": 0.6,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "We recently had our first round of pre-proposals for that \nand got over 600 pre-proposals that will be winnowed down to \nfull proposals that will be invited.",
+      "speaker": null,
+      "char_start": 82677,
+      "char_end": 82834,
+      "quotability": 0.6,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "They're just--you know, when only one proposal in 10 \nroughly is being accepted I think it's discouraging.",
+      "speaker": null,
+      "char_start": 83536,
+      "char_end": 83642,
+      "quotability": 0.6,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "I \nalways tell the students count in fives.",
+      "speaker": null,
+      "char_start": 94164,
+      "char_end": 94207,
+      "quotability": 0.6,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "Life \nhere on our planet has been here for 3 billion years, but our \ncivilization has only been here for 10,000, so it's a sliver of \ntime.",
+      "speaker": null,
+      "char_start": 94614,
+      "char_end": 94753,
+      "quotability": 0.6,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "It's so important and that's our only hope truly is for \nour young best and brightest to be willing to follow in your \nfootsteps.",
+      "speaker": null,
+      "char_start": 103986,
+      "char_end": 104115,
+      "quotability": 0.6,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "We're--really understanding the fundamental \nmagnetic processes in the sun will be critical to us for \neventually being able to predict space weather.",
+      "speaker": null,
+      "char_start": 106364,
+      "char_end": 106514,
+      "quotability": 0.6,
+      "tags": [
+        "educational"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "And my only question is how were \nwe off by one second?",
+      "speaker": null,
+      "char_start": 108707,
+      "char_end": 108762,
+      "quotability": 0.6,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "Shelly Wright, Assistant Professor, University of California, \n San Diego, Center for Astrophysics and Space Sciences, \n Breakthrough Listen Advisory Committee\n Oral Statement...............................................",
+      "speaker": null,
+      "char_start": 5392,
+      "char_end": 5614,
+      "quotability": 0.55,
+      "tags": [
+        "promotional",
+        "educational"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "The Hubble Space Telescope \nbecame the first of NASA's four Great Observatories, which \naimed to observe the universe over the entire electromagnetic \nspectrum and would go on to include the Compton Gamma Ray \nObservatory, the Chandra X-ray Observatory, and the Spitzer \nSpace Telescope.",
+      "speaker": null,
+      "char_start": 8479,
+      "char_end": 8766,
+      "quotability": 0.55,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "Perhaps one of the most \nremarkable achievements of the last several years is the \ndiscovery of Earth-like exoplanets orbiting distant suns.",
+      "speaker": null,
+      "char_start": 11006,
+      "char_end": 11146,
+      "quotability": 0.55,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "Just a couple of weeks ago, LIGO announced a second \ndiscovery.",
+      "speaker": null,
+      "char_start": 18445,
+      "char_end": 18508,
+      "quotability": 0.55,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "This \nlandmark discovery discussed here in February demonstrates the \npower of long-term investment in basic research by the United \nStates through the NSF and the ability of scientists worldwide \nto work together in the challenging and fascinating quest to \nunderstand nature.",
+      "speaker": null,
+      "char_start": 39144,
+      "char_end": 39421,
+      "quotability": 0.55,
+      "tags": [
+        "educational"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "Breakthrough Listen is \nusing the Green Bank Telescope in West Virginia, the Parkes \nradio telescope in Australia to attempt a radio search that is \n50 times more sensitive and covers 10 times more sky than all \nprevious SETI searches before.",
+      "speaker": null,
+      "char_start": 45565,
+      "char_end": 45807,
+      "quotability": 0.55,
+      "tags": [
+        "promotional"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "Infrared detectors have been rapidly improving \nonly recently making an infrared pulse laser SETI search \npossible.",
+      "speaker": null,
+      "char_start": 47215,
+      "char_end": 47330,
+      "quotability": 0.55,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "I'm pleased to--well, first of all, \nRepresentative Edwards, I want to say that I bet every single \none of us were kids who laid on the beach and looked up and \nobserved the night sky and were excited by it.",
+      "speaker": null,
+      "char_start": 62817,
+      "char_end": 63024,
+      "quotability": 0.55,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "So first, I'll say that we, too, subscribe \nvery rigorously to the decadal survey in setting priorities for \nourselves.",
+      "speaker": null,
+      "char_start": 64110,
+      "char_end": 64229,
+      "quotability": 0.55,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "Therefore, part of the challenge of finding \nsomething----\n Dr.",
+      "speaker": null,
+      "char_start": 76396,
+      "char_end": 76459,
+      "quotability": 0.55,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "Jones, I've always been fascinated by the oscillating \nuniverse model.",
+      "speaker": null,
+      "char_start": 94921,
+      "char_end": 94991,
+      "quotability": 0.55,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "NASA's funding \nfor large mission concept studies that will inform the 2020 \nNational Academy of Sciences decadal survey, NASA anticipates \nthat the survey committee will use these studies in formulating \nthe recommendation for priorities of the missions following \nJWST and WFIRST.",
+      "speaker": null,
+      "char_start": 111956,
+      "char_end": 112238,
+      "quotability": 0.55,
+      "tags": [
+        "educational"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "Breakthroughs like the detection of gravitational \nwaves inspire the next generation of scientists.",
+      "speaker": null,
+      "char_start": 20584,
+      "char_end": 20683,
+      "quotability": 0.5,
+      "tags": [
+        "promotional"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "One is a rocky hot planet locked by gravity with one \nside always facing its star, wild swings in temperature that \nhint at a surface bubbling with rivers of lava.",
+      "speaker": null,
+      "char_start": 30274,
+      "char_end": 30437,
+      "quotability": 0.5,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "An x-ray surveyor might discover the first \ngeneration of supermassive black holes and explain in the early \nuniverse and determine the influence of dark matter on the \nevolution.",
+      "speaker": null,
+      "char_start": 32154,
+      "char_end": 32333,
+      "quotability": 0.5,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "An \nultraviolet visible infrared surveyor with a large mirror might \ncapture the first starlight in the early universe, detect water \nworlds and biomarkers on distant Earth-like planets and image \nthe icy plumes from moons of giant planets in our own solar \nsystem.",
+      "speaker": null,
+      "char_start": 32510,
+      "char_end": 32775,
+      "quotability": 0.5,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "We're fortunate to live during a time when grand scientific \nquests are possible and in a country that values the curiosity \nand discovery as inherently noble pursuits.",
+      "speaker": null,
+      "char_start": 32929,
+      "char_end": 33097,
+      "quotability": 0.5,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "It will enable contributions by citizen \nscientists who will use its data sets to participate in the \nexcitement of astronomical discovery.",
+      "speaker": null,
+      "char_start": 36152,
+      "char_end": 36291,
+      "quotability": 0.5,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "The discovery of laser technology opened a new \nrealm and offered several advantages over radio.",
+      "speaker": null,
+      "char_start": 46277,
+      "char_end": 46373,
+      "quotability": 0.5,
+      "tags": [
+        "educational"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "It's amazing to think that something so relatively \nsmall in size has an impact across the galaxy many tens of \nthousands of light years in size.",
+      "speaker": null,
+      "char_start": 51230,
+      "char_end": 51375,
+      "quotability": 0.5,
+      "tags": [
+        "promotional"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "One of \nthe lessons that NASA has learned over the years of launching \nmany successful space missions is that a thorough testing on \nthe ground is the key to making sure they work the first time \nwe turn them on in space unlike ground-based observatories.",
+      "speaker": null,
+      "char_start": 55924,
+      "char_end": 56179,
+      "quotability": 0.5,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "So decadal surveys should always be aspirational.",
+      "speaker": null,
+      "char_start": 64997,
+      "char_end": 65046,
+      "quotability": 0.5,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "It's always sort of the small programs, \nbut those are really where the new blood comes in.",
+      "speaker": null,
+      "char_start": 79691,
+      "char_end": 79782,
+      "quotability": 0.5,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "We've always had \nat least half of them are women, and we have a few--not as many \nas we'd like--of underrepresented minorities, but I think those \nNSF programs are tremendously important for bringing in women \nand underrepresented minorities.",
+      "speaker": null,
+      "char_start": 81217,
+      "char_end": 81460,
+      "quotability": 0.5,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "And, you know, it's just a very small amount of money, but, \nwe've never appropriated the money for it.",
+      "speaker": null,
+      "char_start": 91947,
+      "char_end": 92050,
+      "quotability": 0.5,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "They always could use the credit and \nrecognition.",
+      "speaker": null,
+      "char_start": 100387,
+      "char_end": 100437,
+      "quotability": 0.5,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "One of the concerns was the project schedule \nwas working toward a completion in late 2019 but it was always \nknown that that was the schedule without the risk associated.",
+      "speaker": null,
+      "char_start": 111360,
+      "char_end": 111531,
+      "quotability": 0.5,
+      "tags": [
+        "dramatic"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "In the next decade, the highest decadal priority, WFIRST, \nwill inaugurate space-based direct imaging and reflected light \nand pave the way to a future flagship mission that might image \nEarth-like planets.",
+      "speaker": null,
+      "char_start": 41057,
+      "char_end": 41263,
+      "quotability": 0.45,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "Our large \nmissions are those missions which are prioritized to be done \nfirst in the most recent decadal survey, and our smaller \nmissions are selected through open competitions, which was also \na recommendation of the decadal survey.",
+      "speaker": null,
+      "char_start": 63191,
+      "char_end": 63426,
+      "quotability": 0.45,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "Ulvestad, if you would comment, what's \nthe challenge of, you know, trying to figure out not just what \nthe priorities are but trying to project what some of the \nchallenges might be so that we get closer on the money front \nbecause I think that's where we get held up.",
+      "speaker": null,
+      "char_start": 63704,
+      "char_end": 63973,
+      "quotability": 0.45,
+      "tags": [
+        "educational"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "In order to make the kind of breakthrough discoveries that \nwe look forward to in the future requires large and therefore \nexpensive observatories in space, and we're beyond the place \nwhere the different space agencies want to put up competing and \nsimilar observatories.",
+      "speaker": null,
+      "char_start": 71590,
+      "char_end": 71862,
+      "quotability": 0.45,
+      "tags": [
+        "promotional"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "But as I mentioned in my statement, one of the \nchallenges of flat budgets is that the facilities which we \nreally love to build and want to use do keep growing because, \nyou know, they have to be constructed, operated, there's \ninflation.",
+      "speaker": null,
+      "char_start": 78696,
+      "char_end": 78935,
+      "quotability": 0.45,
+      "tags": [
+        "educational"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "And there are countless \nbig ideas or future projects we could be discussing, but we all \nknow that none of this can be ever even impossible if we're not \ninspiring the next generation to follow in your footsteps.",
+      "speaker": null,
+      "char_start": 99360,
+      "char_end": 99573,
+      "quotability": 0.45,
+      "tags": [
+        "dramatic"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "So if you could maybe just let us know kind of \nyour path if there was someone that inspired you and what it \nwas, that maybe first spark, that idea that, hey, this is \nsomething interesting and something I could do.",
+      "speaker": null,
+      "char_start": 100438,
+      "char_end": 100654,
+      "quotability": 0.45,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "Although the \nfirst CCDs were made for data storage devices, astronomers \nrecognized that they could be modified to function as core \ncomponents of highly sensitive, efficient, and stable imaging \ndevices.",
+      "speaker": null,
+      "char_start": 51846,
+      "char_end": 52051,
+      "quotability": 0.4,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "Three principal science areas were identified: cosmic dawn, \nsearching for the first stars, galaxies, and black holes; new \nworlds, seeking nearby habitable planets; and physics of the \nuniverse, understanding scientific principles.",
+      "speaker": null,
+      "char_start": 34079,
+      "char_end": 34311,
+      "quotability": 0.35,
+      "tags": [
+        "educational"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "So this is the big challenge right now in trying to make \nsure that the future will be as wonderful as the present is to \nreally find a way find a way to protect this most flexible part \nof budgets, which is the individual grants program.",
+      "speaker": null,
+      "char_start": 79075,
+      "char_end": 79313,
+      "quotability": 0.35,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "Often that takes just a small spark in a young person's mind, \nmaybe a burning question, a first telescope, robotics \ncompetition, simple reassurance from a parent, a friend, or a \nmentor that this is something you can do.",
+      "speaker": null,
+      "char_start": 99575,
+      "char_end": 99797,
+      "quotability": 0.35,
+      "tags": [
+        "general"
+      ],
+      "is_direct_quote": false
+    },
+    {
+      "text": "Each of the studies will lay out a science \ncase to lay out what amazing science could be done with that \nparticular mission, to lay out a notional architecture, how big \na telescope, what temperature, what orbit, what cameras, that \nsort of thing.",
+      "speaker": null,
+      "char_start": 112751,
+      "char_end": 112999,
+      "quotability": 0.35,
+      "tags": [
+        "promotional",
+        "educational"
+      ],
+      "is_direct_quote": false
+    }
+  ],
+  "stats": {
+    "input_chars": 114135,
+    "direct_quotes": 33,
+    "notable_statements": 96,
+    "avg_quotability": 0.51
+  }
+}
