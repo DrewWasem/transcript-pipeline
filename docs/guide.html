@@ -6,43 +6,45 @@
 <title>Transcript Pipeline — Field Guide</title>
 <style>
   :root {
-    --paper: #f7f3ea;
-    --paper-raised: #fffdf7;
-    --ink: #1f1b16;
-    --ink-soft: #57503f;
-    --ink-faint: #8a8272;
-    --rule: #d8d0bd;
-    --accent: #a35b0e;
-    --accent-deep: #7c4508;
-    --code-bg: #26221b;
-    --code-ink: #ece5d3;
-    --code-accent: #e8b268;
-    --ok: #3e6b41;
+    --paper: #F6F8FA;
+    --paper-raised: #FFFFFF;
+    --ink: #111819;
+    --ink-soft: #3D5168;
+    --ink-faint: #5A7088;
+    --rule: #D4DEE7;
+    --accent: #0D9488;
+    --accent-deep: #0F766E;
+    --code-bg: #111819;
+    --code-ink: #EDF1F5;
+    --code-accent: #5EEAD4;
+    --ok: #0F766E;
+    --dot: rgba(13,148,136,0.05);
     --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", "URW Palladio L", Georgia, serif;
     --sans: "Avenir Next", Avenir, "Gill Sans", "Helvetica Neue", Helvetica, sans-serif;
     --mono: "SF Mono", ui-monospace, Menlo, Consolas, "Liberation Mono", monospace;
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --paper: #16130e;
-      --paper-raised: #201c14;
-      --ink: #e9e2d0;
-      --ink-soft: #b3a98f;
-      --ink-faint: #7d745e;
-      --rule: #3a3427;
-      --accent: #d99a45;
-      --accent-deep: #e8b268;
-      --code-bg: #0e0c08;
-      --code-ink: #ded5bf;
-      --code-accent: #d99a45;
-      --ok: #8fbf92;
+      --paper: #111819;
+      --paper-raised: #1C2A2D;
+      --ink: #EDF1F5;
+      --ink-soft: #B0C1D0;
+      --ink-faint: #5A7088;
+      --rule: #2A3B4D;
+      --accent: #0D9488;
+      --accent-deep: #5EEAD4;
+      --code-bg: #0C1214;
+      --code-ink: #D4DEE7;
+      --code-accent: #5EEAD4;
+      --ok: #25A18E;
+      --dot: rgba(94,234,212,0.045);
     }
   }
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html { scroll-behavior: smooth; }
   body {
     background: var(--paper);
-    background-image: radial-gradient(rgba(128,110,70,0.055) 1px, transparent 1px);
+    background-image: radial-gradient(var(--dot) 1px, transparent 1px);
     background-size: 22px 22px;
     color: var(--ink);
     font-family: var(--serif);
@@ -110,12 +112,11 @@
     padding: 18px 22px; border-radius: 6px; overflow-x: auto;
     margin: 16px 0 20px; border-left: 3px solid var(--accent);
   }
-  pre .c { color: #96real; }
-  pre .cm { color: #8d8571; font-style: italic; }
+  pre .cm { color: #7A8FA6; font-style: italic; }
   pre .hl { color: var(--code-accent); }
   code {
     font-family: var(--mono); font-size: 0.86em;
-    background: rgba(163,91,14,0.09); color: var(--accent-deep);
+    background: rgba(13,148,136,0.10); color: var(--accent-deep);
     padding: 1px 6px; border-radius: 4px;
   }
   pre code { background: none; color: inherit; padding: 0; }
