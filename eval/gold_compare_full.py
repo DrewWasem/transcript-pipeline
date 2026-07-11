@@ -1,24 +1,22 @@
 #!/usr/bin/env python3
-"""Full 9-category gold standard comparison for battle-of-the-x-planes.
+"""Gold-standard comparison: score pipeline extraction output against labeled truth.
 
-Compares v9 postprocess output (and optionally NER output) against the
-full gold standard (188 items, 9 categories).
+Compares an enriched.json produced by the pipeline against a hand-labeled gold
+file (format documented in eval/README.md) and reports per-category recall,
+precision, and F1 with fuzzy matching (substring, word-overlap, sequence
+similarity, alias resolution).
 
 Usage:
-    python3 nova_testing/gold_compare_full.py [--ner] [--verbose]
+    python eval/gold_compare_full.py \\
+        --gold eval/gold_standard/my-episode-gold.json \\
+        --enriched output/my-episode-slug/enriched.json [--verbose]
 """
 
+import argparse
 import json
 import sys
 from difflib import SequenceMatcher
 from pathlib import Path
-
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(PROJECT_ROOT / "src"))
-sys.path.insert(0, str(PROJECT_ROOT))
-GOLD_PATH = PROJECT_ROOT / "nova_testing" / "gold_standard" / "battle-of-the-x-planes-gold.json"
-V9_CACHE = PROJECT_ROOT / "nova_testing" / "cache" / "711254e59391" / "v9_postprocess.json"
-NER_CACHE = PROJECT_ROOT / "nova_testing" / "cache" / "711254e59391" / "ner_group_extraction.json"
 
 CATEGORIES = [
     "people",
@@ -32,13 +30,30 @@ CATEGORIES = [
     "themes",
 ]
 
+# Generic synonym clusters for theme-style matching (labels are paraphrases).
+SYNONYMS = {
+    "aging": {"aging", "old", "legacy", "obsolete", "outdated"},
+    "replacement": {"replacement", "modernization", "upgrade", "replacing"},
+    "international": {"international", "foreign", "global", "partner"},
+    "partnership": {"partnership", "involvement", "cooperation", "collaboration", "alliance"},
+    "competition": {"competition", "competitive", "rivalry", "contest"},
+    "corporate": {"corporate", "company", "business", "industry"},
+    "risk": {"risk", "danger", "peril", "hazard", "safety"},
+    "human": {"human", "personal", "people", "lives"},
+    "cost": {"cost", "costs", "spending", "budget", "economic", "financial"},
+    "innovation": {"innovation", "innovative", "technology", "technological"},
+    "engineering": {"engineering", "design", "technical", "development"},
+    "pressure": {"pressure", "challenge", "stress", "constraint"},
+}
+
 
 def fuzzy_match(gold: str, candidate: str, threshold: float = 0.55) -> bool:
     g = gold.lower().strip()
     c = candidate.lower().strip()
+    if not g or not c:
+        return False
     if g in c or c in g:
         return True
-    # Normalize ampersands: "Pratt & Whitney" matches "Pratt Whitney" or "Pratt and Whitney"
     g_norm = g.replace(" & ", " ").replace("&", " ")
     c_norm = c.replace(" & ", " ").replace("&", " ")
     if g_norm in c_norm or c_norm in g_norm:
@@ -54,44 +69,26 @@ def fuzzy_match(gold: str, candidate: str, threshold: float = 0.55) -> bool:
     c_core = {w for w in c_words if len(w) >= 4}
     if len(g_core) >= 2 and len(g_core & c_core) >= max(1, len(g_core) * 0.3):
         return True
-    # Synonym expansion for theme matching
-    synonyms = {
-        "aging": {"aging", "old", "legacy", "obsolete", "outdated"},
-        "replacement": {"replacement", "modernization", "upgrade", "replacing"},
-        "international": {"international", "foreign", "british", "global", "partner"},
-        "partnership": {"partnership", "involvement", "cooperation", "collaboration", "alliance"},
-        "competition": {"competition", "competitive", "rivalry", "contest"},
-        "corporate": {"corporate", "company", "business", "industry"},
-        "risk": {"risk", "danger", "peril", "hazard", "safety"},
-        "human": {"human", "pilot", "personal", "people", "lives"},
-        "cost": {"cost", "costs", "spending", "budget", "economic", "financial"},
-        "innovation": {"innovation", "innovative", "technology", "technological"},
-        "affordability": {"affordability", "affordable", "capability", "performance"},
-        "fleet": {"fleet", "military", "equipment", "infrastructure", "fighter"},
-        "engineering": {"engineering", "design", "technical", "development"},
-        "pressure": {"pressure", "challenge", "stress", "constraint"},
-    }
 
     def expand(words):
         expanded = set(words)
         for w in words:
-            for cluster in synonyms.values():
+            for cluster in SYNONYMS.values():
                 if w in cluster:
                     expanded |= cluster
         return expanded
 
-    g_exp = expand(g_core)
-    c_exp = expand(c_core)
-    if len(g_exp & c_exp) >= max(3, len(g_core)):
+    if len(expand(g_core) & expand(c_core)) >= max(3, len(g_core)):
         return True
     return False
 
 
-def load_gold() -> dict:
-    with open(GOLD_PATH) as f:
+def load_gold(path: Path) -> dict:
+    """Load and normalize a gold file (see eval/README.md for the format)."""
+    with open(path) as f:
         data = json.load(f)
     result = {}
-    entities = data["entities"]
+    entities = data.get("entities", data)
     for cat in CATEGORIES:
         items = []
         cat_data = entities.get(cat, [])
@@ -100,7 +97,6 @@ def load_gold() -> dict:
         for item in cat_data:
             if isinstance(item, dict):
                 name = item.get("name", item.get("theme", item.get("event", "")))
-                # Collect alternate forms AND aliases (gold uses both)
                 alts = item.get("alternate_forms", []) + item.get("aliases", [])
                 is_sponsor = item.get("role", "").lower() in (
                     "program sponsor",
@@ -112,87 +108,45 @@ def load_gold() -> dict:
             elif isinstance(item, str):
                 items.append({"name": item, "alts": [], "sponsor": False})
         # Dedup: skip items whose name is already an alias of another item
-        all_aliases = set()
-        for it in items:
-            for a in it.get("alts", []):
-                all_aliases.add(a.lower())
-        deduped = []
-        for it in items:
-            if it["name"].lower() in all_aliases:
-                continue  # This item is an alias of another item — skip
-            deduped.append(it)
-        result[cat] = deduped
+        all_aliases = {a.lower() for it in items for a in it.get("alts", [])}
+        result[cat] = [it for it in items if it["name"].lower() not in all_aliases]
     return result
 
 
-def load_v9() -> dict:
-    """Load V9 output by running the cached pipeline (all stages cached)."""
-    from nova_testing.cached_pipeline import CachedV9Pipeline
+def _clean_item(s: str) -> str:
+    s = s.strip().lstrip("- ").strip()
+    for sep in (" — ", " - "):
+        if sep in s:
+            return s.split(sep)[0].strip()
+    return s
 
-    transcript_path = PROJECT_ROOT / "docs" / "samples" / "sample-documentary-transcript.txt"
-    transcript = transcript_path.read_text(encoding="utf-8")
-    runner = CachedV9Pipeline()
-    raw = runner.run(transcript)
-    # v9 run() returns {extractions: dict, description: str, ...} — unwrap
-    output = raw.get("extractions", raw)
+
+def load_enriched(path: Path) -> dict:
+    """Load pipeline output (enriched.json) into {category: [names]}."""
+    with open(path) as f:
+        data = json.load(f)
+    entities = data.get("structured_entities") or {}
     result = {}
     for cat in CATEGORIES:
-        val = output.get(cat, "")
-        if isinstance(val, str):
-            items = [l.strip().lstrip("- ").strip() for l in val.split("\n") if l.strip()]
-            # Extract name before " — " or " - " separator
-            cleaned = []
-            for item in items:
-                if " — " in item:
-                    cleaned.append(item.split(" — ")[0].strip())
-                elif " - " in item:
-                    cleaned.append(item.split(" - ")[0].strip())
-                else:
-                    cleaned.append(item)
-            result[cat] = cleaned
-        elif isinstance(val, list):
-            result[cat] = [str(v) for v in val]
-        else:
-            result[cat] = []
-    return result
-
-
-def load_ner() -> dict:
-    """Load NER output by running the cached pipeline (all stages cached)."""
-    from nova_testing.cached_pipeline import CachedNERPipeline
-
-    transcript_path = PROJECT_ROOT / "docs" / "samples" / "sample-documentary-transcript.txt"
-    transcript = transcript_path.read_text(encoding="utf-8")
-    runner = CachedNERPipeline()
-    raw = runner.run(transcript)
-    result = {}
-    for cat in CATEGORIES:
-        val = raw.get(cat, [])
+        val = entities.get(cat, [])
+        names = []
         if isinstance(val, list):
-            # NER items may have " — " descriptions
-            cleaned = []
             for item in val:
-                s = str(item)
-                if " — " in s:
-                    cleaned.append(s.split(" — ")[0].strip())
-                elif " - " in s:
-                    cleaned.append(s.split(" - ")[0].strip())
-                else:
-                    cleaned.append(s)
-            result[cat] = cleaned
+                if isinstance(item, dict):
+                    name = item.get("name", "")
+                    if name:
+                        names.append(_clean_item(str(name)))
+                elif item:
+                    names.append(_clean_item(str(item)))
         elif isinstance(val, str):
-            result[cat] = [l.strip() for l in val.split("\n") if l.strip()]
-        else:
-            result[cat] = []
+            names = [_clean_item(line) for line in val.split("\n") if line.strip()]
+        result[cat] = [n for n in names if n]
     return result
 
 
 def match_gold_item(gold_item: dict, candidates: list) -> tuple:
     """Try to match a gold item (with alternate forms) against candidates."""
-    name = gold_item["name"]
-    alts = gold_item.get("alts", [])
-    names_to_try = [name] + alts
-    for n in names_to_try:
+    for n in [gold_item["name"]] + gold_item.get("alts", []):
         for c in candidates:
             if fuzzy_match(n, c):
                 return True, c
@@ -200,104 +154,118 @@ def match_gold_item(gold_item: dict, candidates: list) -> tuple:
 
 
 def compare(gold: dict, output: dict, label: str, verbose: bool = False):
-    print(f"\n{'=' * 70}")
+    """Score output against gold; returns (overall_recall, per_category dict)."""
+    print(f"\n{'=' * 78}")
     print(f"GOLD STANDARD COMPARISON — {label}")
-    print(f"{'=' * 70}")
+    print(f"{'=' * 78}")
 
     total_gold = 0
     total_found = 0
+    total_out = 0
+    total_out_matched = 0
     total_sponsor_skipped = 0
-    grades = {}
+    per_cat = {}
 
     for cat in CATEGORIES:
         gold_items = gold.get(cat, [])
         out_items = output.get(cat, [])
 
-        found = []
-        missed = []
-        sponsor_skipped = []
-
+        found, missed, sponsor_skipped = [], [], []
         for gi in gold_items:
-            # Skip sponsor/production orgs — pipeline correctly filters these
             if gi.get("sponsor", False):
                 sponsor_skipped.append(gi["name"])
                 continue
             matched, match_text = match_gold_item(gi, out_items)
-            if matched:
-                found.append((gi["name"], match_text))
-            else:
-                missed.append(gi["name"])
+            (found if matched else missed).append((gi["name"], match_text) if matched else gi["name"])
 
-        scorable = len(gold_items) - len(sponsor_skipped)
+        # Precision: fraction of output items that correspond to some gold item
+        scorable_gold = [gi for gi in gold_items if not gi.get("sponsor", False)]
+        out_matched = [
+            c
+            for c in out_items
+            if any(fuzzy_match(n, c) for gi in scorable_gold for n in [gi["name"]] + gi.get("alts", []))
+        ]
+
+        scorable = len(scorable_gold)
+        recall = len(found) / scorable if scorable else 0.0
+        precision = len(out_matched) / len(out_items) if out_items else 0.0
+        f1 = (2 * precision * recall / (precision + recall)) if (precision + recall) else 0.0
+
         total_gold += scorable
         total_found += len(found)
+        total_out += len(out_items)
+        total_out_matched += len(out_matched)
         total_sponsor_skipped += len(sponsor_skipped)
 
-        recall = len(found) / scorable if scorable else 0
-        if recall >= 0.85:
-            grade = "A"
-        elif recall >= 0.70:
-            grade = "B"
-        elif recall >= 0.50:
-            grade = "C"
-        else:
-            grade = "D"
-        grades[cat] = (recall, grade, len(found), scorable, len(out_items))
+        grade = "A" if recall >= 0.85 else "B" if recall >= 0.70 else "C" if recall >= 0.50 else "D"
+        per_cat[cat] = {
+            "recall": recall,
+            "precision": precision,
+            "f1": f1,
+            "grade": grade,
+            "found": len(found),
+            "gold": scorable,
+            "output": len(out_items),
+        }
 
         if verbose:
-            print(f"\n{'─' * 50}")
-            print(f"  {cat.upper()}: {len(found)}/{scorable} ({recall:.0%}) [{grade}]")
-            print(f"  Output has {len(out_items)} total items")
+            print(f"\n{'─' * 54}")
+            print(f"  {cat.upper()}: R {recall:.0%} / P {precision:.0%} / F1 {f1:.2f} [{grade}]")
             if sponsor_skipped:
                 print(f"  Sponsor-excluded: {', '.join(sponsor_skipped)}")
-            print(f"{'─' * 50}")
             if missed:
                 print("  MISSED:")
                 for g in missed:
                     print(f"    [-] {g}")
 
-    # Summary table
-    print(f"\n{'─' * 70}")
-    print(f"{'Category':<32} {'Recall':>8} {'Grade':>6} {'Found':>6} {'Gold':>5} {'Output':>7}")
-    print(f"{'─' * 70}")
+    print(f"\n{'─' * 78}")
+    print(f"{'Category':<30} {'Recall':>8} {'Prec':>7} {'F1':>6} {'Grade':>6} {'Found':>6} {'Gold':>5} {'Out':>5}")
+    print(f"{'─' * 78}")
     for cat in CATEGORIES:
-        r, g, f, go, o = grades[cat]
-        print(f"{cat:<32} {r:>7.1%} {g:>6} {f:>6} {go:>5} {o:>7}")
-    overall = total_found / total_gold if total_gold else 0
-    overall_grade = "A" if overall >= 0.85 else "B" if overall >= 0.70 else "C" if overall >= 0.50 else "D"
-    print(f"{'─' * 70}")
-    print(f"{'OVERALL':<32} {overall:>7.1%} {overall_grade:>6} {total_found:>6} {total_gold:>5}")
+        s = per_cat[cat]
+        print(
+            f"{cat:<30} {s['recall']:>7.1%} {s['precision']:>6.1%} {s['f1']:>6.2f}"
+            f" {s['grade']:>6} {s['found']:>6} {s['gold']:>5} {s['output']:>5}"
+        )
+    overall_recall = total_found / total_gold if total_gold else 0.0
+    overall_precision = total_out_matched / total_out if total_out else 0.0
+    overall_f1 = (
+        2 * overall_precision * overall_recall / (overall_precision + overall_recall)
+        if (overall_precision + overall_recall)
+        else 0.0
+    )
+    overall_grade = (
+        "A" if overall_recall >= 0.85 else "B" if overall_recall >= 0.70 else "C" if overall_recall >= 0.50 else "D"
+    )
+    print(f"{'─' * 78}")
+    print(
+        f"{'OVERALL':<30} {overall_recall:>7.1%} {overall_precision:>6.1%} {overall_f1:>6.2f}"
+        f" {overall_grade:>6} {total_found:>6} {total_gold:>5} {total_out:>5}"
+    )
     if total_sponsor_skipped:
         print(f"  ({total_sponsor_skipped} sponsor items excluded from scoring)")
-    print(f"{'=' * 70}")
+    print(f"{'=' * 78}")
 
-    return overall, grades
+    return overall_recall, per_cat
+
+
+def main(argv=None) -> int:
+    parser = argparse.ArgumentParser(description="Score pipeline extraction output against a labeled gold file")
+    parser.add_argument("--gold", required=True, type=Path, help="Gold JSON (format: eval/README.md)")
+    parser.add_argument("--enriched", required=True, type=Path, help="Pipeline enriched.json to score")
+    parser.add_argument("-v", "--verbose", action="store_true", help="Per-category misses and details")
+    args = parser.parse_args(argv)
+
+    for p in (args.gold, args.enriched):
+        if not p.exists():
+            print(f"error: {p} not found", file=sys.stderr)
+            return 2
+
+    gold = load_gold(args.gold)
+    output = load_enriched(args.enriched)
+    compare(gold, output, label=f"{args.enriched} vs {args.gold.name}", verbose=args.verbose)
+    return 0
 
 
 if __name__ == "__main__":
-    verbose = "--verbose" in sys.argv or "-v" in sys.argv
-    run_ner = "--ner" in sys.argv
-
-    gold = load_gold()
-    v9 = load_v9()
-    v9_recall, v9_grades = compare(gold, v9, "V9 Pipeline (post P4/P5)", verbose=verbose)
-
-    if run_ner:
-        ner = load_ner()
-        ner_recall, ner_grades = compare(gold, ner, "NER Pipeline (post P4/P5)", verbose=verbose)
-
-        # Union comparison: items found by EITHER pipeline
-        union_output = {}
-        for cat in CATEGORIES:
-            v9_items = v9.get(cat, [])
-            ner_items = ner.get(cat, [])
-            # Deduplicate by lowercase
-            seen = set()
-            merged = []
-            for item in v9_items + ner_items:
-                key = item.lower().strip()
-                if key not in seen:
-                    seen.add(key)
-                    merged.append(item)
-            union_output[cat] = merged
-        union_recall, union_grades = compare(gold, union_output, "UNION (V9 + NER)", verbose=verbose)
+    sys.exit(main())

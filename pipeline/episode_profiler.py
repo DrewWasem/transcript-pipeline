@@ -11,10 +11,10 @@ Output: episode_profiles.json + DB rows (optional)
 
 Usage:
   python3 src/workers/episode_profiler.py \
-    --enrichment-dir nova_testing/outputs/run_20260303_1419/enrichment \
-    --matches nova_testing/outputs/run_20260303_1419/entity_matching/entity_matches.json \
+    --enrichment-dir output \
+    --matches output.json \
     --cluster-context data/cluster_context/context_1.json \
-    --output-dir nova_testing/outputs/run_20260303_1419/profiles \
+    --output-dir output \
     --pipeline-run-id run_20260303_1419
 """
 

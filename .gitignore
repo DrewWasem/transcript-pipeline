@@ -15,3 +15,4 @@ archive/*
 !processing/.gitkeep
 !output/.gitkeep
 !archive/.gitkeep
+.ruff_cache/

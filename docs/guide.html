@@ -241,7 +241,7 @@
     <span>Runs <b>entirely on your machine</b></span>
     <span>Speech-to-text · <b>faster-whisper</b></span>
     <span>Enrichment · <b>local Ollama</b></span>
-    <span>Test suite · <b>351 passing</b></span>
+    <span>Test suite · <b>367 passing</b></span>
   </div>
 </header>
 
@@ -420,7 +420,7 @@ python run.py status                      <span class="cm"># folder counts + Oll
 
 <section id="eval">
   <div class="sec-label"><span class="no">09</span><h2>Testing &amp; evaluation</h2></div>
-  <pre><code>pytest tests/ -q          <span class="cm"># 351 tests: behavior suites + regression pins</span></code></pre>
+  <pre><code>pytest tests/ -q          <span class="cm"># 367 tests: behavior suites + regression pins</span></code></pre>
   <p>Extraction quality is <em>measured</em>, not eyeballed. The evaluation harness scores pipeline output against a hand-labeled gold standard with fuzzy matching and reports per-category recall, precision, and F1. To evaluate on your own content:</p>
   <div class="steps">
     <div class="step"><div><h3>Run an episode through the pipeline</h3><p>Its <code>enriched.json</code> is the thing being scored.</p></div></div>
