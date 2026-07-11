@@ -1,14 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <pbcoreDescriptionDocument xmlns="http://www.pbcore.org/PBCore/PBCoreNamespace.html">
   <pbcoreAssetType source="PBCore">Episode</pbcoreAssetType>
-  <pbcoreIdentifier source="transcript-pipeline">NOVA-house-hearing-astrobiology-2016</pbcoreIdentifier>
+  <pbcoreIdentifier source="transcript-pipeline">house-hearing-astrobiology-2016</pbcoreIdentifier>
   <pbcoreTitle titleType="Series">Unknown</pbcoreTitle>
   <pbcoreTitle titleType="Episode">House Hearing Astrobiology 2016</pbcoreTitle>
   <pbcoreDescription descriptionType="Episode Description">(deterministic run — LLM stages skipped)</pbcoreDescription>
-  <pbcorePublisher>
-    <publisher>WGBH Educational Foundation</publisher>
-    <publisherRole>Producing Organization</publisherRole>
-  </pbcorePublisher>
   <pbcoreAnnotation annotationType="enrichment_model">qwen2.5:7b</pbcoreAnnotation>
   <pbcoreAnnotation annotationType="pipeline_run_id">20260709-105922</pbcoreAnnotation>
   <pbcoreAnnotation annotationType="low_confidence">false</pbcoreAnnotation>

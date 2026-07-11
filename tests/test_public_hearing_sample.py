@@ -11,6 +11,7 @@ No LLM and no network are required.
 """
 
 import json
+import os
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
@@ -61,6 +62,8 @@ def test_segmentation_embedding_path(hearing_text):
     """Embedding-based segmentation on the real document (skips if model unavailable)."""
     import pipeline.text_preprocessor as tp
 
+    if os.environ.get("CI"):
+        pytest.skip("embedding model download skipped in CI")
     if tp._get_sentence_embedder() is None:
         pytest.skip("sentence embedder not available in this environment")
     segments = split_transcript(hearing_text)

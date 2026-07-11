@@ -114,8 +114,20 @@ content and the scorer reports per-category recall/precision/F1 so extraction
 changes are measured, not vibed. A sample transcript lives in `docs/samples/` to try the workflow
 immediately.
 
+**Accuracy status (honest framing):** the eval harness is included but young —
+extraction heuristics were originally tuned against a single aerospace
+documentary (one augmentation pass retains aerospace-specific regexes), with a
+second real document (a 2016 congressional science hearing) shipping as a
+worked example with regression tests. Generated PBCore is validated against
+the official 2.1 XSD (vendored; requires `lxml`). Measure on your own labeled
+episodes before trusting aggregate numbers.
+
 ## Scope notes
 
 This project is deliberately self-contained: no database, no web UI, no
 external services beyond Ollama and the optional Wikidata/Library-of-Congress
 lookups. Corpus-level clustering/taxonomy generation is out of scope for v1.
+
+## License
+
+[Apache-2.0](LICENSE).

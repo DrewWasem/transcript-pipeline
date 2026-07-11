@@ -14,6 +14,9 @@ faster-whisper>=1.0
 # pyannote.audio>=3.1   # speaker diarization — needs TRANSCRIPT_HF_TOKEN
 # gliner>=0.2           # GLiNER NER prescan
 
+# Optional: PBCore XSD validation gate
+# lxml>=5.0
+
 # Tests
 pytest>=8.0
 pytest-timeout>=2.3

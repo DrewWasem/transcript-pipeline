@@ -188,9 +188,18 @@ def process_one(path: Path, *, no_llm: bool, model: str, diarize: bool) -> dict:
     _write_json(outdir / "profile.json", profile)
     xml_root = profile_to_pbcore(profile)
     indent(xml_root)
-    (outdir / "pbcore.xml").write_bytes(
-        b'<?xml version="1.0" encoding="UTF-8"?>\n' + tostring(xml_root, encoding="utf-8")
-    )
+    xml_bytes = tostring(xml_root, encoding="utf-8")
+    (outdir / "pbcore.xml").write_bytes(b'<?xml version="1.0" encoding="UTF-8"?>\n' + xml_bytes)
+
+    from pipeline.pbcore_validator import validate_pbcore
+
+    valid, verrors = validate_pbcore(xml_bytes)
+    if valid is False:
+        logger.warning("[%s] PBCore schema validation FAILED: %s", slug, "; ".join(verrors[:3]))
+    elif valid is None:
+        logger.info("[%s] %s", slug, verrors[0])
+    else:
+        logger.info("[%s] pbcore.xml validates against PBCore 2.1 XSD", slug)
 
     # 5. Human report
     report = None

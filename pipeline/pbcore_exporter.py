@@ -186,6 +186,25 @@ def _strip_description(line: str) -> str:
     return text
 
 
+# PBCore 2.1 pbcoreDescriptionDocument is an xsd:sequence — children must
+# appear in schema order. Emission sites build in narrative order, so a
+# stable canonical reorder runs once before returning the document.
+_PBCORE_CHILD_ORDER = [
+    "pbcoreAssetType", "pbcoreAssetDate", "pbcoreIdentifier", "pbcoreTitle",
+    "pbcoreSubject", "pbcoreDescription", "pbcoreGenre", "pbcoreRelation",
+    "pbcoreCoverage", "pbcoreAudienceLevel", "pbcoreAudienceRating",
+    "pbcoreCreator", "pbcoreContributor", "pbcorePublisher",
+    "pbcoreRightsSummary", "pbcoreInstantiation", "pbcoreAnnotation",
+    "pbcorePart", "pbcoreExtension",
+]
+
+
+def _reorder_pbcore_children(root: Element) -> None:
+    """Stable-sort direct children into PBCore 2.1 sequence order."""
+    rank = {tag: i for i, tag in enumerate(_PBCORE_CHILD_ORDER)}
+    root[:] = sorted(list(root), key=lambda el: rank.get(el.tag, len(rank)))
+
+
 def profile_to_pbcore(profile: dict) -> Element:
     """Convert an episode profile to a PBCore 2.1 XML element."""
     root = Element("pbcoreDescriptionDocument")
@@ -210,9 +229,9 @@ def profile_to_pbcore(profile: dict) -> Element:
     identifier = SubElement(root, "pbcoreIdentifier")
     identifier.set("source", "transcript-pipeline")
     if season and ep_num:
-        identifier.text = f"NOVA-S{season}E{ep_num}"
+        identifier.text = f"S{season}E{ep_num}"
     else:
-        identifier.text = f"NOVA-{ep_id}"
+        identifier.text = ep_id
 
     # Titles
     series_title = SubElement(root, "pbcoreTitle")
@@ -235,28 +254,28 @@ def profile_to_pbcore(profile: dict) -> Element:
         name = level_data.get("name")
         if name:
             subject = SubElement(root, "pbcoreSubject")
-            subject.set("subjectAuthorityUsed", f"Transcript Pipeline Taxonomy v1 {level}")
+            subject.set("source", f"Transcript Pipeline Taxonomy v1 {level}")
             subject.set("annotation", level)
             subject.text = name
 
     # L7 tags → pbcoreSubject
     for tag in profile.get("l7_tags", [])[:20]:
         subject = SubElement(root, "pbcoreSubject")
-        subject.set("subjectAuthorityUsed", "Transcript Pipeline Taxonomy v1 L7")
+        subject.set("source", "Transcript Pipeline Taxonomy v1 L7")
         subject.set("annotation", "theme-tag")
         subject.text = tag
 
     # Fine tags → pbcoreSubject
     for tag in profile.get("fine_tags", [])[:20]:
         subject = SubElement(root, "pbcoreSubject")
-        subject.set("subjectAuthorityUsed", "Transcript Pipeline Taxonomy v1")
+        subject.set("source", "Transcript Pipeline Taxonomy v1")
         subject.set("annotation", "fine-tag")
         subject.text = tag
 
     # LCSH subjects → pbcoreSubject
     for term in profile.get("lcsh_subjects", []):
         subject = SubElement(root, "pbcoreSubject")
-        subject.set("subjectAuthorityUsed", "Library of Congress Subject Headings")
+        subject.set("source", "Library of Congress Subject Headings")
         subject.text = term
 
     # AI Descriptions (multi-tier if available)
@@ -387,7 +406,7 @@ def profile_to_pbcore(profile: dict) -> Element:
             continue
         seen_orgs.add(org_lower)
         subject = SubElement(root, "pbcoreSubject")
-        subject.set("subjectAuthorityUsed", "Transcript Pipeline Enrichment")
+        subject.set("source", "Transcript Pipeline Enrichment")
         subject.set("annotation", "organization")
         subject.text = org
 
@@ -423,21 +442,21 @@ def profile_to_pbcore(profile: dict) -> Element:
         if _TECH_EVENT_VERBS.match(item):
             continue
         subject = SubElement(root, "pbcoreSubject")
-        subject.set("subjectAuthorityUsed", "Transcript Pipeline Enrichment")
+        subject.set("source", "Transcript Pipeline Enrichment")
         subject.set("annotation", "technology")
         subject.text = item
 
     # Scientific concepts → pbcoreSubject
     for item in _dedup_extraction_lines(extractions.get("scientific_concepts", "")):
         subject = SubElement(root, "pbcoreSubject")
-        subject.set("subjectAuthorityUsed", "Transcript Pipeline Enrichment")
+        subject.set("source", "Transcript Pipeline Enrichment")
         subject.set("annotation", "scientific-concept")
         subject.text = item
 
     # Events → pbcoreSubject
     for item in _dedup_extraction_lines(extractions.get("events_and_milestones", "")):
         subject = SubElement(root, "pbcoreSubject")
-        subject.set("subjectAuthorityUsed", "Transcript Pipeline Enrichment")
+        subject.set("source", "Transcript Pipeline Enrichment")
         subject.set("annotation", "event")
         subject.text = item
 
@@ -468,7 +487,7 @@ def profile_to_pbcore(profile: dict) -> Element:
             _theme_lowers.append(item_lower)
     for item in _theme_deduped[:15]:  # Cap at 15 themes in XML
         subject = SubElement(root, "pbcoreSubject")
-        subject.set("subjectAuthorityUsed", "Transcript Pipeline Enrichment")
+        subject.set("source", "Transcript Pipeline Enrichment")
         subject.set("annotation", "theme")
         subject.text = item
 
@@ -490,7 +509,7 @@ def profile_to_pbcore(profile: dict) -> Element:
             continue
         seen_stats.add(stat_key)
         subject = SubElement(root, "pbcoreSubject")
-        subject.set("subjectAuthorityUsed", "Transcript Pipeline Enrichment")
+        subject.set("source", "Transcript Pipeline Enrichment")
         subject.set("annotation", "statistic")
         subject.text = item
 
@@ -511,13 +530,6 @@ def profile_to_pbcore(profile: dict) -> Element:
                 part_end = SubElement(part, "pbcoreAssetDate")
                 part_end.set("dateType", "segment-end")
                 part_end.text = seg["end_time"]
-
-    # Publisher (static default)
-    publisher = SubElement(root, "pbcorePublisher")
-    pub_name = SubElement(publisher, "publisher")
-    pub_name.text = "WGBH Educational Foundation"
-    pub_role = SubElement(publisher, "publisherRole")
-    pub_role.text = "Producing Organization"
 
     # Publisher elements from metadata sidecar
     _pbmeta = profile.get("metadata", {})
@@ -597,7 +609,7 @@ def profile_to_pbcore(profile: dict) -> Element:
         if not insight_name:
             continue
         subject = SubElement(root, "pbcoreSubject")
-        subject.set("subjectAuthorityUsed", "Transcript Pipeline Editorial Topics")
+        subject.set("source", "Transcript Pipeline Editorial Topics")
         subject.set("annotation", "insight-match")
         if score is not None:
             subject.set("ref", f"score:{score:.3f}")
@@ -619,6 +631,12 @@ def profile_to_pbcore(profile: dict) -> Element:
             ann.set("annotationType", ann_type)
             ann.text = ann_val
 
+    # pbcoreDescription is required by the 2.1 schema — guarantee one exists.
+    if not root.findall("pbcoreDescription"):
+        fallback_desc = SubElement(root, "pbcoreDescription")
+        fallback_desc.text = profile.get("ai_description") or "No description available."
+
+    _reorder_pbcore_children(root)
     return root
 
 

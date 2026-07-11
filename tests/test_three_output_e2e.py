@@ -369,10 +369,10 @@ class TestPBCoreExport:
         )
 
     def test_pbcore_insight_subjects_present(self):
-        """pbcoreSubject elements with subjectAuthorityUsed='Transcript Pipeline Editorial Topics' are present."""
+        """pbcoreSubject elements with source='Transcript Pipeline Editorial Topics' are present."""
         root = profile_to_pbcore(self._profile_with_matches())
         insight_subjects = [
-            s for s in root.findall("pbcoreSubject") if s.get("subjectAuthorityUsed") == "Transcript Pipeline Editorial Topics"
+            s for s in root.findall("pbcoreSubject") if s.get("source") == "Transcript Pipeline Editorial Topics"
         ]
         assert len(insight_subjects) == 3
 
@@ -380,7 +380,7 @@ class TestPBCoreExport:
         """Each matched insight name appears as the text of a pbcoreSubject element."""
         root = profile_to_pbcore(self._profile_with_matches())
         insight_names = [
-            s.text for s in root.findall("pbcoreSubject") if s.get("subjectAuthorityUsed") == "Transcript Pipeline Editorial Topics"
+            s.text for s in root.findall("pbcoreSubject") if s.get("source") == "Transcript Pipeline Editorial Topics"
         ]
         assert "Black Hole Physics" in insight_names
         assert "Space Telescope Imaging" in insight_names
@@ -390,14 +390,14 @@ class TestPBCoreExport:
         """All insight subjects carry annotation='insight-match'."""
         root = profile_to_pbcore(self._profile_with_matches())
         for s in root.findall("pbcoreSubject"):
-            if s.get("subjectAuthorityUsed") == "Transcript Pipeline Editorial Topics":
+            if s.get("source") == "Transcript Pipeline Editorial Topics":
                 assert s.get("annotation") == "insight-match"
 
     def test_pbcore_insight_score_ref_attribute(self):
         """Each insight subject has a ref='score:X.XXX' attribute."""
         root = profile_to_pbcore(self._profile_with_matches())
         for s in root.findall("pbcoreSubject"):
-            if s.get("subjectAuthorityUsed") == "Transcript Pipeline Editorial Topics":
+            if s.get("source") == "Transcript Pipeline Editorial Topics":
                 ref = s.get("ref", "")
                 assert ref.startswith("score:"), f"Expected score: ref, got {ref!r}"
 
@@ -429,9 +429,8 @@ class TestPBCoreExport:
         identifier = root.find("pbcoreIdentifier")
         assert identifier is not None
         assert "S45E02" in identifier.text
-        # Publisher
-        publisher = root.find("pbcorePublisher")
-        assert publisher is not None
+        # No hardcoded publisher
+        assert root.find("pbcorePublisher") is None
 
 
 # ---------------------------------------------------------------------------
@@ -472,7 +471,7 @@ class TestFullPipelineChain:
 
         # Insight subjects appear in PBCore
         insight_subjects = [
-            s for s in root.findall("pbcoreSubject") if s.get("subjectAuthorityUsed") == "Transcript Pipeline Editorial Topics"
+            s for s in root.findall("pbcoreSubject") if s.get("source") == "Transcript Pipeline Editorial Topics"
         ]
         assert len(insight_subjects) == 2
 
@@ -521,7 +520,7 @@ class TestBackwardsCompatibility:
         profile = _minimal_profile()
         root = profile_to_pbcore(profile)
         insight_subjects = [
-            s for s in root.findall("pbcoreSubject") if s.get("subjectAuthorityUsed") == "Transcript Pipeline Editorial Topics"
+            s for s in root.findall("pbcoreSubject") if s.get("source") == "Transcript Pipeline Editorial Topics"
         ]
         assert len(insight_subjects) == 0
 
@@ -533,11 +532,8 @@ class TestBackwardsCompatibility:
         assert "insight_match_count" not in annotations
         assert "insight_avg_score" not in annotations
 
-    def test_publisher_always_present(self):
-        """WGBH publisher is always emitted regardless of match_data."""
+    def test_no_default_publisher(self):
+        """No hardcoded publisher is emitted regardless of match_data."""
         profile = _minimal_profile()
         root = profile_to_pbcore(profile)
-        publisher = root.find("pbcorePublisher")
-        assert publisher is not None
-        pub_name = publisher.find("publisher")
-        assert "WGBH" in pub_name.text
+        assert root.find("pbcorePublisher") is None

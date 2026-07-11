@@ -157,7 +157,7 @@ def test_profile_to_pbcore_identifier():
 
 
 def test_profile_to_pbcore_identifier_with_season_episode():
-    """Identifier uses NOVA-SxEy format when season and episode_number provided."""
+    """Identifier uses SxEy format (no branding prefix) when season/episode provided."""
     root = profile_to_pbcore(_minimal_profile(season="52", episode_number="01"))
     identifier = root.find("pbcoreIdentifier")
     assert "S52E01" in identifier.text
@@ -194,14 +194,10 @@ def test_profile_to_pbcore_hierarchy_subjects():
     assert "Quantum Mechanics" in subject_texts
 
 
-def test_profile_to_pbcore_publisher_wgbh():
-    """Publisher is always WGBH Educational Foundation."""
+def test_profile_to_pbcore_no_default_publisher():
+    """No hardcoded publisher: pbcorePublisher only appears via metadata sidecar."""
     root = profile_to_pbcore(_minimal_profile())
-    publisher = root.find("pbcorePublisher")
-    assert publisher is not None
-    pub_name = publisher.find("publisher")
-    assert pub_name is not None
-    assert "WGBH" in pub_name.text
+    assert root.find("pbcorePublisher") is None
 
 
 def test_profile_to_pbcore_air_date():
@@ -526,7 +522,7 @@ def test_insight_matches_as_pbcore_subjects():
     )
     root = profile_to_pbcore(profile)
     insight_subjects = [
-        s for s in root.findall("pbcoreSubject") if s.get("subjectAuthorityUsed") == "Transcript Pipeline Editorial Topics"
+        s for s in root.findall("pbcoreSubject") if s.get("source") == "Transcript Pipeline Editorial Topics"
     ]
     assert len(insight_subjects) == 2
     names = [s.text for s in insight_subjects]
@@ -559,7 +555,7 @@ def test_no_match_data_backwards_compatible():
     profile = _minimal_profile()
     root = profile_to_pbcore(profile)
     insight_subjects = [
-        s for s in root.findall("pbcoreSubject") if s.get("subjectAuthorityUsed") == "Transcript Pipeline Editorial Topics"
+        s for s in root.findall("pbcoreSubject") if s.get("source") == "Transcript Pipeline Editorial Topics"
     ]
     assert len(insight_subjects) == 0
     annotations = {a.get("annotationType"): a.text for a in root.findall("pbcoreAnnotation")}
@@ -571,7 +567,7 @@ def test_empty_match_data_backwards_compatible():
     profile = _minimal_profile(match_data={})
     root = profile_to_pbcore(profile)
     insight_subjects = [
-        s for s in root.findall("pbcoreSubject") if s.get("subjectAuthorityUsed") == "Transcript Pipeline Editorial Topics"
+        s for s in root.findall("pbcoreSubject") if s.get("source") == "Transcript Pipeline Editorial Topics"
     ]
     assert len(insight_subjects) == 0
 
@@ -585,7 +581,7 @@ def test_string_insight_names_handled():
     )
     root = profile_to_pbcore(profile)
     insight_subjects = [
-        s for s in root.findall("pbcoreSubject") if s.get("subjectAuthorityUsed") == "Transcript Pipeline Editorial Topics"
+        s for s in root.findall("pbcoreSubject") if s.get("source") == "Transcript Pipeline Editorial Topics"
     ]
     assert len(insight_subjects) == 2
     names = [s.text for s in insight_subjects]
